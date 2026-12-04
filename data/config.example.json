@@ -1,0 +1,18 @@
+{
+  "ai_provider": "auto",
+  "meta_api_key": "",
+  "meta_model": "muse-wonder-1.0",
+  "gemini_api_key": "",
+  "gemini_model": "gemini-3.5-flash-lite",
+  "groq_api_key": "",
+  "groq_model": "openai/gpt-oss-120b",
+  "openai_api_key": "",
+  "openai_model": "gpt-4o-mini",
+  "youtube_api_key": "",
+  "apify_token": "",
+  "github_briefing_url": "",
+  "github_token": "",
+  "telegram_bot_token": "",
+  "telegram_chat_id": "",
+  "ideas_per_page": 10
+}

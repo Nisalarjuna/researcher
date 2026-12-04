@@ -1,0 +1,104 @@
+{
+  "global_rules": [
+    "$0 by default — use free-tier APIs first",
+    "AI label on every post where applicable",
+    "No hashtags in Facebook descriptions (fine on IG/YT)",
+    "Include a share-trigger beat and a pinned first comment in every concept",
+    "Quality and originality over quantity — never copy a reference's shot list"
+  ],
+  "pages": [
+    {
+      "id": "nature-ambience-demo",
+      "name": "Nature Ambience Demo",
+      "handles": {
+        "fb": "@YourNaturePage",
+        "ig": "@yournaturepage",
+        "yt": "@YourNatureChannel"
+      },
+      "niche": "Moody ambient nature scenes + long-form sleep/study soundscapes",
+      "audience": "Nature, focus, and ambient relaxation listeners",
+      "tone": "Calm, cinematic, quiet",
+      "slots": ["2 Reels/day (FB)", "1 Reel/day (IG)", "Long-form (YT)"],
+      "rules": [
+        "Single continuous 10s shot (9:16, 720p), camera never fully stops",
+        "Natural ambience only — no music, no voices, no people, no text",
+        "No hashtags in Facebook captions"
+      ],
+      "research_queries": [
+        "cozy rain window ambient aesthetic",
+        "misty forest nature soundscape youtube"
+      ],
+      "subreddits": ["raining", "CozyPlaces", "EarthPorn"],
+      "prompt_format": {
+        "tool": "Google Flow · Omni Flash · Text-to-video · 9:16 · 720p · 10 sec",
+        "sections": [
+          "SCENE AND COMPOSITION",
+          "CAMERA (continuous slow push-in)",
+          "MOTION AND CONTINUITY",
+          "AUDIO (natural ambience only)",
+          "STRICT NEGATIVES"
+        ]
+      }
+    },
+    {
+      "id": "cozy-cooking-demo",
+      "name": "Cozy Cooking Demo",
+      "handles": {
+        "fb": "@YourCookingPage"
+      },
+      "niche": "Cozy anime/illustrated comfort-food cooking Reels with natural ASMR sounds",
+      "audience": "Food & cozy animation fans",
+      "tone": "Warm, painterly, natural cooking ASMR only",
+      "slots": ["~18s Storyboard-first Cooking Reel"],
+      "rules": [
+        "Every scene born 9:16 (never crop a wide panel)",
+        "Cold open on finished dish in Frame 1; ~2.5s per scene",
+        "Diegetic cooking ASMR only — no music, no narration"
+      ],
+      "research_queries": [
+        "cozy comfort food recipe viral aesthetic",
+        "satisfying ASMR dessert recipe shorts"
+      ],
+      "subreddits": ["FoodPorn", "Baking", "Cozy"],
+      "prompt_format": {
+        "tool": "Google Flow · Agent Mode · Flash · 9:16 · ~2.5s/scene · ~18s Total",
+        "sections": [
+          "DISH CONCEPT & CONSISTENT CHARACTER/KITCHEN LOCK",
+          "7-PANEL STORYBOARD SHEET PROMPT (9:16)",
+          "SCENE CLIPS (~2.5s each)"
+        ]
+      }
+    },
+    {
+      "id": "history-stories-demo",
+      "name": "History Stories Demo",
+      "handles": {
+        "fb": "@YourHistoryPage",
+        "yt": "@YourHistoryChannel"
+      },
+      "niche": "~3-minute illustrated/stick-figure stories from verified history and mythology",
+      "audience": "History & storytelling fans",
+      "tone": "Simple drawings, gripping storyteller narration",
+      "slots": ["~3-min YouTube Story + FB Shorts Cut"],
+      "rules": [
+        "Scripts written fresh from researched historical facts",
+        "Myths told strictly as myths",
+        "Full video on YouTube; short teaser cut on Facebook (no FB hashtags)"
+      ],
+      "research_queries": [
+        "bizarre true history story nobody knows",
+        "lesser known ancient mythology tale"
+      ],
+      "subreddits": ["history", "mythology", "todayilearned"],
+      "prompt_format": {
+        "tool": "YouTube ~3-Min Script + Scene Beats + FB Shorts Cut",
+        "sections": [
+          "VERIFIED FACTS",
+          "0:00-0:10 CURIOSITY HOOK",
+          "FULL ~3-MINUTE NARRATION SCRIPT + SCENE BEATS",
+          "FB SHORTS CUT + CAPTIONS"
+        ]
+      }
+    }
+  ]
+}

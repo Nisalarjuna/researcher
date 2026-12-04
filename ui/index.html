@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Researcher</title>
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --sidebar: #0f1218;
+      --card: #161922;
+      --card-hover: #1c202b;
+      --card-2: #1d222e;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #6366f1;
+      --purple: #6d28d9;
+      --green: #10b981;
+      --amber: #f59e0b;
+      --sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+      --mono: "Cascadia Code", Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.14); border-radius: 99px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.25); }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    aside {
+      background: var(--sidebar);
+      border-right: 1px solid var(--border);
+      padding: 20px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow-y: auto;
+    }
+    .brand {
+      font-size: 16px;
+      font-weight: 700;
+      padding: 0 10px 16px;
+      color: #fff;
+      letter-spacing: -0.2px;
+    }
+    .nav-list { display: flex; flex-direction: column; gap: 3px; }
+    .nav-btn {
+      width: 100%;
+      text-align: left;
+      padding: 9px 12px;
+      border-radius: 8px;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background 0.15s, color 0.15s;
+    }
+    .nav-btn:hover { background: var(--card-2); color: var(--text); }
+    .nav-btn.active { background: rgba(99, 102, 241, 0.16); color: #fff; font-weight: 600; }
+    .dot { font-size: 11px; color: var(--muted); }
+    .nav-btn.active .dot { color: #a5b4fc; }
+
+    main { display: flex; flex-direction: column; overflow: hidden; min-width: 0; }
+    header {
+      padding: 16px 28px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-shrink: 0;
+    }
+    .title { font-size: 18px; font-weight: 600; }
+    .sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .actions { display: flex; gap: 8px; }
+    button.btn {
+      padding: 8px 16px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card-2);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button.btn:hover { border-color: var(--accent); }
+    button.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    button.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .scroll-area { flex: 1; overflow-y: auto; padding: 24px 28px 48px; width: 100%; }
+
+    /* Compact Idea Row (matches reference screenshot) */
+    .idea-list { display: flex; flex-direction: column; gap: 12px; max-width: 1180px; }
+    .idea-row {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .idea-row:hover { background: var(--card-hover); border-color: rgba(255, 255, 255, 0.16); }
+    .row-left { min-width: 0; flex: 1; }
+    .row-title-line { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 5px; }
+    .row-title { font-size: 15.5px; font-weight: 700; color: #fff; }
+    .series-pill {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 2px 9px;
+      border-radius: 6px;
+      background: rgba(56, 189, 248, 0.12);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.22);
+    }
+    .page-pill {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--muted);
+    }
+    .row-desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.45;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .row-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .pot-badge {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.12);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+    .open-btn {
+      padding: 7px 14px;
+      border-radius: 8px;
+      border: 1px solid rgba(139, 92, 246, 0.5);
+      background: linear-gradient(135deg, #5b21b6, #4c1d95);
+      color: #f5f3ff;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: filter 0.15s;
+    }
+    .open-btn:hover { filter: brightness(1.18); }
+    .icon-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 16px;
+      cursor: pointer;
+      padding: 4px 6px;
+      border-radius: 6px;
+      line-height: 1;
+    }
+    .icon-btn:hover { background: rgba(255, 255, 255, 0.06); color: #fff; }
+    .icon-btn.fav { color: #f43f5e; }
+
+    /* Idea Detail Page */
+    .detail-wrap { max-width: 1100px; display: flex; flex-direction: column; gap: 18px; }
+    .back-btn {
+      align-self: flex-start;
+      padding: 7px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .back-btn:hover { border-color: var(--accent); }
+    .detail-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 22px;
+    }
+    .detail-card h2 { margin: 6px 0 10px; font-size: 20px; }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .meta-box {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 11px 13px;
+      font-size: 13px;
+      line-height: 1.45;
+      color: #d1d5db;
+    }
+    .meta-label { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; letter-spacing: 0.5px; }
+
+    .prompt-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+    .tab {
+      padding: 6px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--card-2);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab.active { background: rgba(99, 102, 241, 0.22); border-color: rgba(99, 102, 241, 0.5); color: #e0e7ff; }
+    .copy-main {
+      padding: 6px 14px;
+      border-radius: 6px;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      background: rgba(16, 185, 129, 0.14);
+      color: #34d399;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .copy-main:hover { background: var(--green); color: #052e16; }
+
+    pre {
+      margin: 0;
+      padding: 14px;
+      background: #090b10;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #cbd5e1;
+      white-space: pre-wrap;
+      word-break: break-word;
+      max-height: 320px;
+      overflow-y: auto;
+    }
+
+    /* Clickable Captions + SEO Inspector */
+    .seo-split {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 16px;
+      align-items: start;
+    }
+    .cap-list { display: flex; flex-direction: column; gap: 10px; }
+    .cap-item {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .cap-item:hover { border-color: rgba(99, 102, 241, 0.45); }
+    .cap-item.selected { border-color: var(--accent); background: rgba(99, 102, 241, 0.08); }
+    .cap-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; font-size: 11.5px; font-weight: 600; color: var(--muted); }
+    .cap-score-mini {
+      padding: 2px 8px;
+      border-radius: 99px;
+      font-size: 11px;
+      background: rgba(16, 185, 129, 0.14);
+      color: #34d399;
+    }
+    .cap-body { font-size: 13px; line-height: 1.5; color: var(--text); white-space: pre-wrap; }
+
+    .seo-panel {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .seo-big { font-size: 32px; font-weight: 800; color: #34d399; line-height: 1; }
+    .seo-sub { font-size: 12px; color: var(--muted); margin-top: 4px; margin-bottom: 14px; }
+    .seo-check {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .kw-wrap { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .kw-pill {
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: rgba(99, 102, 241, 0.16);
+      color: #c7d2fe;
+    }
+
+    /* Settings */
+    .settings-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      max-width: 920px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 16px 20px;
+      align-items: end;
+    }
+    .settings-actions { grid-column: 1 / -1; padding-top: 4px; }
+    .field label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 5px; }
+    .field input, .field select {
+      width: 100%;
+      padding: 9px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #090b10;
+      color: var(--text);
+      font-size: 13px;
+    }
+    .empty { color: var(--muted); padding: 40px 0; font-size: 14px; }
+    @media (max-width: 900px) { .seo-split { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <aside>
+    <div>
+      <div class="brand">Researcher</div>
+      <div class="nav-list" id="nav-list"></div>
+    </div>
+    <button class="nav-btn" id="btn-settings" onclick="openSettings()">
+      <span>Settings</span>
+    </button>
+  </aside>
+
+  <main>
+    <header>
+      <div>
+        <div class="title" id="header-title">All Pages</div>
+        <div class="sub" id="header-sub">Select a page to generate ideas</div>
+      </div>
+      <div class="actions">
+        <button class="btn" onclick="syncCloud()">Sync</button>
+        <button class="btn primary" id="btn-run" style="display:none;" onclick="runPipeline()">Generate Ideas</button>
+      </div>
+    </header>
+    <div class="scroll-area" id="content"></div>
+  </main>
+
+  <script>
+    let STATE = { pages_doc: { pages: [] }, config: {}, briefing: null };
+    let SELECTED_PAGE = null;
+    let OPEN_IDEA = null; // { pageId, index }
+    let SELECTED_CAP_KEY = "fb";
+    const ACTIVE_TAB = {};
+    const FAVS = JSON.parse(localStorage.getItem("res_favs") || "{}");
+    const DISMISSED = {};
+    window.__PROMPTS = {};
+
+    const esc = s => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+    async function loadState() {
+      const res = await fetch("/api/state");
+      STATE = await res.json();
+      renderNav();
+      renderHeader();
+      renderContent();
+    }
+
+    function renderNav() {
+      const list = document.getElementById("nav-list");
+      const pages = STATE.pages_doc.pages || [];
+      const bPages = (STATE.briefing && STATE.briefing.pages) || [];
+
+      let html = `<button class="nav-btn ${SELECTED_PAGE === null ? "active" : ""}" onclick="selectPage(null)">
+        <span>All Pages</span>
+      </button>`;
+
+      for (const p of pages) {
+        const bp = bPages.find(x => x.page_id === p.id);
+        const count = bp ? (bp.ideas || []).length : 0;
+        html += `<button class="nav-btn ${SELECTED_PAGE === p.id ? "active" : ""}" onclick="selectPage('${p.id}')">
+          <span>${esc(p.name)}</span>
+          <span class="dot">${count || ""}</span>
+        </button>`;
+      }
+      list.innerHTML = html;
+      document.getElementById("btn-settings").classList.toggle("active", SELECTED_PAGE === "__settings__");
+    }
+
+    function selectPage(id) {
+      SELECTED_PAGE = id;
+      OPEN_IDEA = null;
+      renderNav();
+      renderHeader();
+      renderContent();
+    }
+
+    async function openSettings() {
+      const res = await fetch("/api/state");
+      STATE = await res.json();
+      selectPage("__settings__");
+    }
+
+    function openIdea(pageId, idx) {
+      OPEN_IDEA = { pageId, idx };
+      SELECTED_CAP_KEY = "title";
+      renderContent();
+    }
+
+    function closeIdea() {
+      OPEN_IDEA = null;
+      renderContent();
+    }
+
+    function toggleFav(key, e) {
+      e.stopPropagation();
+      FAVS[key] = !FAVS[key];
+      localStorage.setItem("res_favs", JSON.stringify(FAVS));
+      renderContent();
+    }
+
+    function dismissIdea(key, e) {
+      e.stopPropagation();
+      DISMISSED[key] = true;
+      renderContent();
+    }
+
+    function renderHeader() {
+      const titleEl = document.getElementById("header-title");
+      const subEl = document.getElementById("header-sub");
+      const runBtn = document.getElementById("btn-run");
+      if (SELECTED_PAGE === "__settings__") {
+        titleEl.textContent = "Settings";
+        subEl.textContent = "API keys & cloud sync";
+        runBtn.style.display = "none";
+        return;
+      }
+      runBtn.style.display = SELECTED_PAGE ? "inline-block" : "none";
+      const p = (STATE.pages_doc.pages || []).find(x => x.id === SELECTED_PAGE);
+      titleEl.textContent = p ? p.name : "All Pages";
+      if (STATE.briefing) {
+        const dt = new Date(STATE.briefing.generated_at).toLocaleString();
+        subEl.textContent = `Updated ${dt} · ${STATE.briefing.engine || ""}`;
+      } else {
+        subEl.textContent = SELECTED_PAGE ? "Click Generate Ideas to start" : "Select a page on the left to generate ideas";
+      }
+    }
+
+    function copyText(text, btn) {
+      navigator.clipboard.writeText(text);
+      const old = btn.textContent;
+      btn.textContent = "Copied!";
+      setTimeout(() => btn.textContent = old, 1000);
+    }
+
+    function copyCap(k, btn) {
+      copyText((window.__CAPS && window.__CAPS[k]) || "", btn);
+    }
+
+    function splitYtPack(raw) {
+      const text = String(raw || "").trim();
+      if (!text) return { title: "", desc: "", tags: "" };
+      const titleMatch = text.match(/(?:^|\n)(?:Title(?:\s*Options)?|1\.|1️⃣)[:\s-]*(.+)/i);
+      const descMatch = text.match(/(?:^|\n)Description[:\s]*([\s\S]*?)(?=\n(?:Tags|Keywords|---|$))/i);
+      const tagsMatch = text.match(/(?:^|\n)Tags[:\s]*([\s\S]*?)$/i);
+      if (titleMatch || descMatch || tagsMatch) {
+        return {
+          title: (titleMatch ? titleMatch[1] : "").replace(/^["']|["']$/g, "").trim(),
+          desc: (descMatch ? descMatch[1] : "").trim(),
+          tags: (tagsMatch ? tagsMatch[1] : "").trim(),
+        };
+      }
+      return { title: text, desc: "", tags: "" };
+    }
+
+    function switchTab(key, idx) {
+      ACTIVE_TAB[key] = idx;
+      const prompts = window.__PROMPTS[key] || [];
+      document.getElementById("pre-" + key).textContent = (prompts[idx] || {}).text || "";
+      document.querySelectorAll(`[data-grp="${key}"]`).forEach((b, i) => b.classList.toggle("active", i === idx));
+    }
+
+    function computeSeoScore(text, type, pageId) {
+      const lower = (text || "").toLowerCase();
+      const kws = ((STATE.briefing && STATE.briefing.research && STATE.briefing.research.seo_keywords && STATE.briefing.research.seo_keywords[pageId]) || []);
+      const matched = kws.filter(k => {
+        const words = k.toLowerCase().split(/\s+/).filter(w => w.length > 2);
+        return words.length && words.every(w => lower.includes(w));
+      });
+      const wordHits = kws.filter(k => k.toLowerCase().split(/\s+/).some(w => w.length > 3 && lower.includes(w)));
+      const hasHashtag = /#\w+/.test(text || "");
+      const hasCta = /\?|tag|save|share|comment|subscribe|which|would you/i.test(text || "");
+
+      let score = 68;
+      score += Math.min(18, matched.length * 6 + wordHits.length * 2);
+      if (hasCta) score += 7;
+      if (type === "fb") score += hasHashtag ? -20 : 6;
+      if (type === "ig") score += hasHashtag ? 6 : -8;
+      if (type === "yt_title") score += (text.length >= 25 && text.length <= 75 ? 8 : 3);
+      if (type === "yt_desc") score += (text.length > 80 ? 7 : 2);
+      if (type === "yt_tags") score += (text.split(",").length >= 8 ? 8 : 3);
+      if (type === "title") score += (text.length >= 20 && text.length <= 75 ? 6 : 2);
+      score = Math.max(40, Math.min(99, score));
+
+      const checks = [
+        { label: "Live Autocomplete Match", val: `${matched.length} exact · ${wordHits.length} partial` },
+        { label: "Length & Readability", val: `${(text || "").length} chars` },
+        { label: "Engagement / CTA Trigger", val: hasCta ? "Present ✓" : "Add question/CTA" },
+      ];
+      if (type === "fb") checks.push({ label: "FB Zero-Hashtag Rule", val: hasHashtag ? "Violation ✗" : "Clean ✓" });
+      if (type === "ig") checks.push({ label: "IG Niche Hashtags", val: hasHashtag ? "Included ✓" : "Missing" });
+      if (type === "yt_title") checks.push({ label: "YT Title Length", val: text.length <= 75 ? "Optimal ✓" : "Too long" });
+      if (type === "yt_desc") checks.push({ label: "YT Description Depth", val: text.length > 80 ? "Rich SEO ✓" : "Short" });
+      if (type === "yt_tags") checks.push({ label: "YT Tag Count", val: `${text.split(",").filter(Boolean).length} tags` });
+
+      return {
+        score,
+        grade: score >= 88 ? "Very High" : score >= 75 ? "High" : "Medium",
+        checks,
+        keywords: (matched.length ? matched : wordHits).slice(0, 8),
+      };
+    }
+
+    function renderDetail(root) {
+      const bp = (STATE.briefing.pages || []).find(p => p.page_id === OPEN_IDEA.pageId);
+      const idea = bp && bp.ideas && bp.ideas[OPEN_IDEA.idx];
+      if (!idea) { OPEN_IDEA = null; renderContent(); return; }
+
+      const key = `${bp.page_id}-${OPEN_IDEA.idx}`;
+      const prompts = idea.prompts || [];
+      window.__PROMPTS[key] = prompts;
+      const active = ACTIVE_TAB[key] || 0;
+      const activeText = (prompts[active] || {}).text || "";
+      const caps = idea.captions || {};
+
+      const ytParts = splitYtPack(caps.yt);
+      const capItems = [
+        ["title", "Idea / Working Title", idea.title],
+        ["fb", "Facebook Caption (No Hashtags)", caps.fb],
+        ["ig", "Instagram Caption", caps.ig],
+        ["yt_title", "YouTube Title", ytParts.title],
+        ["yt_desc", "YouTube Description", ytParts.desc],
+        ["yt_tags", "YouTube Tags", ytParts.tags],
+        ["pinned_comment", "Pinned First Comment", caps.pinned_comment],
+      ].filter(([, , val]) => Boolean(val));
+
+      window.__CAPS = {};
+      capItems.forEach(([k, , val]) => { window.__CAPS[k] = val; });
+
+      const activeCap = capItems.find(([k]) => k === SELECTED_CAP_KEY) || capItems[0];
+      const seo = computeSeoScore(activeCap[2], activeCap[0], bp.page_id);
+
+      root.innerHTML = `<div class="detail-wrap">
+        <button class="back-btn" onclick="closeIdea()">← Back to Ideas</button>
+
+        <div class="detail-card">
+          <div class="row-title-line">
+            <span class="page-pill">${esc(bp.page_name)}</span>
+            ${idea.series_tag ? `<span class="series-pill">${esc(idea.series_tag)}</span>` : ""}
+            <span class="pot-badge">${esc(idea.potential || "Very High")}</span>
+            ${bp.fallback_used ? `<span class="pot-badge" style="background:rgba(245,158,11,0.14);color:#fbbf24;border-color:rgba(245,158,11,0.4);">⚠ Fallback Template</span>` : ""}
+          </div>
+          <h2>${esc(idea.title)}</h2>
+          <div class="meta-grid">
+            <div class="meta-box"><div class="meta-label">0–2s Hook</div>${esc(idea.hook)}</div>
+            <div class="meta-box"><div class="meta-label">Why It Hits</div>${esc(idea.why_it_hits)}</div>
+            <div class="meta-box"><div class="meta-label">Share Trigger</div>${esc(idea.share_trigger)}</div>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <div class="prompt-bar">
+            <div class="tabs">
+              ${prompts.map((pr, i) => `
+                <button class="tab ${i === active ? "active" : ""}" data-grp="${key}" onclick="switchTab('${key}', ${i})">
+                  ${esc(pr.label)}
+                </button>`).join("")}
+            </div>
+            <button class="copy-main" onclick="copyText(document.getElementById('pre-${key}').textContent, this)">Copy Master Prompt</button>
+          </div>
+          <pre id="pre-${key}">${esc(activeText)}</pre>
+        </div>
+
+        <div class="detail-card">
+          <div class="meta-label" style="margin-bottom:10px;">Titles &amp; Captions — Click any item to inspect its SEO Score</div>
+          <div class="seo-split">
+            <div class="cap-list">
+              ${capItems.map(([k, lbl, val]) => {
+                const s = computeSeoScore(val, k, bp.page_id);
+                const sel = k === activeCap[0] ? "selected" : "";
+                return `<div class="cap-item ${sel}" onclick="SELECTED_CAP_KEY='${k}'; renderContent();">
+                  <div class="cap-top">
+                    <span>${esc(lbl)}</span>
+                    <div style="display:flex;gap:8px;align-items:center;">
+                      <span class="cap-score-mini">SEO ${s.score}/100</span>
+                      <button class="btn" style="padding:2px 8px;font-size:11px;" onclick="event.stopPropagation(); copyCap('${k}', this)">Copy</button>
+                    </div>
+                  </div>
+                  <div class="cap-body">${esc(val)}</div>
+                </div>`;
+              }).join("")}
+            </div>
+
+            <div class="seo-panel">
+              <div class="meta-label">SEO Score · ${esc(activeCap[1])}</div>
+              <div class="seo-big">${seo.score} <span style="font-size:15px;color:var(--muted);">/ 100 · ${seo.grade}</span></div>
+              <div class="seo-sub">Scored against live YouTube &amp; Google Autocomplete keywords</div>
+              ${seo.checks.map(c => `
+                <div class="seo-check">
+                  <span style="color:var(--muted);">${esc(c.label)}</span>
+                  <span style="font-weight:600;">${esc(c.val)}</span>
+                </div>`).join("")}
+              <div class="meta-label" style="margin-top:12px;">Matched Search Keywords</div>
+              <div class="kw-wrap">
+                ${seo.keywords.length ? seo.keywords.map(k => `<span class="kw-pill">${esc(k)}</span>`).join("") : '<span style="font-size:12px;color:var(--muted);">Run Generate Ideas to pull live autocomplete keywords</span>'}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>`;
+    }
+
+    function renderContent() {
+      const root = document.getElementById("content");
+      if (SELECTED_PAGE === "__settings__") {
+        const c = STATE.config || {};
+        root.innerHTML = `<div class="settings-card">
+          <div class="field"><label>AI Provider</label>
+            <select id="cfg-provider">
+              <option value="auto" ${c.ai_provider === "auto" ? "selected" : ""}>Auto (Gemini -> Groq -> Meta -> OpenAI)</option>
+              <option value="gemini" ${c.ai_provider === "gemini" ? "selected" : ""}>Google Gemini (Free)</option>
+              <option value="groq" ${c.ai_provider === "groq" ? "selected" : ""}>Groq (Free)</option>
+              <option value="meta" ${c.ai_provider === "meta" ? "selected" : ""}>Meta Model API (Muse)</option>
+              <option value="openai" ${c.ai_provider === "openai" ? "selected" : ""}>OpenAI</option>
+            </select>
+          </div>
+          <div class="field"><label>Meta API Key</label><input id="cfg-meta" type="password" value="${esc(c.meta_api_key)}" /></div>
+          <div class="field"><label>Gemini API Key (Free)</label><input id="cfg-gemini" type="password" value="${esc(c.gemini_api_key)}" /></div>
+          <div class="field"><label>Groq API Key (Free)</label><input id="cfg-groq" type="password" value="${esc(c.groq_api_key)}" /></div>
+          <div class="field"><label>OpenAI API Key</label><input id="cfg-openai" type="password" value="${esc(c.openai_api_key)}" /></div>
+          <div class="field"><label>YouTube API Key (Optional)</label><input id="cfg-yt" type="password" value="${esc(c.youtube_api_key)}" /></div>
+          <div class="field"><label>Apify Token (Optional)</label><input id="cfg-apify" type="password" value="${esc(c.apify_token)}" /></div>
+          <div class="field"><label>GitHub Overnight Raw URL (Optional)</label><input id="cfg-gh" value="${esc(c.github_briefing_url)}" /></div>
+          <div class="field"><label>GitHub Token (For Private Repo Sync)</label><input id="cfg-ghtok" type="password" value="${esc(c.github_token)}" /></div>
+          <div class="field"><label>Ideas Per Page</label><input id="cfg-count" type="number" min="1" max="10" value="${c.ideas_per_page || 2}" /></div>
+          <div class="settings-actions"><button class="btn primary" onclick="saveSettings()">Save</button></div>
+        </div>`;
+        return;
+      }
+
+      if (!STATE.briefing || !STATE.briefing.pages) {
+        root.innerHTML = `<div class="empty">Select a page on the left and click <b>Generate Ideas</b>.</div>`;
+        return;
+      }
+
+      if (OPEN_IDEA) {
+        renderDetail(root);
+        return;
+      }
+
+      const pages = STATE.briefing.pages.filter(p => !SELECTED_PAGE || p.page_id === SELECTED_PAGE);
+      let rows = "";
+
+      for (const p of pages) {
+        (p.ideas || []).forEach((idea, idx) => {
+          const key = `${p.page_id}-${idx}`;
+          if (DISMISSED[key]) return;
+          const isFav = !!FAVS[key];
+          rows += `<div class="idea-row">
+            <div class="row-left">
+              <div class="row-title-line">
+                <span class="row-title">${esc(idea.title)}</span>
+                ${idea.series_tag ? `<span class="series-pill">${esc(idea.series_tag)}</span>` : ""}
+                ${!SELECTED_PAGE ? `<span class="page-pill">${esc(p.page_name)}</span>` : ""}
+              </div>
+              <div class="row-desc">${esc(idea.why_it_hits || idea.hook)}</div>
+            </div>
+            <div class="row-right">
+              ${p.fallback_used ? `<span class="pot-badge" style="background:rgba(245,158,11,0.14);color:#fbbf24;border-color:rgba(245,158,11,0.4);">Fallback</span>` : `<span class="pot-badge">${esc(idea.potential || "Very High")}</span>`}
+              <button class="open-btn" onclick="openIdea('${p.page_id}', ${idx})">Open Idea</button>
+              <button class="icon-btn ${isFav ? "fav" : ""}" title="Favorite" onclick="toggleFav('${key}', event)">${isFav ? "♥" : "♡"}</button>
+              <button class="icon-btn" title="Dismiss" onclick="dismissIdea('${key}', event)">×</button>
+            </div>
+          </div>`;
+        });
+      }
+
+      root.innerHTML = rows ? `<div class="idea-list">${rows}</div>` : `<div class="empty">No ideas for this page yet. Click <b>Generate Ideas</b>.</div>`;
+    }
+
+    async function saveSettings() {
+      const payload = {
+        ...STATE.config,
+        ai_provider: document.getElementById("cfg-provider").value,
+        meta_api_key: document.getElementById("cfg-meta").value.trim(),
+        gemini_api_key: document.getElementById("cfg-gemini").value.trim(),
+        groq_api_key: document.getElementById("cfg-groq").value.trim(),
+        openai_api_key: document.getElementById("cfg-openai").value.trim(),
+        youtube_api_key: document.getElementById("cfg-yt").value.trim(),
+        apify_token: document.getElementById("cfg-apify").value.trim(),
+        github_briefing_url: document.getElementById("cfg-gh").value.trim(),
+        github_token: document.getElementById("cfg-ghtok").value.trim(),
+        ideas_per_page: parseInt(document.getElementById("cfg-count").value || "2", 10),
+      };
+      await fetch("/api/config", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
+      STATE.config = payload;
+      alert("Saved.");
+    }
+
+    async function runPipeline() {
+      const btn = document.getElementById("btn-run");
+      btn.disabled = true;
+      document.getElementById("header-sub").textContent = "Researching & generating...";
+      try {
+        const pageId = (SELECTED_PAGE && SELECTED_PAGE !== "__settings__") ? SELECTED_PAGE : null;
+        const res = await fetch("/api/run", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ page_id: pageId }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || "Failed");
+        STATE.briefing = data.briefing;
+        OPEN_IDEA = null;
+        renderNav();
+        renderHeader();
+        renderContent();
+      } catch (e) {
+        alert(e.message);
+        renderHeader();
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    async function syncCloud() {
+      document.getElementById("header-sub").textContent = "Syncing...";
+      const res = await fetch("/api/sync", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
+      const data = await res.json();
+      if (!res.ok) { alert(data.error || "Sync failed"); renderHeader(); return; }
+      STATE.briefing = data.briefing;
+      OPEN_IDEA = null;
+      renderNav();
+      renderHeader();
+      renderContent();
+    }
+
+    loadState();
+  </script>
+</body>
+</html>
