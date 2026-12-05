@@ -1,0 +1,1562 @@
+{
+  "generated_at": "2026-12-05T09:54:45.059072+00:00",
+  "engine": "Offline Demo (Add free Gemini/Meta/Groq key in Settings for fresh AI ideas)",
+  "research": {
+    "researched_at": "2026-12-05T09:54:45.056738+00:00",
+    "sources_active": {
+      "google_trends": true,
+      "google_news": true,
+      "reddit": true,
+      "hacker_news": true,
+      "wikipedia": true,
+      "youtube_autocomplete": true,
+      "google_autocomplete": true,
+      "youtube_api": false,
+      "apify_socials": false
+    },
+    "global_signals": [
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "sabrina carpenter",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "bitcoin price elon musk",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "5000+",
+        "snippet": "Breakout search trend (5000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "denver weather snow forecast",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "1000+",
+        "snippet": "Breakout search trend (1000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "beach hazards statement",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "jaden smith",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "invincible",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "miles teller",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "meghan markle",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "today wordle hints",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "mackenzie shirilla",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Warren Buffett",
+        "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+        "metric": "208,979 views/day",
+        "score_num": 208979,
+        "snippet": "Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. As a result of his success, Buffett was dubbed \"the greatest investor"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Michael Caine",
+        "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+        "metric": "208,019 views/day",
+        "score_num": 208019,
+        "snippet": "Sir Michael Caine was an English actor. Known for his distinctive leading man roles, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. His accolades includ"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Jensen Huang",
+        "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
+        "metric": "175,820 views/day",
+        "score_num": 175820,
+        "snippet": "Jen-Hsun \"Jensen\" Huang is a Taiwanese and American electrical engineer and business executive who is the cofounder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Maatrubhumi: May War Rest in Peace",
+        "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
+        "metric": "162,602 views/day",
+        "score_num": 162602,
+        "snippet": "Maatrubhumi: May War Rest in Peace is a 2026 Indian Hindi-language war film directed by Apoorva Lakhia and produced by Salman Khan under Salman Khan Films banner. The film stars Salman Khan in the lead role, alongside Ch"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Deaths in 2026",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+        "metric": "137,562 views/day",
+        "score_num": 137562,
+        "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Ramayana (2026 film)",
+        "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+        "metric": "154,535 views/day",
+        "score_num": 154535,
+        "snippet": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "John Kennedy (Louisiana politician)",
+        "url": "https://en.wikipedia.org/wiki/John_Kennedy_(Louisiana_politician)",
+        "metric": "106,377 views/day",
+        "score_num": 106377,
+        "snippet": "John Neely Kennedy is an American politician and attorney who has served as the junior United States senator from Louisiana since 2017. A member of the Republican Party, he served as the Louisiana State Treasurer from 20"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Chi McBride",
+        "url": "https://en.wikipedia.org/wiki/Chi_McBride",
+        "metric": "95,361 views/day",
+        "score_num": 95361,
+        "snippet": "Kenneth \"Chi\" McBride was an American actor. He appeared in several films, where he was known primarily as a character actor, and in television, where he had numerous starring roles."
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "List of highest-grossing Indian films",
+        "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
+        "metric": "93,821 views/day",
+        "score_num": 93821,
+        "snippet": "This ranking lists the highest-grossing Indian films produced by Indian cinema, based on conservative global box office estimates as reported by organisations classified as green by Wikipedia. The figures are not adjuste"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Eetha",
+        "url": "https://en.wikipedia.org/wiki/Eetha",
+        "metric": "90,311 views/day",
+        "score_num": 90311,
+        "snippet": "Eetha is a 2026 Indian Hindi-language musical dance biographical film directed by Laxman Utekar, who also co-produced with Dinesh Vijan and Karishma Sharma under Maddock Films and Kathputli Creations. It stars Shraddha K"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Scene (2026 film)",
+        "url": "https://en.wikipedia.org/wiki/Scene_(2026_film)",
+        "metric": "87,989 views/day",
+        "score_num": 87989,
+        "snippet": "Scene is a 2026 Indian Tamil-language action comedy film written and directed by Jithu Madhavan. Produced by Suriya and Jyothika's 2D Entertainment and the newly established Zhagaram Studios, the film stars Suriya, Nasle"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Lisa Bonet",
+        "url": "https://en.wikipedia.org/wiki/Lisa_Bonet",
+        "metric": "87,300 views/day",
+        "score_num": 87300,
+        "snippet": "Lilakoi Moon is an American actress. She is best known for portraying Denise Huxtable on the sitcom The Cosby Show (1984–1992), for which she earned widespread acclaim and a nomination for the Primetime Emmy Award for Ou"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Nidal Hasan",
+        "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
+        "metric": "83,110 views/day",
+        "score_num": 83110,
+        "snippet": "Nidal Malik Hasan is an Arab American mass murderer and former U.S. Army major who shot and killed 13 people and wounded 32 others at the 2009 Fort Hood shooting. At the time of the shooting, he was a psychiatrist in the"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Emma Corrin",
+        "url": "https://en.wikipedia.org/wiki/Emma_Corrin",
+        "metric": "80,193 views/day",
+        "score_num": 80193,
+        "snippet": "Emma Louise Corrin is an English actor who has worked on stage and screen. They gained international recognition for portraying Diana, Princess of Wales, in the fourth season of the Netflix historical drama The Crown (20"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Avengers: Doomsday",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+        "metric": "79,604 views/day",
+        "score_num": 79604,
+        "snippet": "Avengers: Doomsday is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be th"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Google Play Integrity locks out alternative operating systems",
+        "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+        "metric": "156 pts",
+        "score_num": 156,
+        "snippet": "HN discussion (28 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc/",
+        "metric": "575 pts",
+        "score_num": 575,
+        "snippet": "HN discussion (270 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+        "url": "https://bspicesim.com/",
+        "metric": "100 pts",
+        "score_num": 100,
+        "snippet": "HN discussion (28 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "What broke when I enabled PQC for Git and SSH",
+        "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+        "metric": "104 pts",
+        "score_num": 104,
+        "snippet": "HN discussion (42 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Making cement in seconds just needs a big microwave",
+        "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+        "metric": "13 pts",
+        "score_num": 13,
+        "snippet": "HN discussion (2 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "NSA, NIST, and post-quantum cryptography",
+        "url": "https://blog.cr.yp.to/20220805-nsa.html",
+        "metric": "63 pts",
+        "score_num": 63,
+        "snippet": "HN discussion (9 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "url": "https://an.dywa.ng/ecc.html",
+        "metric": "890 pts",
+        "score_num": 890,
+        "snippet": "HN discussion (612 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+        "url": "https://andonlabs.com/evals/mmm-bench",
+        "metric": "114 pts",
+        "score_num": 114,
+        "snippet": "HN discussion (78 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+        "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+        "metric": "258 pts",
+        "score_num": 258,
+        "snippet": "HN discussion (103 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+        "metric": "190 pts",
+        "score_num": 190,
+        "snippet": "HN discussion (113 comments)"
+      }
+    ],
+    "page_signals": {
+      "nature-ambience-demo": [
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUF9NWVlDQ2ZpeWx5S1dhT1h1TnJxdkdFdnVnVVFiT1JSVXliVVBZaEUtYm1FblNKTVljeTlsNko4a01tbGZuR2hnX0p6LTRacW9HMkRmZUc0VEhDV2NzdmFZbXloc3ZpblJtSG9pUmdqX0owekdjbFRfYlhMT0w2Z2NnbFlueVRaSDVMRjRB?oc=5",
+          "metric": "Tue, 27 Oct 2026 07:00:00 GMT",
+          "snippet": "DAWN's EP Merges Korean Heritage with Nature&nbsp;&nbsp;조선일보"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Nature Sounds - Planeta.com",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NNHR6azJEZ2tkWDZvcUd4dG94MzVMZ0tFNG5UcncyTGhGdzRGVFlIa2QySlU3aC1uUlFkX0VuNEhkbnp6aHV3SmZpbGRqN1U?oc=5",
+          "metric": "Wed, 05 Aug 2026 07:00:00 GMT",
+          "snippet": "Nature Sounds&nbsp;&nbsp;Planeta.com"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Rainy Forest Cabin 🌧️ Cozy Rain Sounds for Sleep, Relaxation & Stress Relief | 2K - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xdk12TDNhY2hVZVRUckxTQmI1b19ZNkNtYlptQmRUVXFqVWU4MHRZWmFwYUhxOHBVSmx2R2Z1dnlxWXNweWdsQmh5NW1iZFRxb3daMU1wY3Z2aDNl?oc=5",
+          "metric": "Thu, 15 Oct 2026 07:00:00 GMT",
+          "snippet": "Rainy Forest Cabin 🌧️ Cozy Rain Sounds for Sleep, Relaxation & Stress Relief | 2K&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Mindfulness Moments - Misty Morning (Meditation & Mindfulness Prompt) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tMVNkVTJTYkRzTTFVdkFiRFpyVEtZeVNVcFV6VUJiZ1ktTFY5Q3luSTZKdkJubHlEYU5BYlpVNGFmZkJsMS1NazBDbHlhNEsxa3YtZy10NFcydmFn?oc=5",
+          "metric": "Mon, 08 Jun 2026 07:00:00 GMT",
+          "snippet": "Mindfulness Moments - Misty Morning (Meditation & Mindfulness Prompt)&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Virtual Window | 雨に霞む古い街並み| Quiet Old Street | Japanese Cozy Rain Sounds |雨の景色ライブ壁紙(1 h) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzckMtRE9qWGJBUHczbmdQa1RoTV9WZWU5b3UzVjh2Z1JBa0k1UWFtdEM2QnhyVHpwdmdlc21ud01SRWJZWmtvQ3VRM2ZjZHVCZnNISDlJc09SdFct?oc=5",
+          "metric": "Tue, 07 Apr 2026 07:00:00 GMT",
+          "snippet": "Virtual Window | 雨に霞む古い街並み| Quiet Old Street | Japanese Cozy Rain Sounds |雨の景色ライブ壁紙(1 h)&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos - TechGraph",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUpuY0xTOTUxRWFQVEpLRE0td1VNakd0RFBmNkFVMVJkU0RTSnU2a2JINjdOQWVDdGJRRUhyNE9OaXg4Q2pneEIyU1dPaDJZZGt1YnZZN0F6bVVnZXVSRlZnR1JUa3VLWUhiaVE0WlVDY29MOG0zYW12cWxjeW1CNzVuaFVKZlliUXRGTjNJLUN5QQ?oc=5",
+          "metric": "Wed, 21 Oct 2026 07:00:00 GMT",
+          "snippet": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos&nbsp;&nbsp;TechGraph"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "No view or cozy nook? An ambiance video can zhuzh up your reading time. - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnh6ZFpGdS1UaFZtYk9WVW9aUmRYNUxYYndlWDV5MXJHNHBiUEFZbV81SmR3N3dManNVTng2V01CbzRFM0NkdUhWWVNDM0NvcWdiTXBfSVRiUVpvMTUzZXRtcnM2RG5vbUE2b05WMExuUGFjTHJHQy1rTFdYU3pZdklTODlyQ3hCYWVHTGtIWQ?oc=5",
+          "metric": "Sat, 10 Jan 2026 08:00:00 GMT",
+          "snippet": "No view or cozy nook? An ambiance video can zhuzh up your reading time.&nbsp;&nbsp;The Washington Post"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "50 Fall iPhone Wallpapers That'll Instantly Make You Feel Cozy - Popsugar",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSNzhzbmdoaTlzSlc2M2JvTGxrSHlyWktjcTk2MUpJeWFUUG1xam5VbmZ6RENKbkRkbW4wU20wVXl1TmhOWUp4aV9CR2pyS1QtdVl6aXFaSl9qLTd3TnhuanVRZC1VdFNKVGJXT0d5dmR0UEk?oc=5",
+          "metric": "Wed, 19 Oct 2022 07:00:00 GMT",
+          "snippet": "50 Fall iPhone Wallpapers That'll Instantly Make You Feel Cozy&nbsp;&nbsp;Popsugar"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Relieve Anxiety & Sleep Instantly with Calm Rain at Night | Rain Sounds for Insomnia & Stress Relief - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aLTV4QnV2dGpVUnJDZUdBeDdQNms4bnNLRFpQVjdXbVBYZEJmaWc5V0EtNllOTnNQWlJKWFpDZ2ZBczdER0xadko4dVcxdVprUjN6bkxR?oc=5",
+          "metric": "Thu, 03 Dec 2026 01:00:13 GMT",
+          "snippet": "Relieve Anxiety & Sleep Instantly with Calm Rain at Night | Rain Sounds for Insomnia & Stress Relief&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Misty Forest Mountain River Rapids | 4K White Noise Nature Sounds for Sleep and Relaxation - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzdV9BVDlTa1VwOGYwWGlGOU5Vb183Sl93b0h2S2ZFVFdXQWtZNmdlWlZJSl9ISjRiU0ZTOU93dnlPNDZ5XzNCcjlzUC1xUnU4dm9KNTRR?oc=5",
+          "metric": "Mon, 30 Sep 2024 13:45:47 GMT",
+          "snippet": "Misty Forest Mountain River Rapids | 4K White Noise Nature Sounds for Sleep and Relaxation&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Misty Forest River with Birdsong | Gentle Stream & Relaxing Nature Sounds for Sleep & Focus - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PcUZkWDE3Z1FXUTZBM2JwNlNJZ2JiRFg1WE51UnpGYnI5Z0x4MXNFT1Y3UzlLTEVTclNFejZfaTRyNVdKR3BuRHlYOUg1elQ1Z2poQ29n?oc=5",
+          "metric": "Mon, 03 Feb 2025 13:28:02 GMT",
+          "snippet": "Misty Forest River with Birdsong | Gentle Stream & Relaxing Nature Sounds for Sleep & Focus&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Reddit (Search) r/EarthPorn",
+          "platform": "Reddit",
+          "title": "What a beautiful fall we had that one day earlier this month. Taken on the Lower Mountain Fork River in Broken Bow, OK. (6864x4105) OC - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObnE5ZDhHcjRZX05vM3BPQ0VqMXZnUHdEZC1TblBDUFFUTlRKYTVfeEFtdkpGTGczSWtzeExsTzJRYnozVkU2bUdWUjRvdlV5eEhHSlJNTWNMZTR3M1VXd2YyVEpIMjVEb3Bvak5ZS29MSHVKbE9UN0NYM2lPY3d1MWNwTVhYNDM3NE9mWTVPd3lsQ01VY2U3RmowOF8tVXdJeEdF?oc=5",
+          "metric": "Tue, 20 Nov 2018 08:00:00 GMT",
+          "snippet": "What a beautiful fall we had that one day earlier this month. Taken on the Lower Mountain Fork River in Broken Bow, OK. (6864x4105) OC&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/EarthPorn",
+          "platform": "Reddit",
+          "title": "I feel like the Great Plains often get overlooked in lieu of more imposing scenery - Scenic, South Dakota [OC][4032x3024] - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObV9uR29Cd2M1cFFvTmVYSGxIMEJiYkVIeTRGWmRyNWxSQUJyNTdfWkxLYlZlSW1TNmNPNWIxZWFWRzUxVk1HUjJGa3RyX0Itc0FjWm5zMUtQY2tnZk9KcXRseFlmcjhUWWxLVW85YUtTcmFMMktLZGhXYVVZVVdpdjVqTzYzaWhLaW1jZVRWT2Jvb0VtMGFSV2g0cmYzRzRPWkdr?oc=5",
+          "metric": "Fri, 15 Mar 2019 07:00:00 GMT",
+          "snippet": "I feel like the Great Plains often get overlooked in lieu of more imposing scenery - Scenic, South Dakota [OC][4032x3024]&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/EarthPorn",
+          "platform": "Reddit",
+          "title": "EarthPorn: Amazing images of light and landscape - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHckxJeWtNb1pyMmRiZXMzazczMlljODV1X0ZmbVExbkF0ODA0LVFKcG9xc1ROVmdyWGRyaVBobF9jUFpRanAxa1l4QQ?oc=5",
+          "metric": "Fri, 29 Nov 2013 03:05:02 GMT",
+          "snippet": "EarthPorn: Amazing images of light and landscape&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/EarthPorn",
+          "platform": "Reddit",
+          "title": "sunrise on Lanikai Beach overlooking the Mokulua Islands, Oahu, Hawaii [OC] [4608 x 2184] - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3JwVDMxTnYtZkxjNktkcWI3MXh3VFNyNmRBZ3FTcFhwU2ZlcWxidmNXSkpfX0JKTWZSZWFiZHBzdkpFdTczQ1pySDJwOXVCSjdnZzVzTGpnLUFGT0Z6UWN3b3o2dWxGMkhNNEU1NnJjVXFEZk9iMzlJWldKWnJuem9OaTh0U05vd295UUpEYXluRUhCWldaZWZ1OS04RmtWRlE?oc=5",
+          "metric": "Fri, 11 Mar 2022 08:00:00 GMT",
+          "snippet": "sunrise on Lanikai Beach overlooking the Mokulua Islands, Oahu, Hawaii [OC] [4608 x 2184]&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/EarthPorn",
+          "platform": "Reddit",
+          "title": "Lago di Sorapis, Italian Dolomites, province of Belluno, Italy. {OC} (2400x3000) - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmdUMENBQ1VZVnBnV05nLUVQWE04cGJqdnJleExzRjZraUZsaE45RndvZlJjWUIxX0xfZExtMXQ3WUZBS1NiMjRZRTNzYUVCLVhZSVFYSFFsN0FXdEkzZTZiNDU5RjNyWXRTeUtDMVM5SHI1ZERsZGdaQlJHMExPb29TVElCQWlHUUJMZjgteEM4UlotU21MdEZ0XzFFdjg?oc=5",
+          "metric": "Mon, 31 Jul 2023 07:00:00 GMT",
+          "snippet": "Lago di Sorapis, Italian Dolomites, province of Belluno, Italy. {OC} (2400x3000)&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/raining",
+          "platform": "Reddit",
+          "title": "Sheltering from a sudden shower - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVHdqaFpPaGpXMHFhbE1BZ2hEUDNydVZPWVRKN1BLSHNYRnVJejdyd2VibkY1bWNOYmtDSkdRNWlNUVpFR25reG5tS2FhdGtIeUV5dUljLWVhaXhQaVgwQXZTQWNYS1hKR21Fc05OZUpORnVvQmpnSk5UMFpEUi1NOXFKVEZrZk8tV1E?oc=5",
+          "metric": "Tue, 01 Dec 2026 04:13:53 GMT",
+          "snippet": "Sheltering from a sudden shower&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/raining",
+          "platform": "Reddit",
+          "title": "Stuck in the car during heavy rain and strong winds. - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3dGNWFfeVhNTkprbFRQS25MXzJXMHUweWczWHM3WjVVblRFbEdaQ1lyS1Fra1J2MHJNS3hXblBBdkVMX0JYNmtLcmtZOVNuVUVzdFpzTHVrWDdMRDhnd3BZTzA3Tk9nem1Wa25DalZkT2p0X3pOMDRpUHJVdVJaWjFYc29vQV9hMkU3aGJsU1Ytd1RFd3JaTE9EUQ?oc=5",
+          "metric": "Sun, 19 Mar 2017 07:00:00 GMT",
+          "snippet": "Stuck in the car during heavy rain and strong winds.&nbsp;&nbsp;Reddit"
+        }
+      ],
+      "cozy-cooking-demo": [
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The New York Times. . Chilly weather? We have options. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5",
+          "metric": "Fri, 13 Nov 2026 08:00:00 GMT",
+          "snippet": "The New York Times. . Chilly weather? We have options.&nbsp;&nbsp;Facebook"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5",
+          "metric": "Thu, 10 Sep 2026 07:00:00 GMT",
+          "snippet": "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead&nbsp;&nbsp;The Pioneer Woman"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The New York Times. . Warm weather? We have options. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa3B1YVlQNkFBVmhZZ3o4TVlXUUtaQTlfcDBHaURSQUlrdzFYRFFxbUVHTTJRemxRQ01mcGp4SzZnX1dyN0Y3cks5MHZ1TTlaeF9yR1dDYnFtMDlDR184eWdwN1ZYRU5LS01qeU54OVNXS3VhX0Z6dWxjaXphV0ZnVQ?oc=5",
+          "metric": "Sat, 07 Nov 2026 08:00:00 GMT",
+          "snippet": "The New York Times. . Warm weather? We have options.&nbsp;&nbsp;Facebook"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The New York Times. . Chilly weather? We have options. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSHA2UzZnUlR1cFpIaEdOVWd2RGt2TjktX2JYWTFRX1FaTjFUWGlmOTBxTEF1dUhjU0VBSjBLbnFFS2prdEpVbVdYaXlIR2hKVzZBREs4Vjc1Vk5WMXBBT2g1ZXdPRElxNm5FM2xtdGFxZWg5STN6LURrdFlLSlJYMQ?oc=5",
+          "metric": "Wed, 11 Nov 2026 08:00:00 GMT",
+          "snippet": "The New York Times. . Chilly weather? We have options.&nbsp;&nbsp;Facebook"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
+          "title": "Is there any youtube channels which have cozy snowing scenery that isn't AI? I always like to have some on my tv so I would like to find one. Something like this but not AI. Thanks in advance - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObFNiWWpwd2ltXzc3Tm14VmpRQTY1Y0xSZWhtVlFVNWZWUDJHSTRGcmhmSDdidllXRkdXM05IUFFpdHhaeTJLWE5faWJYd1oxOG5NWE9ra3A1bUpNcXphWXdoQXVrdHNGRm1TVTJpRTVuVUtQaVp2eUFiMUplNFAzOUEyTzRsWGhUMmxsSWhEalZaa2ktV01oag?oc=5",
+          "metric": "Fri, 24 Jan 2025 08:00:00 GMT",
+          "snippet": "Is there any youtube channels which have cozy snowing scenery that isn't AI? I always like to have some on my tv so I would like to find one. Something like this but not AI. Thanks in advance&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
+          "title": "Name the top 3 things you have done to make your home extra cozy - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWlBsMHhMc1ItRE03V0pDNnJodUc3eGYwWUo4Qmp0M0k4WHBpTDNZTDlvQnl4T2pGTnJhc2ZQQ2thUm4xTWkyMTNuR0xfb200cXVWTHlrME5IZ3ZwOE9JdWVNd3hOaWM4d2RtTnpyLS1tMmN4dVFOU1ZyQ0F0TDlUd25iMUt2Tk1EZEpCRDR2NVVDU2NzUkhvVC1XSnc?oc=5",
+          "metric": "Fri, 22 Aug 2025 07:00:00 GMT",
+          "snippet": "Name the top 3 things you have done to make your home extra cozy&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
+          "title": "How do i make my room more Cozy - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMGpJVVNKZVY1NEpUTjRHQlBPcWdWX2lKbllna0FidFRnNWt0WVItQlJVZmM4OElqMFRDNDlaUDdzcDdibmp1Y3BKUW5vcms3al9MY3pfcUt5Y1FJNVZ1WmY0UmhHRTNnSnNYdnBJLUVRTFhXMGl4eUdna1JsZ3hVa0Zldzk2dw?oc=5",
+          "metric": "Mon, 17 Nov 2025 08:00:00 GMT",
+          "snippet": "How do i make my room more Cozy&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
+          "title": "Has anyone found any cozy, affordable cardigans on Amazon? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcU5vdkhVNE9zUVJ2b2dWTU1laHdLSXBLT3hLd1lOa1hwSkNiTzRQbE5ZNlVVN3JqY2NSbmQxY3dQdW1DcUxLRHNpTk5FelFzeUxvYzdmajVPeW5LUnY1RDBlamFULWJ2Rlc2UE5rOFhVRlZOaUlWQnBYSFljLTZNbkNsZjlUMldpY2Roc1FHQWRaa3VLTE8zNDVlSE45Zw?oc=5",
+          "metric": "Sat, 22 Feb 2025 08:00:00 GMT",
+          "snippet": "Has anyone found any cozy, affordable cardigans on Amazon?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
+          "title": "cozy ikea recommendations? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53NXlGZXF2V0tKUGktT0dXZ2IyRFd4R2FKSVpkUWlzaHJpd2EwWXpxbUU5VG9vb1diVzhDNDVhWS02TEp4QkhJTHRMMGRiSlZkQWhmck9ET0xxMy1KR2xhWnN1MmtVUmtRQkFfQmhhZXNsVVNuSUZfYTFSMU5RQQ?oc=5",
+          "metric": "Fri, 29 Aug 2025 07:00:00 GMT",
+          "snippet": "cozy ikea recommendations?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The New York Times. . Warm weather? We have options. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRGl3ME1vN2xuYmM2VmpKQXBTbkVJeU1DblEybVlydmxWYW5hNG9iMTlwWC1VUEFiNWl0U3dib0JIemkxdnY3RUdwSmR5bThMcjB6d05TenRZS052Qm5KWUtjb0hxWkpCbmVBYmk0NUh4YnZ6WXIxM0prZUk3eTFFbA?oc=5",
+          "metric": "Thu, 12 Nov 2026 08:00:00 GMT",
+          "snippet": "The New York Times. . Warm weather? We have options.&nbsp;&nbsp;Facebook"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Satisfying Sweets ASMR | Lollipops chocolates and Candy | Tasty chocolate | @satisfyingsweets13 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uSGotU19EamJyVnR6NWxsdHVFczFjUUFROURqYWViQVBKcmhwNml1Y012R0l1Y2V4YktTci1zdmZHY2FES2Zxc00tMkJCdjZ3S0JGX1lB?oc=5",
+          "metric": "Thu, 20 Aug 2026 07:00:00 GMT",
+          "snippet": "Satisfying Sweets ASMR | Lollipops chocolates and Candy | Tasty chocolate | @satisfyingsweets13&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The New York Times. . A dish of royalty, tteokbokki consists of chewy Korean rice cakes (tteok) that are stir-fried (bokki) and slicked in a savory-sweet sauce. https://nyti.ms/3AnkGu9 - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0huRmNYcDN0bE5tZXpJdnFyYVRCZElHblQ2OEFLZ0JxVnBoQTVxM3RzZmVaQ2poNU90Mk55ZHNjVlZqemFORmk2bExJckk0ZGFiZ2ZHcTlnTG1UaEdFYmRVdTdiY2hTSHB4d25uWTZyM3VsZ1ZvRldlMnQxYnZBdzNGZ0VRcnQ5eHc?oc=5",
+          "metric": "Wed, 17 Aug 2022 07:00:00 GMT",
+          "snippet": "The New York Times. . A dish of royalty, tteokbokki consists of chewy Korean rice cakes (tteok) that are stir-fried (bokki) and slicked in a savory-sweet sauce. https://nyti.ms/3AnkGu9&nbsp;&nbsp;Facebook"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "These are the best creators on food TikTok you need to follow for mouth-watering content - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3d4QzZkMm1wR2lSdkdOOGc3R2s5bUVVblVaOEZNREtNT1JQT1cyQ2t3ZVlWdnNkYVlvdzZBbVNzbk01bTBMZWlRcGhEZGh3TTZfRlBjVVZnY1c2ZzlINmx4X0FNeEZuQUVpcmtrS1d1WV9BTzhVTkxUVGVULXFYTmdGVQ?oc=5",
+          "metric": "Thu, 26 Oct 2023 07:00:00 GMT",
+          "snippet": "These are the best creators on food TikTok you need to follow for mouth-watering content&nbsp;&nbsp;Business Insider"
+        },
+        {
+          "source": "Reddit (Search) r/FoodPorn",
+          "platform": "Reddit",
+          "title": "San Jose dim sum - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jYlZhSEgwLWdjX093OXlwa09JbFprY29ZSmExVkhmUWc3OUx4R2JoQzVhNEN1YmhwbjQ1ZG1LN2dyQ3VHNG56WHNrZ1hoR0VMQTQwS3E2NTdtaXNSWFNKYzVIT0t5M2dRZEszNkRaQVJINHZFcmdF?oc=5",
+          "metric": "Mon, 30 Nov 2026 18:43:13 GMT",
+          "snippet": "San Jose dim sum&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/FoodPorn",
+          "platform": "Reddit",
+          "title": "My porkchop from Perry's Steakhouse - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMlFWVkZDSTFURGlmMmlMM1Q2cUlHem5SejFEdzVNX1pLcVhnMEcycGtzUHhGOTdqLUpPalktLTlMSm1wN2xXczhBdE5FMXdaSG96NnlvSWtVMGF6NUo0SVEyUGNLOXVvZ0FHbXpTZnJLbUhWQy0yUWtLX1o4ZmJEdW9LbUVCSzNXTlhucg?oc=5",
+          "metric": "Sun, 22 Jan 2012 08:00:00 GMT",
+          "snippet": "My porkchop from Perry's Steakhouse&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/FoodPorn",
+          "platform": "Reddit",
+          "title": "(OC) Spicy ranch pretzels - a favorite fall snack! Recipe in comments - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMjd1YXZMM0M3UU9KSl8xajJZbFROSUJYR2xLVHctdEdpMmVaV2JZblNKR254Y2UyUUQ2Ukc4REZWRDdlbmpGRlRQWVNHNXBEWXp3bmVDUXk4d3ZDZF8xZnA2Wi0xS1Nob2lHZEVjblcyMlJ0dDEtUS1YRVp3M3hfSUtzbEtoa25JYW1FNXFjdXFmUG5paTFwamQyRC0?oc=5",
+          "metric": "Sat, 22 Oct 2022 07:00:00 GMT",
+          "snippet": "(OC) Spicy ranch pretzels - a favorite fall snack! Recipe in comments&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/FoodPorn",
+          "platform": "Reddit",
+          "title": "[Homemade] Slow braised Chuck roast, topped with red wine reduction sauce, gremolata, & creamy white-cheddar & black pepper polenta - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHNpdEJadTFxZXdtSFEwWldEWG8tTEN2Q0laMzJ5YUVST0VUNlIyeDlpSkpTNS1xaHVPNHUxVGptalB2U1M5dXdoQXp5NHRNaG9HS0UzZGFhb3lNbjlQNXZQcmhLcTdoNnA5c2dkZmg1bmp1TW9iX000cUxpcXI5YnhEWDV0U0lTWmVEWnEtdmJIMVFHTGJuX1JOZmhYbi1mZFNj?oc=5",
+          "metric": "Wed, 09 Oct 2024 07:00:00 GMT",
+          "snippet": "[Homemade] Slow braised Chuck roast, topped with red wine reduction sauce, gremolata, & creamy white-cheddar & black pepper polenta&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/FoodPorn",
+          "platform": "Reddit",
+          "title": "Nobu style miso black cod...minus a bite - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYnZaN2dDUWpRUngwZWR4SmNkczl5R095REZlS2FyWDhmeFBnaG91Q3JzeE1jNUQtT1FoVkRlOE1IR0QtRkM2MnNEai05LVNaNnJ6d01qODFiMHd2VjlGQnVleG9IN1BxbzNhTk9JNjhSU3VDbVRLdmduWkpoQzM3eUh5VWthaFpPeHBiancwUUczUQ?oc=5",
+          "metric": "Wed, 24 Feb 2021 08:00:00 GMT",
+          "snippet": "Nobu style miso black cod...minus a bite&nbsp;&nbsp;Reddit"
+        }
+      ],
+      "history-stories-demo": [
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5",
+          "metric": "Sat, 14 Nov 2026 08:00:00 GMT",
+          "snippet": "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was&nbsp;&nbsp;VICE"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5",
+          "metric": "Wed, 22 Jul 2026 07:00:00 GMT",
+          "snippet": "The Bizarre True Story Behind 'A Toxic Love Story'&nbsp;&nbsp;Time Magazine"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The Bizarre True Story of the Beach Boys’ Connection to Charles Manson - Mental Floss",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDJmR3NraHNoZWdoVXE1QXJfTm83SDM2T1U3azJMNzM3M0lpZGNPem54c3NJdG5TVHJQV3JLaFZfLWdkak95ZWJGenFhOThqREFhLTlTUzdTeXNmZlcyQTU0XzhENFJLUGdKYTVHNmJQbEI0N1RkV0o0eEdiT3QwYXVJaDNoT00?oc=5",
+          "metric": "Thu, 13 Aug 2026 07:00:00 GMT",
+          "snippet": "The Bizarre True Story of the Beach Boys’ Connection to Charles Manson&nbsp;&nbsp;Mental Floss"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "This Boy Has Baffled The Science Community. Did He Really Reincarnate To Solve His Own Murder? - All That's Interesting",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XampHNHZMVXZoc3RaNXd0YXVla2doOUYzR2RNZ2MweVhRSlpnb3hTV0JEQ1JuZGVnT214MjVETzluYmVlNG90eWZpSHFiMlBLZU1XV0Mxa0lpRUR5bklpMHpxX2tNNWs?oc=5",
+          "metric": "Fri, 24 Jul 2026 07:00:00 GMT",
+          "snippet": "This Boy Has Baffled The Science Community. Did He Really Reincarnate To Solve His Own Murder?&nbsp;&nbsp;All That's Interesting"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Everything You Know About The Middle Ages Is Wrong - Dan Jones (4K) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSUXNsTXN0Rmc0OWVEYndwR0wtbm9zaEJOZDNRMU5aVHJYWTkzZG00TC1Nd20teUNORUl6M1NMUnZwaUlKVzlfYkE4bnRuYm5vWnpBMXBn?oc=5",
+          "metric": "Thu, 03 Dec 2026 16:00:05 GMT",
+          "snippet": "Everything You Know About The Middle Ages Is Wrong - Dan Jones (4K)&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Chimamanda Ngozi Adichie: The Danger of a Single Story | TED - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90QUdnLWxObHNqT09LNnF6Q1ZucDdISVhtbHJxVmc3T2pJcDRVRERpX2lnb0NNUXdqYmVXUnV2OEdwSXFjbHdxSjRkdksyaUYxTk5PN0VR?oc=5",
+          "metric": "Wed, 07 Oct 2009 19:40:32 GMT",
+          "snippet": "Chimamanda Ngozi Adichie: The Danger of a Single Story | TED&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Dear athletes, whenu go back and forth just keep it playful. You ain’t gotta go crazy, I know I used to do it, but that don’t make it right. Alonzo help me win my 4th ring, I love that dude. We played like this all the time love you @iamzo33 and we still playing now . - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWc3BQQUVpS1lUdm4tN044UDJUOVVEVFIwUVRnUEJ2ZGYtMGswOFNqTHhxZ0d5d1o2QUtmUjJEalhueHVOTUFmMXJYdFUwVEwwbXE2RVR3?oc=5",
+          "metric": "Thu, 03 Dec 2026 05:39:13 GMT",
+          "snippet": "Dear athletes, whenu go back and forth just keep it playful. You ain’t gotta go crazy, I know I used to do it, but that don’t make it right. Alonzo help me win my 4th ring, I love that dude. We played like this all the t"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "National Geographic Books. . 🎶The greatest stories in history were told in Greek mythology…🎶\n\nBeyond illuminating mysteries of the unknown, Greek myths serve as moral guides, teaching kids the power of making good choices.\n\nUncover the epic tales that have captivated audiences for over 3,000 years: https://amzn.to/4dvGMfd - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPREZsMDU4WHlQV2piYjlWUVVXWFB1TFZOYmVWRkpwSDh1YnpDSG8xOTRYbWRDbGFYU1VtQ3ZqcnV6UGNYQkRpU2JkdTRZeE14aFNCY09YZkFaNW1HckRkWUp6aG5neDNfN09WZEs5TEo2NWpwLWJpbi0wN3BHUHVPSg?oc=5",
+          "metric": "Fri, 30 Aug 2024 07:00:00 GMT",
+          "snippet": "National Geographic Books. . 🎶The greatest stories in history were told in Greek mythology…🎶\n\nBeyond illuminating mysteries of the unknown, Greek myths serve as moral guides, teaching kids the power of making good choice"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Mythology: Timeless Tales of Gods and Heroes is a book written by Edith Hamilton, first published in 1942 by Little, Brown and Company. It has been reissued since then by several publishers, including its 75th-anniversary illustrated edition. The book retells stories of Greek, Roman, and Norse mythology drawn from a variety of sources, including lesser-known stories from Greek and Roman mythology and tales from Norse myths involving deities such as Odin, Thor, and Loki. Most editions include drawings by American illustrator Steele Savage.\n\nEdith Hamilton's \"Mythology\" is widely acclaimed for its ability to bring to life the Greek, Roman, and Norse myths that are the keystone of Western culture. The book has been praised for its role in inspiring human creativity from antiquity to the present and for providing readers with both entertainment and knowledge without an academically esoteric approach or literary pompousness. It is considered a touchstone for books on mythology and is a clas - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81b3hoZXMwY29jVTYxUzdXVWxkSnE0MGhiTU5JMmVtSVkwWmZ5TW1VcWdqYy03dzUxN3JKc09ONlVjT1VseGx3RFQ1T0hidDR1ZWV4SE5KbmhVLVJaZkVDb2UxeWRnMjNNSkpJUEdFZjZISUkzZ3hNWkZSTjI?oc=5",
+          "metric": "Fri, 23 May 2025 07:00:00 GMT",
+          "snippet": "Mythology: Timeless Tales of Gods and Heroes is a book written by Edith Hamilton, first published in 1942 by Little, Brown and Company. It has been reissued since then by several publishers, including its 75th-anniversar"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Here’s presenting enchanting tales of lesser-known demi-goddesses from Indian myth and folklore from twenty-two diverse voices in STREE SUTRA, edited by Koral Dasgupta. 🪔\n\nOrder your copy today 🤍 - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRlJrbEJrdTdsbG93N2xUS3hYRzhKYVU1YjJteFhXNXd0c2UxdDY0SGJuSkNkUVBKa1JnYUNxdExIa3RXQTF5OTdNUHhaeTJ3Mnk3anpXZ1ZIVURwTXhsbWNWOHp6bDhXUHpnVThiZzhTbWtLUW1Sb2Y4OGdGcFhJRV9VQVZMMXJ0eG5rOUk4bGFtVk83RlBXTGhuY1pSc1daMHFzdG8teVJqMFlMaVloM29hSjV1ZTQyQktXRHlIMkV2Y1R1Vk1wYm5LX1hzMGQ3Y3pORlNyOHpHaUhOelZDRw?oc=5",
+          "metric": "Thu, 10 Sep 2026 07:00:00 GMT",
+          "snippet": "Here’s presenting enchanting tales of lesser-known demi-goddesses from Indian myth and folklore from twenty-two diverse voices in STREE SUTRA, edited by Koral Dasgupta. 🪔\n\nOrder your copy today 🤍&nbsp;&nbsp;Facebook"
+        },
+        {
+          "source": "Reddit (Search) r/history",
+          "platform": "Reddit",
+          "title": "AMA: The Holodomor, Collectivisation and Stalinism with Daria Mattingly - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclpSdXlFbU9nd3dPV21FVjBqUWhoZk5WMTB5cGtpcmJBNnpPOXdZMzUwb1NLby1aUEtOX3dBSkg5akFaaENraHkyUVZmWEhyOGc5UDNFeEl1LXRGZldveW5JMUU4dElDX3BCdkVoTkVVSk5QLTVIU3NDUnN4MGtMNVdqLW5lWTdISWxVNzhfOVM1ektQUmxnQ2RPR2t6a1BO?oc=5",
+          "metric": "Tue, 01 Dec 2026 19:01:05 GMT",
+          "snippet": "AMA: The Holodomor, Collectivisation and Stalinism with Daria Mattingly&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/history",
+          "platform": "Reddit",
+          "title": "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5",
+          "metric": "Fri, 10 Nov 2017 08:00:00 GMT",
+          "snippet": "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/history",
+          "platform": "Reddit",
+          "title": "Are there any good kings? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YYkFfMUZ0UVFRVWFkMXRWVnktak1nQ1NXc2FhNEc4OUQ3OXJHSXVTTC1tRm5mdEVfVkR0WTBEUFNZLWwzbllKRUZpTTFCYUhGaG1aZF9YbEpucFFxcTZtUFJYb0VNN0VacFRJakNEdFljVG5tSVNkZlJPOXdFb1k?oc=5",
+          "metric": "Sat, 01 Dec 2018 08:00:00 GMT",
+          "snippet": "Are there any good kings?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/history",
+          "platform": "Reddit",
+          "title": "Will mystery of Amelia Earhart’s fate be solved at the bottom of a lagoon? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmxEa3VLLTM3Y3d1VEN6QXZwN1dkV1lWLUVRaHZhZzJnQ3ktQzlLbVl5a3kzODhqUUJTcEY5T0lQbUstak1YNkxXYUQxLTZaMWJ6cW1JZEJ3NEh3bWdKbGtYQUhFY0N2N1c1RDV3TDc4b211YllfbHhkeUE1bEdkcFhlcWtPazdsVFJMTUxqNGY1cHJ0YU1TY1o5N1RKam9GUHc?oc=5",
+          "metric": "Tue, 13 Oct 2026 07:00:00 GMT",
+          "snippet": "Will mystery of Amelia Earhart’s fate be solved at the bottom of a lagoon?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/history",
+          "platform": "Reddit",
+          "title": "What did Hitler do in his free time? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSUpTZldiQ1lhZThCMEt0VzJSY2xlV2c4b041UDJ1bW1ObElQTkFJX3c4RnlXenVfZmRZTVdDdnJWUFM0bmdWRkhpRkZ1cjBTMGVBQ3BNYWpkWGV2c3RPMjNGWkttNUtYSGxtNURmT19Ja2dEQkNhT3RnM1FkUDVBRTRvOTE3dnozMk1nQ2R3?oc=5",
+          "metric": "Wed, 12 Dec 2018 08:00:00 GMT",
+          "snippet": "What did Hitler do in his free time?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Adapting ‘The Odyssey’ Is a Challenge of Mythic Scale. Why Do We Keep Returning to This Ancient Epic? - Georgetown University",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZTE44OFZmRjRzWmVJZWZMNk5wbXJpaG5kVDFuMk5iNlRPUHpGU2YyTUp5c1VKaS1RdkZXNndHZHJKUkpIYXl1bGxKbGsxTWM1bjY5WmRGRjA1eHdBT0NJa2hKOVo0VTRsN0Q0LUlJY2R2UUk2UDRUMUhMWEY?oc=5",
+          "metric": "Thu, 09 Jul 2026 07:00:00 GMT",
+          "snippet": "Adapting ‘The Odyssey’ Is a Challenge of Mythic Scale. Why Do We Keep Returning to This Ancient Epic?&nbsp;&nbsp;Georgetown University"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Climate change to identity: The vital lessons in Metamorphoses, Ovid's 2,000-year-old poem - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT1NDaG54NGp5OFZVakVYTjNYa3dRQ0VyQ0d1LUhXMEJSUkJVcXBZbzFwcEdKYmtQaE40YUc2QS1qT2RtQ0V6N2paRkdxd0tWYVNWV1M0dVdCRlRZNTBRb3RzbTktTUJHQ3ZrdWgyTENzaWhqZXRmaC02dHI2RW5LS0pwRmp2cGNtWnN3NXlmQmxHX21XMjhzRUZ4d3EtUjBoTU5aRWl1NjU?oc=5",
+          "metric": "Wed, 18 Mar 2026 07:00:00 GMT",
+          "snippet": "Climate change to identity: The vital lessons in Metamorphoses, Ovid's 2,000-year-old poem&nbsp;&nbsp;BBC"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The Unknown Antoninus Liberalis Who Authored the Other Metamorphoses - TheCollector",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeDAtYlNxTTdiRlh1MG5USHZXNFBJVllGZHN2ZE5UUlNId2pCbDNNY0V1WUlGMnVsUVItQVN5dTdrR2FmT3NLSjJSVEp3aFRxeDIzckZRNFpqYU1ObE1sRlY0R3B3UXlBcXd2ZmxlWEZ0YVRBSjVLcUpHT2hxZXlvLVlR?oc=5",
+          "metric": "Thu, 18 Jun 2026 07:00:00 GMT",
+          "snippet": "The Unknown Antoninus Liberalis Who Authored the Other Metamorphoses&nbsp;&nbsp;TheCollector"
+        }
+      ]
+    },
+    "seo_keywords": {
+      "nature-ambience-demo": [
+        "cozy room ambience asmr rain on window",
+        "cozy raining background",
+        "cozy room ambience rain",
+        "misty forest sounds",
+        "misty forest background",
+        "misty forest ambience",
+        "misty woods ambience"
+      ],
+      "cozy-cooking-demo": [
+        "aesthetic dinner ideas",
+        "aesthetic dinner recipes",
+        "cozy cooking tiktok",
+        "satisfying cake eating asmr",
+        "satisfying dessert asmr",
+        "satisfying cake asmr"
+      ],
+      "history-stories-demo": [
+        "nobody knows real story",
+        "nobody knows the truth",
+        "nobody know my story",
+        "ancient myths and legends"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_id": "nature-ambience-demo",
+      "page_name": "Nature Ambience Demo",
+      "handles": {
+        "fb": "@YourNaturePage",
+        "ig": "@yournaturepage",
+        "yt": "@YourNatureChannel"
+      },
+      "slots": [
+        "2 Reels/day (FB)",
+        "1 Reel/day (IG)",
+        "Long-form (YT)"
+      ],
+      "signals_count": 18,
+      "fallback_used": true,
+      "engine": "Offline Fallback Template",
+      "ideas": [
+        {
+          "title": "Original Concept — Nature Ambience Demo",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Nature Ambience Demo (Moody ambient nature scenes + long-form sleep/study soundscapes)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Nature Ambience Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUF9NWVlDQ2ZpeWx5S1dhT1h1TnJxdkdFdnVnVVFiT1JSVXliVVBZaEUtYm1FblNKTVljeTlsNko4a01tbGZuR2hnX0p6LTRacW9HMkRmZUc0VEhDV2NzdmFZbXloc3ZpblJtSG9pUmdqX0owekdjbFRfYlhMT0w2Z2NnbFlueVRaSDVMRjRB?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Nature Ambience Demo (Variant 2)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Nature Ambience Demo (Moody ambient nature scenes + long-form sleep/study soundscapes)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Nature Ambience Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUF9NWVlDQ2ZpeWx5S1dhT1h1TnJxdkdFdnVnVVFiT1JSVXliVVBZaEUtYm1FblNKTVljeTlsNko4a01tbGZuR2hnX0p6LTRacW9HMkRmZUc0VEhDV2NzdmFZbXloc3ZpblJtSG9pUmdqX0owekdjbFRfYlhMT0w2Z2NnbFlueVRaSDVMRjRB?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Nature Ambience Demo (Variant 3)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Nature Ambience Demo (Moody ambient nature scenes + long-form sleep/study soundscapes)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Nature Ambience Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUF9NWVlDQ2ZpeWx5S1dhT1h1TnJxdkdFdnVnVVFiT1JSVXliVVBZaEUtYm1FblNKTVljeTlsNko4a01tbGZuR2hnX0p6LTRacW9HMkRmZUc0VEhDV2NzdmFZbXloc3ZpblJtSG9pUmdqX0owekdjbFRfYlhMT0w2Z2NnbFlueVRaSDVMRjRB?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Nature Ambience Demo (Variant 4)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Nature Ambience Demo (Moody ambient nature scenes + long-form sleep/study soundscapes)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Nature Ambience Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUF9NWVlDQ2ZpeWx5S1dhT1h1TnJxdkdFdnVnVVFiT1JSVXliVVBZaEUtYm1FblNKTVljeTlsNko4a01tbGZuR2hnX0p6LTRacW9HMkRmZUc0VEhDV2NzdmFZbXloc3ZpblJtSG9pUmdqX0owekdjbFRfYlhMT0w2Z2NnbFlueVRaSDVMRjRB?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Nature Ambience Demo (Variant 5)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Nature Ambience Demo (Moody ambient nature scenes + long-form sleep/study soundscapes)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Nature Ambience Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUF9NWVlDQ2ZpeWx5S1dhT1h1TnJxdkdFdnVnVVFiT1JSVXliVVBZaEUtYm1FblNKTVljeTlsNko4a01tbGZuR2hnX0p6LTRacW9HMkRmZUc0VEhDV2NzdmFZbXloc3ZpblJtSG9pUmdqX0owekdjbFRfYlhMT0w2Z2NnbFlueVRaSDVMRjRB?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Nature Ambience Demo (Variant 6)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Nature Ambience Demo (Moody ambient nature scenes + long-form sleep/study soundscapes)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Nature Ambience Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUF9NWVlDQ2ZpeWx5S1dhT1h1TnJxdkdFdnVnVVFiT1JSVXliVVBZaEUtYm1FblNKTVljeTlsNko4a01tbGZuR2hnX0p6LTRacW9HMkRmZUc0VEhDV2NzdmFZbXloc3ZpblJtSG9pUmdqX0owekdjbFRfYlhMT0w2Z2NnbFlueVRaSDVMRjRB?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Nature Ambience Demo (Variant 7)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Nature Ambience Demo (Moody ambient nature scenes + long-form sleep/study soundscapes)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Nature Ambience Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUF9NWVlDQ2ZpeWx5S1dhT1h1TnJxdkdFdnVnVVFiT1JSVXliVVBZaEUtYm1FblNKTVljeTlsNko4a01tbGZuR2hnX0p6LTRacW9HMkRmZUc0VEhDV2NzdmFZbXloc3ZpblJtSG9pUmdqX0owekdjbFRfYlhMT0w2Z2NnbFlueVRaSDVMRjRB?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Nature Ambience Demo (Variant 8)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Nature Ambience Demo (Moody ambient nature scenes + long-form sleep/study soundscapes)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Nature Ambience Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUF9NWVlDQ2ZpeWx5S1dhT1h1TnJxdkdFdnVnVVFiT1JSVXliVVBZaEUtYm1FblNKTVljeTlsNko4a01tbGZuR2hnX0p6LTRacW9HMkRmZUc0VEhDV2NzdmFZbXloc3ZpblJtSG9pUmdqX0owekdjbFRfYlhMT0w2Z2NnbFlueVRaSDVMRjRB?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Nature Ambience Demo (Variant 9)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Nature Ambience Demo (Moody ambient nature scenes + long-form sleep/study soundscapes)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Nature Ambience Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUF9NWVlDQ2ZpeWx5S1dhT1h1TnJxdkdFdnVnVVFiT1JSVXliVVBZaEUtYm1FblNKTVljeTlsNko4a01tbGZuR2hnX0p6LTRacW9HMkRmZUc0VEhDV2NzdmFZbXloc3ZpblJtSG9pUmdqX0owekdjbFRfYlhMT0w2Z2NnbFlueVRaSDVMRjRB?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Nature Ambience Demo (Variant 10)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Nature Ambience Demo (Moody ambient nature scenes + long-form sleep/study soundscapes)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Nature Ambience Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "DAWN's EP Merges Korean Heritage with Nature - 조선일보",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUF9NWVlDQ2ZpeWx5S1dhT1h1TnJxdkdFdnVnVVFiT1JSVXliVVBZaEUtYm1FblNKTVljeTlsNko4a01tbGZuR2hnX0p6LTRacW9HMkRmZUc0VEhDV2NzdmFZbXloc3ZpblJtSG9pUmdqX0owekdjbFRfYlhMT0w2Z2NnbFlueVRaSDVMRjRB?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "page_id": "cozy-cooking-demo",
+      "page_name": "Cozy Cooking Demo",
+      "handles": {
+        "fb": "@YourCookingPage"
+      },
+      "slots": [
+        "~18s Storyboard-first Cooking Reel"
+      ],
+      "signals_count": 18,
+      "fallback_used": true,
+      "engine": "Offline Fallback Template",
+      "ideas": [
+        {
+          "title": "Original Concept — Cozy Cooking Demo",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Cozy Cooking Demo (Cozy anime/illustrated comfort-food cooking Reels with natural ASMR sounds)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Cozy Cooking Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Cozy Cooking Demo (Variant 2)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Cozy Cooking Demo (Cozy anime/illustrated comfort-food cooking Reels with natural ASMR sounds)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Cozy Cooking Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Cozy Cooking Demo (Variant 3)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Cozy Cooking Demo (Cozy anime/illustrated comfort-food cooking Reels with natural ASMR sounds)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Cozy Cooking Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Cozy Cooking Demo (Variant 4)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Cozy Cooking Demo (Cozy anime/illustrated comfort-food cooking Reels with natural ASMR sounds)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Cozy Cooking Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Cozy Cooking Demo (Variant 5)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Cozy Cooking Demo (Cozy anime/illustrated comfort-food cooking Reels with natural ASMR sounds)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Cozy Cooking Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Cozy Cooking Demo (Variant 6)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Cozy Cooking Demo (Cozy anime/illustrated comfort-food cooking Reels with natural ASMR sounds)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Cozy Cooking Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Cozy Cooking Demo (Variant 7)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Cozy Cooking Demo (Cozy anime/illustrated comfort-food cooking Reels with natural ASMR sounds)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Cozy Cooking Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Cozy Cooking Demo (Variant 8)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Cozy Cooking Demo (Cozy anime/illustrated comfort-food cooking Reels with natural ASMR sounds)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Cozy Cooking Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Cozy Cooking Demo (Variant 9)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Cozy Cooking Demo (Cozy anime/illustrated comfort-food cooking Reels with natural ASMR sounds)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Cozy Cooking Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — Cozy Cooking Demo (Variant 10)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for Cozy Cooking Demo (Cozy anime/illustrated comfort-food cooking Reels with natural ASMR sounds)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for Cozy Cooking Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
+          ]
+        }
+      ]
+    },
+    {
+      "page_id": "history-stories-demo",
+      "page_name": "History Stories Demo",
+      "handles": {
+        "fb": "@YourHistoryPage",
+        "yt": "@YourHistoryChannel"
+      },
+      "slots": [
+        "~3-min YouTube Story + FB Shorts Cut"
+      ],
+      "signals_count": 18,
+      "fallback_used": true,
+      "engine": "Offline Fallback Template",
+      "ideas": [
+        {
+          "title": "Original Concept — History Stories Demo",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for History Stories Demo (~3-minute illustrated/stick-figure stories from verified history and mythology)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for History Stories Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — History Stories Demo (Variant 2)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for History Stories Demo (~3-minute illustrated/stick-figure stories from verified history and mythology)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for History Stories Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — History Stories Demo (Variant 3)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for History Stories Demo (~3-minute illustrated/stick-figure stories from verified history and mythology)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for History Stories Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — History Stories Demo (Variant 4)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for History Stories Demo (~3-minute illustrated/stick-figure stories from verified history and mythology)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for History Stories Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — History Stories Demo (Variant 5)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for History Stories Demo (~3-minute illustrated/stick-figure stories from verified history and mythology)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for History Stories Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — History Stories Demo (Variant 6)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for History Stories Demo (~3-minute illustrated/stick-figure stories from verified history and mythology)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for History Stories Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — History Stories Demo (Variant 7)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for History Stories Demo (~3-minute illustrated/stick-figure stories from verified history and mythology)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for History Stories Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — History Stories Demo (Variant 8)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for History Stories Demo (~3-minute illustrated/stick-figure stories from verified history and mythology)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for History Stories Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — History Stories Demo (Variant 9)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for History Stories Demo (~3-minute illustrated/stick-figure stories from verified history and mythology)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for History Stories Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+          ]
+        },
+        {
+          "title": "Original Concept — History Stories Demo (Variant 10)",
+          "series_tag": "Demo",
+          "potential": "High",
+          "hook": "0–2s: Immediate visual/story hook.",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "share_trigger": "Comment/tag prompt in final beat.",
+          "prompts": [
+            {
+              "label": "MASTER PROMPT",
+              "text": "Create a vertical 9:16 video for History Stories Demo (~3-minute illustrated/stick-figure stories from verified history and mythology)."
+            }
+          ],
+          "captions": {
+            "fb": "Fresh concept for History Stories Demo.",
+            "ig": "",
+            "yt": "",
+            "pinned_comment": "What do you think?"
+          },
+          "sources_used": [
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+          ]
+        }
+      ]
+    }
+  ]
+}
