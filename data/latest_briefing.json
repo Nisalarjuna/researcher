@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T09:54:45.059072+00:00",
+  "generated_at": "2026-12-06T09:35:03.122812+00:00",
   "engine": "Offline Demo (Add free Gemini/Meta/Groq key in Settings for fresh AI ideas)",
   "research": {
-    "researched_at": "2026-12-05T09:54:45.056738+00:00",
+    "researched_at": "2026-12-06T09:35:03.119369+00:00",
     "sources_active": {
       "google_trends": true,
       "google_news": true,
@@ -16,309 +16,309 @@
     },
     "global_signals": [
       {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "sabrina carpenter",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "bitcoin price elon musk",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "5000+",
-        "snippet": "Breakout search trend (5000+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "denver weather snow forecast",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "1000+",
-        "snippet": "Breakout search trend (1000+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "beach hazards statement",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "200+",
-        "snippet": "Breakout search trend (200+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "jaden smith",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "invincible",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "miles teller",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "meghan markle",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "200+",
-        "snippet": "Breakout search trend (200+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "today wordle hints",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "mackenzie shirilla",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Warren Buffett",
-        "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
-        "metric": "208,979 views/day",
-        "score_num": 208979,
-        "snippet": "Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. As a result of his success, Buffett was dubbed \"the greatest investor"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Michael Caine",
-        "url": "https://en.wikipedia.org/wiki/Michael_Caine",
-        "metric": "208,019 views/day",
-        "score_num": 208019,
-        "snippet": "Sir Michael Caine was an English actor. Known for his distinctive leading man roles, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. His accolades includ"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Jensen Huang",
-        "url": "https://en.wikipedia.org/wiki/Jensen_Huang",
-        "metric": "175,820 views/day",
-        "score_num": 175820,
-        "snippet": "Jen-Hsun \"Jensen\" Huang is a Taiwanese and American electrical engineer and business executive who is the cofounder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As"
+        "title": "Nidal Hasan",
+        "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
+        "metric": "525,694 views/day",
+        "score_num": 525694,
+        "snippet": "Nidal Malik Hasan was an American mass murderer and U.S. Army officer who shot and killed 13 people and wounded 32 others at the 2009 Fort Hood shooting. At the time of the shooting, he was a psychiatrist in the U.S. Arm"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Maatrubhumi: May War Rest in Peace",
         "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
-        "metric": "162,602 views/day",
-        "score_num": 162602,
-        "snippet": "Maatrubhumi: May War Rest in Peace is a 2026 Indian Hindi-language war film directed by Apoorva Lakhia and produced by Salman Khan under Salman Khan Films banner. The film stars Salman Khan in the lead role, alongside Ch"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Deaths in 2026",
-        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-        "metric": "137,562 views/day",
-        "score_num": 137562,
-        "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Ramayana (2026 film)",
-        "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-        "metric": "154,535 views/day",
-        "score_num": 154535,
-        "snippet": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "John Kennedy (Louisiana politician)",
-        "url": "https://en.wikipedia.org/wiki/John_Kennedy_(Louisiana_politician)",
-        "metric": "106,377 views/day",
-        "score_num": 106377,
-        "snippet": "John Neely Kennedy is an American politician and attorney who has served as the junior United States senator from Louisiana since 2017. A member of the Republican Party, he served as the Louisiana State Treasurer from 20"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Chi McBride",
-        "url": "https://en.wikipedia.org/wiki/Chi_McBride",
-        "metric": "95,361 views/day",
-        "score_num": 95361,
-        "snippet": "Kenneth \"Chi\" McBride was an American actor. He appeared in several films, where he was known primarily as a character actor, and in television, where he had numerous starring roles."
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "List of highest-grossing Indian films",
-        "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
-        "metric": "93,821 views/day",
-        "score_num": 93821,
-        "snippet": "This ranking lists the highest-grossing Indian films produced by Indian cinema, based on conservative global box office estimates as reported by organisations classified as green by Wikipedia. The figures are not adjuste"
+        "metric": "218,221 views/day",
+        "score_num": 218221,
+        "snippet": "Maatrubhumi: May War Rest in Peace, shortly called Maatrubhumi, is a 2026 Indian Hindi-language war film directed by Apoorva Lakhia and produced by Salman Khan under Salman Khan Films banner. The film stars Salman Khan i"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Eetha",
         "url": "https://en.wikipedia.org/wiki/Eetha",
-        "metric": "90,311 views/day",
-        "score_num": 90311,
+        "metric": "156,287 views/day",
+        "score_num": 156287,
         "snippet": "Eetha is a 2026 Indian Hindi-language musical dance biographical film directed by Laxman Utekar, who also co-produced with Dinesh Vijan and Karishma Sharma under Maddock Films and Kathputli Creations. It stars Shraddha K"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Michael Caine",
+        "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+        "metric": "153,230 views/day",
+        "score_num": 153230,
+        "snippet": "Sir Michael Caine was an English actor. Known for his distinctive leading man roles, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. His accolades includ"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Ramayana (2026 film)",
+        "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+        "metric": "145,213 views/day",
+        "score_num": 145213,
+        "snippet": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Deaths in 2026",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+        "metric": "137,221 views/day",
+        "score_num": 137221,
+        "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Warren Buffett",
+        "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+        "metric": "134,235 views/day",
+        "score_num": 134235,
+        "snippet": "Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. Buffett was dubbed \"the greatest investor of all time.\" According to"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "2009 Fort Hood shooting",
+        "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting",
+        "metric": "122,878 views/day",
+        "score_num": 122878,
+        "snippet": "On November 5, 2009, a mass shooting took place at Fort Hood near Killeen, Texas, United States. Nidal Hasan, a U.S. Army major and psychiatrist, fatally shot 13 people and injured 32 others."
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Scene (2026 film)",
         "url": "https://en.wikipedia.org/wiki/Scene_(2026_film)",
-        "metric": "87,989 views/day",
-        "score_num": 87989,
+        "metric": "119,743 views/day",
+        "score_num": 119743,
         "snippet": "Scene is a 2026 Indian Tamil-language action comedy film written and directed by Jithu Madhavan. Produced by Suriya and Jyothika's 2D Entertainment and the newly established Zhagaram Studios, the film stars Suriya, Nasle"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Lisa Bonet",
-        "url": "https://en.wikipedia.org/wiki/Lisa_Bonet",
-        "metric": "87,300 views/day",
-        "score_num": 87300,
-        "snippet": "Lilakoi Moon is an American actress. She is best known for portraying Denise Huxtable on the sitcom The Cosby Show (1984–1992), for which she earned widespread acclaim and a nomination for the Primetime Emmy Award for Ou"
+        "title": "Mike Waltz",
+        "url": "https://en.wikipedia.org/wiki/Mike_Waltz",
+        "metric": "115,128 views/day",
+        "score_num": 115128,
+        "snippet": "Michael George Glen Waltz is an American politician, diplomat, businessman, author, and former Army Special Forces officer who has served as the 32nd United States ambassador to the United Nations since September 2025 in"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Nidal Hasan",
-        "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
-        "metric": "83,110 views/day",
-        "score_num": 83110,
-        "snippet": "Nidal Malik Hasan is an Arab American mass murderer and former U.S. Army major who shot and killed 13 people and wounded 32 others at the 2009 Fort Hood shooting. At the time of the shooting, he was a psychiatrist in the"
+        "title": "Ansel Adams",
+        "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
+        "metric": "111,017 views/day",
+        "score_num": 111017,
+        "snippet": "Ansel Easton Adams was an American landscape photographer and environmentalist who was known for his black-and-white photographs of the American West. He helped found Group f/64, an association of photographers advocatin"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Emma Corrin",
-        "url": "https://en.wikipedia.org/wiki/Emma_Corrin",
-        "metric": "80,193 views/day",
-        "score_num": 80193,
-        "snippet": "Emma Louise Corrin is an English actor who has worked on stage and screen. They gained international recognition for portraying Diana, Princess of Wales, in the fourth season of the Netflix historical drama The Crown (20"
+        "title": "UFC Fight Night: Adesanya vs. Kopylov",
+        "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Kopylov",
+        "metric": "107,621 views/day",
+        "score_num": 107621,
+        "snippet": "UFC Fight Night: Adesanya vs. Kopylov was a mixed martial arts event produced by the Ultimate Fighting Championship that took place on December 5, 2026, at the anb Arena in Riyadh, Saudi Arabia."
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Avengers: Doomsday",
-        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-        "metric": "79,604 views/day",
-        "score_num": 79604,
-        "snippet": "Avengers: Doomsday is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be th"
+        "title": "Blaise Metreweli",
+        "url": "https://en.wikipedia.org/wiki/Blaise_Metreweli",
+        "metric": "101,764 views/day",
+        "score_num": 101764,
+        "snippet": "Blaise Florence Metreweli is a British intelligence officer and civil servant, currently Chief of the Secret Intelligence Service (MI6), following the retirement of Sir Richard Moore. She is the first female chief of MI6"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Marlyne Barrett",
+        "url": "https://en.wikipedia.org/wiki/Marlyne_Barrett",
+        "metric": "99,776 views/day",
+        "score_num": 99776,
+        "snippet": "Marlyne Nayokah Barrett was an American actress. She was best known for her starring role on the NBC medical drama Chicago Med portraying Charge Nurse Maggie Lockwood from 2015 to 2025. Barrett had a recurring role from"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "List of highest-grossing Indian films",
+        "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
+        "metric": "94,881 views/day",
+        "score_num": 94881,
+        "snippet": "This ranking lists the highest-grossing Indian films produced by Indian cinema, based on conservative global box office estimates as reported by organisations classified as green by Wikipedia. The figures are not adjuste"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "malik nabers",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "charlie kirk",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "andrew garfield",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "cold weather advisory",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "2000+",
+        "snippet": "Breakout search trend (2000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "the body tv series netflix",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "pluto",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "weather forecast",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200000+",
+        "snippet": "Breakout search trend (200000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "孟庆丰",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "cruise",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "black panther",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Google Play Integrity locks out alternative operating systems",
-        "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "metric": "138 pts",
+        "score_num": 138,
+        "snippet": "HN discussion (25 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "metric": "210 pts",
+        "score_num": 210,
+        "snippet": "HN discussion (59 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
+        "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+        "metric": "39 pts",
+        "score_num": 39,
+        "snippet": "HN discussion (14 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "metric": "1097 pts",
+        "score_num": 1097,
+        "snippet": "HN discussion (736 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Minisign 2 Is Here",
+        "url": "https://00f.net/2026/12/04/minisign2/",
+        "metric": "50 pts",
+        "score_num": 50,
+        "snippet": "HN discussion (7 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "The bitter lesson for agent memory",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "metric": "317 pts",
+        "score_num": 317,
+        "snippet": "HN discussion (108 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+        "metric": "160 pts",
+        "score_num": 160,
+        "snippet": "HN discussion (57 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Open Music Theory",
+        "url": "https://viva.pressbooks.pub/openmusictheory/",
         "metric": "156 pts",
         "score_num": 156,
-        "snippet": "HN discussion (28 comments)"
+        "snippet": "HN discussion (26 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "My OpenAI Dot made a discovery without me asking",
-        "url": "https://echo.ls/dots-cwc/",
-        "metric": "575 pts",
-        "score_num": 575,
-        "snippet": "HN discussion (270 comments)"
+        "title": "I gave Claude a $100 drone and some instructions",
+        "url": "https://oleksgorpynich.com/blog/claude-drone",
+        "metric": "189 pts",
+        "score_num": 189,
+        "snippet": "HN discussion (62 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-        "url": "https://bspicesim.com/",
-        "metric": "100 pts",
-        "score_num": 100,
-        "snippet": "HN discussion (28 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "What broke when I enabled PQC for Git and SSH",
-        "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-        "metric": "104 pts",
-        "score_num": 104,
-        "snippet": "HN discussion (42 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Making cement in seconds just needs a big microwave",
-        "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-        "metric": "13 pts",
-        "score_num": 13,
-        "snippet": "HN discussion (2 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "NSA, NIST, and post-quantum cryptography",
-        "url": "https://blog.cr.yp.to/20220805-nsa.html",
-        "metric": "63 pts",
-        "score_num": 63,
-        "snippet": "HN discussion (9 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-        "url": "https://an.dywa.ng/ecc.html",
-        "metric": "890 pts",
-        "score_num": 890,
-        "snippet": "HN discussion (612 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-        "url": "https://andonlabs.com/evals/mmm-bench",
-        "metric": "114 pts",
-        "score_num": 114,
-        "snippet": "HN discussion (78 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-        "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-        "metric": "258 pts",
-        "score_num": 258,
-        "snippet": "HN discussion (103 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-        "metric": "190 pts",
-        "score_num": 190,
-        "snippet": "HN discussion (113 comments)"
+        "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+        "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+        "metric": "88 pts",
+        "score_num": 88,
+        "snippet": "HN discussion (15 comments)"
       }
     ],
     "page_signals": {
@@ -366,18 +366,18 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos - TechGraph",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUpuY0xTOTUxRWFQVEpLRE0td1VNakd0RFBmNkFVMVJkU0RTSnU2a2JINjdOQWVDdGJRRUhyNE9OaXg4Q2pneEIyU1dPaDJZZGt1YnZZN0F6bVVnZXVSRlZnR1JUa3VLWUhiaVE0WlVDY29MOG0zYW12cWxjeW1CNzVuaFVKZlliUXRGTjNJLUN5QQ?oc=5",
-          "metric": "Wed, 21 Oct 2026 07:00:00 GMT",
-          "snippet": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos&nbsp;&nbsp;TechGraph"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
           "title": "No view or cozy nook? An ambiance video can zhuzh up your reading time. - The Washington Post",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnh6ZFpGdS1UaFZtYk9WVW9aUmRYNUxYYndlWDV5MXJHNHBiUEFZbV81SmR3N3dManNVTng2V01CbzRFM0NkdUhWWVNDM0NvcWdiTXBfSVRiUVpvMTUzZXRtcnM2RG5vbUE2b05WMExuUGFjTHJHQy1rTFdYU3pZdklTODlyQ3hCYWVHTGtIWQ?oc=5",
           "metric": "Sat, 10 Jan 2026 08:00:00 GMT",
           "snippet": "No view or cozy nook? An ambiance video can zhuzh up your reading time.&nbsp;&nbsp;The Washington Post"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos - TechGraph",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUpuY0xTOTUxRWFQVEpLRE0td1VNakd0RFBmNkFVMVJkU0RTSnU2a2JINjdOQWVDdGJRRUhyNE9OaXg4Q2pneEIyU1dPaDJZZGt1YnZZN0F6bVVnZXVSRlZnR1JUa3VLWUhiaVE0WlVDY29MOG0zYW12cWxjeW1CNzVuaFVKZlliUXRGTjNJLUN5QQ?oc=5",
+          "metric": "Wed, 21 Oct 2026 07:00:00 GMT",
+          "snippet": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos&nbsp;&nbsp;TechGraph"
         },
         {
           "source": "Google News",
@@ -388,28 +388,28 @@
           "snippet": "50 Fall iPhone Wallpapers That'll Instantly Make You Feel Cozy&nbsp;&nbsp;Popsugar"
         },
         {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Relieve Anxiety & Sleep Instantly with Calm Rain at Night | Rain Sounds for Insomnia & Stress Relief - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aLTV4QnV2dGpVUnJDZUdBeDdQNms4bnNLRFpQVjdXbVBYZEJmaWc5V0EtNllOTnNQWlJKWFpDZ2ZBczdER0xadko4dVcxdVprUjN6bkxR?oc=5",
-          "metric": "Thu, 03 Dec 2026 01:00:13 GMT",
-          "snippet": "Relieve Anxiety & Sleep Instantly with Calm Rain at Night | Rain Sounds for Insomnia & Stress Relief&nbsp;&nbsp;YouTube"
+          "source": "Reddit (Search) r/EarthPorn",
+          "platform": "Reddit",
+          "title": "Yilan, Taiwan [3878x5171][OC] - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQnpHclhOWEV3Y2dqckVqdU1vOVhGU0dKbUwwN3lvcVo4ZmpMM21Bb2lFMjVGWTAyR0psbXhEY3NTemVKMjUzeGlwY1JydmhRWC1EeHZZaEI0T3hDdVJQaDVkLV8yQ1ZWZnJjMjB2ZTFfVi1IcHFpbWthRUt4dDd4QkJOaw?oc=5",
+          "metric": "Sat, 05 Dec 2026 11:46:49 GMT",
+          "snippet": "Yilan, Taiwan [3878x5171][OC]&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Misty Forest Mountain River Rapids | 4K White Noise Nature Sounds for Sleep and Relaxation - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzdV9BVDlTa1VwOGYwWGlGOU5Vb183Sl93b0h2S2ZFVFdXQWtZNmdlWlZJSl9ISjRiU0ZTOU93dnlPNDZ5XzNCcjlzUC1xUnU4dm9KNTRR?oc=5",
-          "metric": "Mon, 30 Sep 2024 13:45:47 GMT",
-          "snippet": "Misty Forest Mountain River Rapids | 4K White Noise Nature Sounds for Sleep and Relaxation&nbsp;&nbsp;YouTube"
+          "source": "Reddit (Search) r/EarthPorn",
+          "platform": "Reddit",
+          "title": "Mt Shuksan all dressed up for winter, WA, USA [1365x2048][OC] - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2x2SnBiZ0hEbUU5Zy14U0lTdFNrcEhFMERXajBRbEhIZ2xNYmkxdk5wNnB0UHV3OFZubU1SMmc2STM3bHpvWFl5TDZfb3BsMUc1NE5IbGNlbTByVUdzRC1LOWtsZ29KNU01M1ZjYjVMZFNMV0oxZFVyOVVEMTNuTUFDT3hoeTFDTV9PdXJfMFpyWjlQTWlyeUpKWm8?oc=5",
+          "metric": "Sat, 05 Dec 2026 19:50:03 GMT",
+          "snippet": "Mt Shuksan all dressed up for winter, WA, USA [1365x2048][OC]&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Misty Forest River with Birdsong | Gentle Stream & Relaxing Nature Sounds for Sleep & Focus - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PcUZkWDE3Z1FXUTZBM2JwNlNJZ2JiRFg1WE51UnpGYnI5Z0x4MXNFT1Y3UzlLTEVTclNFejZfaTRyNVdKR3BuRHlYOUg1elQ1Z2poQ29n?oc=5",
-          "metric": "Mon, 03 Feb 2025 13:28:02 GMT",
-          "snippet": "Misty Forest River with Birdsong | Gentle Stream & Relaxing Nature Sounds for Sleep & Focus&nbsp;&nbsp;YouTube"
+          "source": "Reddit (Search) r/EarthPorn",
+          "platform": "Reddit",
+          "title": "Burntside Lake, Ely, MN [OC] [3992x2242] - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYnBHNEE4OXdyU3ZBN28wdmhvamlQODFSd3YxWDNHVWRheW1kSUN0M0o1TWFSeHdTRWdzQVNTQTJoR0w2OHEweGVRQm50MWZzRmtKT3NzS2hkUENWWkhvNGdwZFM4Nmc4Zm4xdWFBT2lLZzA5ajlLMzN2YmJ3dmJZc3NHX2ZpV2xRQjZwRllDcw?oc=5",
+          "metric": "Tue, 26 Jun 2018 07:00:00 GMT",
+          "snippet": "Burntside Lake, Ely, MN [OC] [3992x2242]&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/EarthPorn",
@@ -428,44 +428,44 @@
           "snippet": "I feel like the Great Plains often get overlooked in lieu of more imposing scenery - Scenic, South Dakota [OC][4032x3024]&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Reddit (Search) r/EarthPorn",
-          "platform": "Reddit",
-          "title": "EarthPorn: Amazing images of light and landscape - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHckxJeWtNb1pyMmRiZXMzazczMlljODV1X0ZmbVExbkF0ODA0LVFKcG9xc1ROVmdyWGRyaVBobF9jUFpRanAxa1l4QQ?oc=5",
-          "metric": "Fri, 29 Nov 2013 03:05:02 GMT",
-          "snippet": "EarthPorn: Amazing images of light and landscape&nbsp;&nbsp;Reddit"
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Relaxing Jazz Instrumental Music ⛄ Lost in a Cozy Winter Porch Ambience ~ Smooth Jazz for Warm Night - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UbW9mQ3A3UWNENHJBbmJaQ2t1NlVrdzlySEM4bGNXcDB2NThueGZ5MlZ4NWh1Q3MtTVc4eC0zSHh1cXFZaXNNRWRfbmszdmRGcHhibjdn?oc=5",
+          "metric": "Sat, 05 Dec 2026 10:00:09 GMT",
+          "snippet": "Relaxing Jazz Instrumental Music ⛄ Lost in a Cozy Winter Porch Ambience ~ Smooth Jazz for Warm Night&nbsp;&nbsp;YouTube"
         },
         {
-          "source": "Reddit (Search) r/EarthPorn",
-          "platform": "Reddit",
-          "title": "sunrise on Lanikai Beach overlooking the Mokulua Islands, Oahu, Hawaii [OC] [4608 x 2184] - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3JwVDMxTnYtZkxjNktkcWI3MXh3VFNyNmRBZ3FTcFhwU2ZlcWxidmNXSkpfX0JKTWZSZWFiZHBzdkpFdTczQ1pySDJwOXVCSjdnZzVzTGpnLUFGT0Z6UWN3b3o2dWxGMkhNNEU1NnJjVXFEZk9iMzlJWldKWnJuem9OaTh0U05vd295UUpEYXluRUhCWldaZWZ1OS04RmtWRlE?oc=5",
-          "metric": "Fri, 11 Mar 2022 08:00:00 GMT",
-          "snippet": "sunrise on Lanikai Beach overlooking the Mokulua Islands, Oahu, Hawaii [OC] [4608 x 2184]&nbsp;&nbsp;Reddit"
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "4K Rainy Medieval Castle Window View - Cozy Thunderstorm Sounds - Ambience for Reading - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JZ2hFRDhFQ0xCWUVLOTRVeDZ6b0hyQzNfN09GazI1cjg4aGV0bG5VZ3kxUE1BbUVJLTJUQ3VVRXFLYUd4c2U3SzhydEFuRWNmcDdjdmhn?oc=5",
+          "metric": "Fri, 01 Aug 2025 16:01:03 GMT",
+          "snippet": "4K Rainy Medieval Castle Window View - Cozy Thunderstorm Sounds - Ambience for Reading&nbsp;&nbsp;YouTube"
         },
         {
-          "source": "Reddit (Search) r/EarthPorn",
-          "platform": "Reddit",
-          "title": "Lago di Sorapis, Italian Dolomites, province of Belluno, Italy. {OC} (2400x3000) - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmdUMENBQ1VZVnBnV05nLUVQWE04cGJqdnJleExzRjZraUZsaE45RndvZlJjWUIxX0xfZExtMXQ3WUZBS1NiMjRZRTNzYUVCLVhZSVFYSFFsN0FXdEkzZTZiNDU5RjNyWXRTeUtDMVM5SHI1ZERsZGdaQlJHMExPb29TVElCQWlHUUJMZjgteEM4UlotU21MdEZ0XzFFdjg?oc=5",
-          "metric": "Mon, 31 Jul 2023 07:00:00 GMT",
-          "snippet": "Lago di Sorapis, Italian Dolomites, province of Belluno, Italy. {OC} (2400x3000)&nbsp;&nbsp;Reddit"
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQmtpeFpBQXEyMWpVbWNjYW1EWl9aYXpHaW1lTG1PZVZWdUxnR3ZDUTN6RHF1WGwwOXpxZ1FBOXJ4UVRST3hIamZhMDJXZUozZnZZbVh3?oc=5",
+          "metric": "Sun, 23 Oct 2022 18:00:04 GMT",
+          "snippet": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace&nbsp;&nbsp;YouTube"
         },
         {
-          "source": "Reddit (Search) r/raining",
+          "source": "Reddit (Search) r/CozyPlaces",
           "platform": "Reddit",
-          "title": "Sheltering from a sudden shower - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVHdqaFpPaGpXMHFhbE1BZ2hEUDNydVZPWVRKN1BLSHNYRnVJejdyd2VibkY1bWNOYmtDSkdRNWlNUVpFR25reG5tS2FhdGtIeUV5dUljLWVhaXhQaVgwQXZTQWNYS1hKR21Fc05OZUpORnVvQmpnSk5UMFpEUi1NOXFKVEZrZk8tV1E?oc=5",
-          "metric": "Tue, 01 Dec 2026 04:13:53 GMT",
-          "snippet": "Sheltering from a sudden shower&nbsp;&nbsp;Reddit"
+          "title": "We tried our best - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uZk0xenBZR2lpUDY5VmUyazhPZWI0cDREenVSSTI2d3ZoZjA1MmR3UlRyc3BhUXFmSFhhNlpLLUppQVBBdjFKTzN1cHlXM0dzTHhHOXd0WWEtRjRUdkNWWUpZc1hBblJYUElSYlZBOHF2TUNVQ3lULWhtdw?oc=5",
+          "metric": "Sun, 06 Dec 2026 04:48:28 GMT",
+          "snippet": "We tried our best&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Reddit (Search) r/raining",
+          "source": "Reddit (Search) r/CozyPlaces",
           "platform": "Reddit",
-          "title": "Stuck in the car during heavy rain and strong winds. - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3dGNWFfeVhNTkprbFRQS25MXzJXMHUweWczWHM3WjVVblRFbEdaQ1lyS1Fra1J2MHJNS3hXblBBdkVMX0JYNmtLcmtZOVNuVUVzdFpzTHVrWDdMRDhnd3BZTzA3Tk9nem1Wa25DalZkT2p0X3pOMDRpUHJVdVJaWjFYc29vQV9hMkU3aGJsU1Ytd1RFd3JaTE9EUQ?oc=5",
-          "metric": "Sun, 19 Mar 2017 07:00:00 GMT",
-          "snippet": "Stuck in the car during heavy rain and strong winds.&nbsp;&nbsp;Reddit"
+          "title": "The gallery wall is finally ready! Original folk art from all over India. - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzhrbDdlSEVYVkR5b0pjY3k0NjhScXQtTENENG16aWFVMWlyUS1RMnhhNmtjSEpoVUYxbW1LZWxlZXVCSXprdXM2RDNnM3BaVHdRa2dEdUdjNW41QVpxRnB5dVIyS0o3eF9CUklsa1Uydlk0amxUNTdybFB3Y3AwUjNXd0hsQzFPdDNDcFZPWGliQjN2bi16c2dLMkpLVm5BNTB3?oc=5",
+          "metric": "Thu, 03 Dec 2026 07:34:44 GMT",
+          "snippet": "The gallery wall is finally ready! Original folk art from all over India.&nbsp;&nbsp;Reddit"
         }
       ],
       "cozy-cooking-demo": [
@@ -504,6 +504,14 @@
         {
           "source": "Reddit (Search) r/Cozy",
           "platform": "Reddit",
+          "title": "all the cozy imaginary rooms I made this year! - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWVrQ2NwX0tCSlVvUERYUG85bkNqQVdEa0lmS19NUzdIbnl1OUdvY2FnMDNYeFZReGg4TzVHU2Rlb0djSmZScXBYM3NUX045My13Z05KMWpsbFk0SVdDRms3QUNTYUVBZkwxRHI3czljOUtkRGwwTzB3NmZ2LVI5bF9Ja05yYl9PMTVYNlpPdTVDUk5OX2VGOQ?oc=5",
+          "metric": "Fri, 04 Dec 2026 17:54:48 GMT",
+          "snippet": "all the cozy imaginary rooms I made this year!&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
           "title": "Is there any youtube channels which have cozy snowing scenery that isn't AI? I always like to have some on my tv so I would like to find one. Something like this but not AI. Thanks in advance - Reddit",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObFNiWWpwd2ltXzc3Tm14VmpRQTY1Y0xSZWhtVlFVNWZWUDJHSTRGcmhmSDdidllXRkdXM05IUFFpdHhaeTJLWE5faWJYd1oxOG5NWE9ra3A1bUpNcXphWXdoQXVrdHNGRm1TVTJpRTVuVUtQaVp2eUFiMUplNFAzOUEyTzRsWGhUMmxsSWhEalZaa2ktV01oag?oc=5",
           "metric": "Fri, 24 Jan 2025 08:00:00 GMT",
@@ -532,54 +540,6 @@
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcU5vdkhVNE9zUVJ2b2dWTU1laHdLSXBLT3hLd1lOa1hwSkNiTzRQbE5ZNlVVN3JqY2NSbmQxY3dQdW1DcUxLRHNpTk5FelFzeUxvYzdmajVPeW5LUnY1RDBlamFULWJ2Rlc2UE5rOFhVRlZOaUlWQnBYSFljLTZNbkNsZjlUMldpY2Roc1FHQWRaa3VLTE8zNDVlSE45Zw?oc=5",
           "metric": "Sat, 22 Feb 2025 08:00:00 GMT",
           "snippet": "Has anyone found any cozy, affordable cardigans on Amazon?&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/Cozy",
-          "platform": "Reddit",
-          "title": "cozy ikea recommendations? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53NXlGZXF2V0tKUGktT0dXZ2IyRFd4R2FKSVpkUWlzaHJpd2EwWXpxbUU5VG9vb1diVzhDNDVhWS02TEp4QkhJTHRMMGRiSlZkQWhmck9ET0xxMy1KR2xhWnN1MmtVUmtRQkFfQmhhZXNsVVNuSUZfYTFSMU5RQQ?oc=5",
-          "metric": "Fri, 29 Aug 2025 07:00:00 GMT",
-          "snippet": "cozy ikea recommendations?&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The New York Times. . Warm weather? We have options. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRGl3ME1vN2xuYmM2VmpKQXBTbkVJeU1DblEybVlydmxWYW5hNG9iMTlwWC1VUEFiNWl0U3dib0JIemkxdnY3RUdwSmR5bThMcjB6d05TenRZS052Qm5KWUtjb0hxWkpCbmVBYmk0NUh4YnZ6WXIxM0prZUk3eTFFbA?oc=5",
-          "metric": "Thu, 12 Nov 2026 08:00:00 GMT",
-          "snippet": "The New York Times. . Warm weather? We have options.&nbsp;&nbsp;Facebook"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Satisfying Sweets ASMR | Lollipops chocolates and Candy | Tasty chocolate | @satisfyingsweets13 - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uSGotU19EamJyVnR6NWxsdHVFczFjUUFROURqYWViQVBKcmhwNml1Y012R0l1Y2V4YktTci1zdmZHY2FES2Zxc00tMkJCdjZ3S0JGX1lB?oc=5",
-          "metric": "Thu, 20 Aug 2026 07:00:00 GMT",
-          "snippet": "Satisfying Sweets ASMR | Lollipops chocolates and Candy | Tasty chocolate | @satisfyingsweets13&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The New York Times. . A dish of royalty, tteokbokki consists of chewy Korean rice cakes (tteok) that are stir-fried (bokki) and slicked in a savory-sweet sauce. https://nyti.ms/3AnkGu9 - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0huRmNYcDN0bE5tZXpJdnFyYVRCZElHblQ2OEFLZ0JxVnBoQTVxM3RzZmVaQ2poNU90Mk55ZHNjVlZqemFORmk2bExJckk0ZGFiZ2ZHcTlnTG1UaEdFYmRVdTdiY2hTSHB4d25uWTZyM3VsZ1ZvRldlMnQxYnZBdzNGZ0VRcnQ5eHc?oc=5",
-          "metric": "Wed, 17 Aug 2022 07:00:00 GMT",
-          "snippet": "The New York Times. . A dish of royalty, tteokbokki consists of chewy Korean rice cakes (tteok) that are stir-fried (bokki) and slicked in a savory-sweet sauce. https://nyti.ms/3AnkGu9&nbsp;&nbsp;Facebook"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "These are the best creators on food TikTok you need to follow for mouth-watering content - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3d4QzZkMm1wR2lSdkdOOGc3R2s5bUVVblVaOEZNREtNT1JQT1cyQ2t3ZVlWdnNkYVlvdzZBbVNzbk01bTBMZWlRcGhEZGh3TTZfRlBjVVZnY1c2ZzlINmx4X0FNeEZuQUVpcmtrS1d1WV9BTzhVTkxUVGVULXFYTmdGVQ?oc=5",
-          "metric": "Thu, 26 Oct 2023 07:00:00 GMT",
-          "snippet": "These are the best creators on food TikTok you need to follow for mouth-watering content&nbsp;&nbsp;Business Insider"
-        },
-        {
-          "source": "Reddit (Search) r/FoodPorn",
-          "platform": "Reddit",
-          "title": "San Jose dim sum - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jYlZhSEgwLWdjX093OXlwa09JbFprY29ZSmExVkhmUWc3OUx4R2JoQzVhNEN1YmhwbjQ1ZG1LN2dyQ3VHNG56WHNrZ1hoR0VMQTQwS3E2NTdtaXNSWFNKYzVIT0t5M2dRZEszNkRaQVJINHZFcmdF?oc=5",
-          "metric": "Mon, 30 Nov 2026 18:43:13 GMT",
-          "snippet": "San Jose dim sum&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/FoodPorn",
@@ -612,9 +572,89 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYnZaN2dDUWpRUngwZWR4SmNkczl5R095REZlS2FyWDhmeFBnaG91Q3JzeE1jNUQtT1FoVkRlOE1IR0QtRkM2MnNEai05LVNaNnJ6d01qODFiMHd2VjlGQnVleG9IN1BxbzNhTk9JNjhSU3VDbVRLdmduWkpoQzM3eUh5VWthaFpPeHBiancwUUczUQ?oc=5",
           "metric": "Wed, 24 Feb 2021 08:00:00 GMT",
           "snippet": "Nobu style miso black cod...minus a bite&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/FoodPorn",
+          "platform": "Reddit",
+          "title": "Learned to marinate salmon, I’m never not doing it again - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT1RrdmRtTXA4SUpwRXgzdERXRVhvSkRtN1A0Q284SVo0Unhkd3FUVjJrblBhNmdqQmdaczNiSHBjWnNTVDIyMy1yNjZ4TWNDXzlMUzR6b2R4OUtOSG9uRHpsT3doWTUtNUM1bXBkOWVNWm42VnhiUWM0VVM2ZXc2N1hUeEUzMVQ5Q09xcV8yTEk4WWpTWkxTTDB6SlRrUmlC?oc=5",
+          "metric": "Thu, 17 Mar 2022 07:00:00 GMT",
+          "snippet": "Learned to marinate salmon, I’m never not doing it again&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Satisfying Sweets ASMR | Lollipops chocolates and Candy | Tasty chocolate | @satisfyingsweets13 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uSGotU19EamJyVnR6NWxsdHVFczFjUUFROURqYWViQVBKcmhwNml1Y012R0l1Y2V4YktTci1zdmZHY2FES2Zxc00tMkJCdjZ3S0JGX1lB?oc=5",
+          "metric": "Thu, 20 Aug 2026 07:00:00 GMT",
+          "snippet": "Satisfying Sweets ASMR | Lollipops chocolates and Candy | Tasty chocolate | @satisfyingsweets13&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The New York Times. . A dish of royalty, tteokbokki consists of chewy Korean rice cakes (tteok) that are stir-fried (bokki) and slicked in a savory-sweet sauce. https://nyti.ms/3AnkGu9 - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0huRmNYcDN0bE5tZXpJdnFyYVRCZElHblQ2OEFLZ0JxVnBoQTVxM3RzZmVaQ2poNU90Mk55ZHNjVlZqemFORmk2bExJckk0ZGFiZ2ZHcTlnTG1UaEdFYmRVdTdiY2hTSHB4d25uWTZyM3VsZ1ZvRldlMnQxYnZBdzNGZ0VRcnQ5eHc?oc=5",
+          "metric": "Wed, 17 Aug 2022 07:00:00 GMT",
+          "snippet": "The New York Times. . A dish of royalty, tteokbokki consists of chewy Korean rice cakes (tteok) that are stir-fried (bokki) and slicked in a savory-sweet sauce. https://nyti.ms/3AnkGu9&nbsp;&nbsp;Facebook"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "These are the best creators on food TikTok you need to follow for mouth-watering content - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3d4QzZkMm1wR2lSdkdOOGc3R2s5bUVVblVaOEZNREtNT1JQT1cyQ2t3ZVlWdnNkYVlvdzZBbVNzbk01bTBMZWlRcGhEZGh3TTZfRlBjVVZnY1c2ZzlINmx4X0FNeEZuQUVpcmtrS1d1WV9BTzhVTkxUVGVULXFYTmdGVQ?oc=5",
+          "metric": "Thu, 26 Oct 2023 07:00:00 GMT",
+          "snippet": "These are the best creators on food TikTok you need to follow for mouth-watering content&nbsp;&nbsp;Business Insider"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "NBC 6. . A warning from doctors! \n\nTanghulu, a traditional Chinese snack, can be a challenge to find. But doctors say making it at home — something demonstrated in viral TikTok videos — can be dangerous.\n\nIt's a colorful, crunchy, and sweet treat, with skewers of fresh fruit usually coated in crystalized sugar, but what makes tanghulu stunning can also make it hazardous to tackle as a do-it-yourself project.\n\n#tiktok #viral #trend #tanghulu - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR2tzVFV4WWhnYUs1cFBwcEtBb0VXQ0dRTkFxRnRXTVlDeG9RdHNkaGFmeHNvM0Y1Nm9nMGNUTXJZaHBaNDdJZ0RUU3hBc19yV3UtVEVTVkdwWmZLbEpkTWljWlo2ODljc1pBUkN0VW1PYWR5QVd6clJWaDNkRFd0cVdFMHcwRVg4bDFVeGctcmlNUEFEcUdxa2ZZWGFjSXl4T296TlppQTBicmhaY0dRUzVlWENhYUJJbFgyVG9B?oc=5",
+          "metric": "Thu, 15 Aug 2024 07:00:00 GMT",
+          "snippet": "NBC 6. . A warning from doctors! \n\nTanghulu, a traditional Chinese snack, can be a challenge to find. But doctors say making it at home — something demonstrated in viral TikTok videos — can be dangerous.\n\nIt's a colorful"
         }
       ],
       "history-stories-demo": [
+        {
+          "source": "Reddit (Search) r/history",
+          "platform": "Reddit",
+          "title": "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5",
+          "metric": "Fri, 10 Nov 2017 08:00:00 GMT",
+          "snippet": "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/history",
+          "platform": "Reddit",
+          "title": "Are there any good kings? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YYkFfMUZ0UVFRVWFkMXRWVnktak1nQ1NXc2FhNEc4OUQ3OXJHSXVTTC1tRm5mdEVfVkR0WTBEUFNZLWwzbllKRUZpTTFCYUhGaG1aZF9YbEpucFFxcTZtUFJYb0VNN0VacFRJakNEdFljVG5tSVNkZlJPOXdFb1k?oc=5",
+          "metric": "Sat, 01 Dec 2018 08:00:00 GMT",
+          "snippet": "Are there any good kings?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/history",
+          "platform": "Reddit",
+          "title": "Will mystery of Amelia Earhart’s fate be solved at the bottom of a lagoon? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmxEa3VLLTM3Y3d1VEN6QXZwN1dkV1lWLUVRaHZhZzJnQ3ktQzlLbVl5a3kzODhqUUJTcEY5T0lQbUstak1YNkxXYUQxLTZaMWJ6cW1JZEJ3NEh3bWdKbGtYQUhFY0N2N1c1RDV3TDc4b211YllfbHhkeUE1bEdkcFhlcWtPazdsVFJMTUxqNGY1cHJ0YU1TY1o5N1RKam9GUHc?oc=5",
+          "metric": "Tue, 13 Oct 2026 07:00:00 GMT",
+          "snippet": "Will mystery of Amelia Earhart’s fate be solved at the bottom of a lagoon?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/history",
+          "platform": "Reddit",
+          "title": "What did Hitler do in his free time? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSUpTZldiQ1lhZThCMEt0VzJSY2xlV2c4b041UDJ1bW1ObElQTkFJX3c4RnlXenVfZmRZTVdDdnJWUFM0bmdWRkhpRkZ1cjBTMGVBQ3BNYWpkWGV2c3RPMjNGWkttNUtYSGxtNURmT19Ja2dEQkNhT3RnM1FkUDVBRTRvOTE3dnozMk1nQ2R3?oc=5",
+          "metric": "Wed, 12 Dec 2018 08:00:00 GMT",
+          "snippet": "What did Hitler do in his free time?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/history",
+          "platform": "Reddit",
+          "title": "What is the Holy Roman Empire? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaHR3b1Nwb0ZKN1VvQjJvQTNfaVc5OE1ZdTJ1VGRTSWMzOXRpaG5vemVZRF84YklHODNkbnNLSTY5dXUzTEtYUnhWa3NGWjZMQTlySXpCYkc3eU9ORzRRZk9mSF9QOHZORGN0SFhuei14Nlk4SllqSWJCRnJza1kyamZRSS1uZw?oc=5",
+          "metric": "Mon, 11 Mar 2019 07:00:00 GMT",
+          "snippet": "What is the Holy Roman Empire?&nbsp;&nbsp;Reddit"
+        },
         {
           "source": "Google News",
           "platform": "Web/News",
@@ -650,18 +690,18 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Everything You Know About The Middle Ages Is Wrong - Dan Jones (4K) - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSUXNsTXN0Rmc0OWVEYndwR0wtbm9zaEJOZDNRMU5aVHJYWTkzZG00TC1Nd20teUNORUl6M1NMUnZwaUlKVzlfYkE4bnRuYm5vWnpBMXBn?oc=5",
-          "metric": "Thu, 03 Dec 2026 16:00:05 GMT",
-          "snippet": "Everything You Know About The Middle Ages Is Wrong - Dan Jones (4K)&nbsp;&nbsp;YouTube"
+          "title": "People Who Experienced Aliens (Full Episode) | UFOs: Investigating the Unknown | Nat Geo - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rSl9WeXAxejZuWkVLamNNb05rSnZRMnc3c05fM1doeVRrUldreFZwaGpOVldYRTUtYnN0QXUyVXZuT1U0Q0hkbVNYdldIdkQxSUtlUWVn?oc=5",
+          "metric": "Fri, 21 Aug 2026 13:00:28 GMT",
+          "snippet": "People Who Experienced Aliens (Full Episode) | UFOs: Investigating the Unknown | Nat Geo&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Chimamanda Ngozi Adichie: The Danger of a Single Story | TED - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90QUdnLWxObHNqT09LNnF6Q1ZucDdISVhtbHJxVmc3T2pJcDRVRERpX2lnb0NNUXdqYmVXUnV2OEdwSXFjbHdxSjRkdksyaUYxTk5PN0VR?oc=5",
-          "metric": "Wed, 07 Oct 2009 19:40:32 GMT",
-          "snippet": "Chimamanda Ngozi Adichie: The Danger of a Single Story | TED&nbsp;&nbsp;YouTube"
+          "title": "A History of Chuck E. Cheese: Last Squeak Tonight with John Oliver (Web Exclusive) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ubjZkaGtlR21DSnJlLXczbFJYZU04RkNnUXg2bFNIZTlTVHdxRXVrQ2t4VncxNm5TaTZ3SXkyQUpXZXlrWWFEcEhsNUtqRWlVS0pHWkxn?oc=5",
+          "metric": "Mon, 05 Feb 2024 04:00:01 GMT",
+          "snippet": "A History of Chuck E. Cheese: Last Squeak Tonight with John Oliver (Web Exclusive)&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
@@ -670,70 +710,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWc3BQQUVpS1lUdm4tN044UDJUOVVEVFIwUVRnUEJ2ZGYtMGswOFNqTHhxZ0d5d1o2QUtmUjJEalhueHVOTUFmMXJYdFUwVEwwbXE2RVR3?oc=5",
           "metric": "Thu, 03 Dec 2026 05:39:13 GMT",
           "snippet": "Dear athletes, whenu go back and forth just keep it playful. You ain’t gotta go crazy, I know I used to do it, but that don’t make it right. Alonzo help me win my 4th ring, I love that dude. We played like this all the t"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "National Geographic Books. . 🎶The greatest stories in history were told in Greek mythology…🎶\n\nBeyond illuminating mysteries of the unknown, Greek myths serve as moral guides, teaching kids the power of making good choices.\n\nUncover the epic tales that have captivated audiences for over 3,000 years: https://amzn.to/4dvGMfd - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPREZsMDU4WHlQV2piYjlWUVVXWFB1TFZOYmVWRkpwSDh1YnpDSG8xOTRYbWRDbGFYU1VtQ3ZqcnV6UGNYQkRpU2JkdTRZeE14aFNCY09YZkFaNW1HckRkWUp6aG5neDNfN09WZEs5TEo2NWpwLWJpbi0wN3BHUHVPSg?oc=5",
-          "metric": "Fri, 30 Aug 2024 07:00:00 GMT",
-          "snippet": "National Geographic Books. . 🎶The greatest stories in history were told in Greek mythology…🎶\n\nBeyond illuminating mysteries of the unknown, Greek myths serve as moral guides, teaching kids the power of making good choice"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Mythology: Timeless Tales of Gods and Heroes is a book written by Edith Hamilton, first published in 1942 by Little, Brown and Company. It has been reissued since then by several publishers, including its 75th-anniversary illustrated edition. The book retells stories of Greek, Roman, and Norse mythology drawn from a variety of sources, including lesser-known stories from Greek and Roman mythology and tales from Norse myths involving deities such as Odin, Thor, and Loki. Most editions include drawings by American illustrator Steele Savage.\n\nEdith Hamilton's \"Mythology\" is widely acclaimed for its ability to bring to life the Greek, Roman, and Norse myths that are the keystone of Western culture. The book has been praised for its role in inspiring human creativity from antiquity to the present and for providing readers with both entertainment and knowledge without an academically esoteric approach or literary pompousness. It is considered a touchstone for books on mythology and is a clas - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81b3hoZXMwY29jVTYxUzdXVWxkSnE0MGhiTU5JMmVtSVkwWmZ5TW1VcWdqYy03dzUxN3JKc09ONlVjT1VseGx3RFQ1T0hidDR1ZWV4SE5KbmhVLVJaZkVDb2UxeWRnMjNNSkpJUEdFZjZISUkzZ3hNWkZSTjI?oc=5",
-          "metric": "Fri, 23 May 2025 07:00:00 GMT",
-          "snippet": "Mythology: Timeless Tales of Gods and Heroes is a book written by Edith Hamilton, first published in 1942 by Little, Brown and Company. It has been reissued since then by several publishers, including its 75th-anniversar"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Here’s presenting enchanting tales of lesser-known demi-goddesses from Indian myth and folklore from twenty-two diverse voices in STREE SUTRA, edited by Koral Dasgupta. 🪔\n\nOrder your copy today 🤍 - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRlJrbEJrdTdsbG93N2xUS3hYRzhKYVU1YjJteFhXNXd0c2UxdDY0SGJuSkNkUVBKa1JnYUNxdExIa3RXQTF5OTdNUHhaeTJ3Mnk3anpXZ1ZIVURwTXhsbWNWOHp6bDhXUHpnVThiZzhTbWtLUW1Sb2Y4OGdGcFhJRV9VQVZMMXJ0eG5rOUk4bGFtVk83RlBXTGhuY1pSc1daMHFzdG8teVJqMFlMaVloM29hSjV1ZTQyQktXRHlIMkV2Y1R1Vk1wYm5LX1hzMGQ3Y3pORlNyOHpHaUhOelZDRw?oc=5",
-          "metric": "Thu, 10 Sep 2026 07:00:00 GMT",
-          "snippet": "Here’s presenting enchanting tales of lesser-known demi-goddesses from Indian myth and folklore from twenty-two diverse voices in STREE SUTRA, edited by Koral Dasgupta. 🪔\n\nOrder your copy today 🤍&nbsp;&nbsp;Facebook"
-        },
-        {
-          "source": "Reddit (Search) r/history",
-          "platform": "Reddit",
-          "title": "AMA: The Holodomor, Collectivisation and Stalinism with Daria Mattingly - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclpSdXlFbU9nd3dPV21FVjBqUWhoZk5WMTB5cGtpcmJBNnpPOXdZMzUwb1NLby1aUEtOX3dBSkg5akFaaENraHkyUVZmWEhyOGc5UDNFeEl1LXRGZldveW5JMUU4dElDX3BCdkVoTkVVSk5QLTVIU3NDUnN4MGtMNVdqLW5lWTdISWxVNzhfOVM1ektQUmxnQ2RPR2t6a1BO?oc=5",
-          "metric": "Tue, 01 Dec 2026 19:01:05 GMT",
-          "snippet": "AMA: The Holodomor, Collectivisation and Stalinism with Daria Mattingly&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/history",
-          "platform": "Reddit",
-          "title": "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5",
-          "metric": "Fri, 10 Nov 2017 08:00:00 GMT",
-          "snippet": "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai?&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/history",
-          "platform": "Reddit",
-          "title": "Are there any good kings? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YYkFfMUZ0UVFRVWFkMXRWVnktak1nQ1NXc2FhNEc4OUQ3OXJHSXVTTC1tRm5mdEVfVkR0WTBEUFNZLWwzbllKRUZpTTFCYUhGaG1aZF9YbEpucFFxcTZtUFJYb0VNN0VacFRJakNEdFljVG5tSVNkZlJPOXdFb1k?oc=5",
-          "metric": "Sat, 01 Dec 2018 08:00:00 GMT",
-          "snippet": "Are there any good kings?&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/history",
-          "platform": "Reddit",
-          "title": "Will mystery of Amelia Earhart’s fate be solved at the bottom of a lagoon? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmxEa3VLLTM3Y3d1VEN6QXZwN1dkV1lWLUVRaHZhZzJnQ3ktQzlLbVl5a3kzODhqUUJTcEY5T0lQbUstak1YNkxXYUQxLTZaMWJ6cW1JZEJ3NEh3bWdKbGtYQUhFY0N2N1c1RDV3TDc4b211YllfbHhkeUE1bEdkcFhlcWtPazdsVFJMTUxqNGY1cHJ0YU1TY1o5N1RKam9GUHc?oc=5",
-          "metric": "Tue, 13 Oct 2026 07:00:00 GMT",
-          "snippet": "Will mystery of Amelia Earhart’s fate be solved at the bottom of a lagoon?&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/history",
-          "platform": "Reddit",
-          "title": "What did Hitler do in his free time? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSUpTZldiQ1lhZThCMEt0VzJSY2xlV2c4b041UDJ1bW1ObElQTkFJX3c4RnlXenVfZmRZTVdDdnJWUFM0bmdWRkhpRkZ1cjBTMGVBQ3BNYWpkWGV2c3RPMjNGWkttNUtYSGxtNURmT19Ja2dEQkNhT3RnM1FkUDVBRTRvOTE3dnozMk1nQ2R3?oc=5",
-          "metric": "Wed, 12 Dec 2018 08:00:00 GMT",
-          "snippet": "What did Hitler do in his free time?&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Google News",
@@ -756,15 +732,39 @@
           "platform": "Web/News",
           "title": "The Unknown Antoninus Liberalis Who Authored the Other Metamorphoses - TheCollector",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeDAtYlNxTTdiRlh1MG5USHZXNFBJVllGZHN2ZE5UUlNId2pCbDNNY0V1WUlGMnVsUVItQVN5dTdrR2FmT3NLSjJSVEp3aFRxeDIzckZRNFpqYU1ObE1sRlY0R3B3UXlBcXd2ZmxlWEZ0YVRBSjVLcUpHT2hxZXlvLVlR?oc=5",
-          "metric": "Thu, 18 Jun 2026 07:00:00 GMT",
+          "metric": "Thu, 18 Jun 2026 12:09:17 GMT",
           "snippet": "The Unknown Antoninus Liberalis Who Authored the Other Metamorphoses&nbsp;&nbsp;TheCollector"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The 10 Greatest Historical Books That You Haven't Read - Collider",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FVHkweTNYNlpFMTd1c0J5a0tvbTMxLTZhb1BCd3hYWHlNMzlCNHFHcW1QNHh2ZlFUZmQtMnFyYUxua1M0eDFxNVVRTlRVb3NYZ0ZRNlcyVDV0NGpGZkFiOFBrYjVMbFZJdHhta3NR?oc=5",
+          "metric": "Sun, 04 Oct 2026 07:00:00 GMT",
+          "snippet": "The 10 Greatest Historical Books That You Haven't Read&nbsp;&nbsp;Collider"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "National Geographic Books. . 🎶The greatest stories in history were told in Greek mythology…🎶\n\nBeyond illuminating mysteries of the unknown, Greek myths serve as moral guides, teaching kids the power of making good choices.\n\nUncover the epic tales that have captivated audiences for over 3,000 years: https://amzn.to/4dvGMfd - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPREZsMDU4WHlQV2piYjlWUVVXWFB1TFZOYmVWRkpwSDh1YnpDSG8xOTRYbWRDbGFYU1VtQ3ZqcnV6UGNYQkRpU2JkdTRZeE14aFNCY09YZkFaNW1HckRkWUp6aG5neDNfN09WZEs5TEo2NWpwLWJpbi0wN3BHUHVPSg?oc=5",
+          "metric": "Fri, 30 Aug 2024 07:00:00 GMT",
+          "snippet": "National Geographic Books. . 🎶The greatest stories in history were told in Greek mythology…🎶\n\nBeyond illuminating mysteries of the unknown, Greek myths serve as moral guides, teaching kids the power of making good choice"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Mythology: Timeless Tales of Gods and Heroes is a book written by Edith Hamilton, first published in 1942 by Little, Brown and Company. It has been reissued since then by several publishers, including its 75th-anniversary illustrated edition. The book retells stories of Greek, Roman, and Norse mythology drawn from a variety of sources, including lesser-known stories from Greek and Roman mythology and tales from Norse myths involving deities such as Odin, Thor, and Loki. Most editions include drawings by American illustrator Steele Savage.\n\nEdith Hamilton's \"Mythology\" is widely acclaimed for its ability to bring to life the Greek, Roman, and Norse myths that are the keystone of Western culture. The book has been praised for its role in inspiring human creativity from antiquity to the present and for providing readers with both entertainment and knowledge without an academically esoteric approach or literary pompousness. It is considered a touchstone for books on mythology and is a clas - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81b3hoZXMwY29jVTYxUzdXVWxkSnE0MGhiTU5JMmVtSVkwWmZ5TW1VcWdqYy03dzUxN3JKc09ONlVjT1VseGx3RFQ1T0hidDR1ZWV4SE5KbmhVLVJaZkVDb2UxeWRnMjNNSkpJUEdFZjZISUkzZ3hNWkZSTjI?oc=5",
+          "metric": "Fri, 23 May 2025 07:00:00 GMT",
+          "snippet": "Mythology: Timeless Tales of Gods and Heroes is a book written by Edith Hamilton, first published in 1942 by Little, Brown and Company. It has been reissued since then by several publishers, including its 75th-anniversar"
         }
       ]
     },
     "seo_keywords": {
       "nature-ambience-demo": [
-        "cozy room ambience asmr rain on window",
         "cozy raining background",
+        "cozy room ambience asmr rain on window",
         "cozy room ambience rain",
         "misty forest sounds",
         "misty forest background",
@@ -1321,7 +1321,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1336,8 +1336,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
-            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
           ]
         },
         {
@@ -1345,7 +1345,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1360,8 +1360,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
-            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
           ]
         },
         {
@@ -1369,7 +1369,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1384,8 +1384,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
-            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
           ]
         },
         {
@@ -1393,7 +1393,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1408,8 +1408,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
-            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
           ]
         },
         {
@@ -1417,7 +1417,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1432,8 +1432,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
-            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
           ]
         },
         {
@@ -1441,7 +1441,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1456,8 +1456,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
-            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
           ]
         },
         {
@@ -1465,7 +1465,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1480,8 +1480,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
-            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
           ]
         },
         {
@@ -1489,7 +1489,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1504,8 +1504,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
-            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
           ]
         },
         {
@@ -1513,7 +1513,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1528,8 +1528,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
-            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
           ]
         },
         {
@@ -1537,7 +1537,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1552,8 +1552,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
-            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
+            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
           ]
         }
       ]
