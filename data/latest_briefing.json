@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T12:30:15.801306+00:00",
+  "generated_at": "2026-12-09T13:50:42.757150+00:00",
   "engine": "Offline Demo (Add free Gemini/Meta/Groq key in Settings for fresh AI ideas)",
   "research": {
-    "researched_at": "2026-12-08T12:30:15.798807+00:00",
+    "researched_at": "2026-12-09T13:50:42.754988+00:00",
     "sources_active": {
       "google_trends": true,
       "google_news": true,
@@ -18,142 +18,150 @@
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
+        "title": "Primitive accumulation",
+        "url": "https://en.wikipedia.org/wiki/Primitive_accumulation",
+        "metric": "329,428 views/day",
+        "score_num": 329428,
+        "snippet": "In Marxist theory, primitive accumulation is the process by which precapitalist modes of production, such as feudalism and subsistence agriculture, are transformed into the capitalist mode of production. The concept was"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Frank Miller",
+        "url": "https://en.wikipedia.org/wiki/Frank_Miller",
+        "metric": "233,380 views/day",
+        "score_num": 233380,
+        "snippet": "Frank Miller was an American comic book creator, screenwriter and director known for his comic book stories and graphic novels. He was noted for combining film noir and manga influences in his comic art creations. In 201"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
         "title": "Killing of Jacky Jie Cai Liang",
         "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-        "metric": "164,728 views/day",
-        "score_num": 164728,
-        "snippet": "On the night of November 25, 2026, Jacky Jie Cai Liang, a 42-year-old Chinese man who had moved to the United States in 2022, was attacked by three adolescents while riding the New York City subway. He suffered severe bl"
+        "metric": "185,803 views/day",
+        "score_num": 185803,
+        "snippet": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen and chef who had moved to New York City in 2022, was killed by three adolescents while riding the New York City Subway. Beaten unconscious, he su"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Eetha",
-        "url": "https://en.wikipedia.org/wiki/Eetha",
-        "metric": "160,269 views/day",
-        "score_num": 160269,
-        "snippet": "Eetha is a 2026 Indian Hindi-language musical dance biographical film directed by Laxman Utekar, who also co-produced with Dinesh Vijan and Karishma Sharma under Maddock Films and Kathputli Creations. It stars Shraddha K"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Ramayana (2026 film)",
-        "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-        "metric": "146,048 views/day",
-        "score_num": 146048,
-        "snippet": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu"
+        "title": "Alexandria Ocasio-Cortez",
+        "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez",
+        "metric": "182,299 views/day",
+        "score_num": 182299,
+        "snippet": "Alexandria Ocasio-Cortez, also known as AOC, is an American politician and activist who has served as the U.S. representative from New York's 14th congressional district since 2019. She is a member of the Democratic Part"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Deaths in 2026",
         "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-        "metric": "144,175 views/day",
-        "score_num": 144175,
+        "metric": "146,353 views/day",
+        "score_num": 146353,
         "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Ramayana (2026 film)",
+        "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+        "metric": "125,585 views/day",
+        "score_num": 125585,
+        "snippet": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Eetha",
+        "url": "https://en.wikipedia.org/wiki/Eetha",
+        "metric": "119,595 views/day",
+        "score_num": 119595,
+        "snippet": "Eetha is a 2026 Indian Hindi-language musical dance biographical film directed by Laxman Utekar, who also co-produced with Dinesh Vijan and Karishma Sharma under Maddock Films and Kathputli Creations. It stars Shraddha K"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Maatrubhumi: May War Rest in Peace",
         "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
-        "metric": "141,419 views/day",
-        "score_num": 141419,
+        "metric": "117,620 views/day",
+        "score_num": 117620,
         "snippet": "Maatrubhumi: May War Rest in Peace,, is a 2026 Indian Hindi-language war film directed by Apoorva Lakhia and produced by Salman Khan under Salman Khan Films banner. The film stars Salman Khan in the lead role, alongside"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Nidal Hasan",
-        "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
-        "metric": "136,427 views/day",
-        "score_num": 136427,
-        "snippet": "Nidal Malik Hasan was an American mass murderer and U.S. Army officer who perpetrated the 2009 Fort Hood shooting, where he killed 13 people and wounded 32 others. At the time of the shooting, he was a psychiatrist in th"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Tommy DeVito (American football)",
-        "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
-        "metric": "134,079 views/day",
-        "score_num": 134079,
-        "snippet": "Thomas Nicholas DeVito Jr. is an American professional football quarterback for the New England Patriots of the National Football League (NFL). He played his first five seasons of college football with the Syracuse Orang"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Kevin Godley",
-        "url": "https://en.wikipedia.org/wiki/Kevin_Godley",
-        "metric": "118,389 views/day",
-        "score_num": 118389,
-        "snippet": "Kevin Michael Godley was an English singer-songwriter, drummer and music video director. He was a singer and drummer of the art rock band 10cc and later was part of collaboration duo Godley & Creme with Lol Creme."
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "List of highest-grossing Indian films",
-        "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
-        "metric": "101,499 views/day",
-        "score_num": 101499,
-        "snippet": "This ranking lists the highest-grossing Indian films produced by Indian cinema, based on conservative global box office estimates as reported by organisations classified as green by Wikipedia. The figures are not adjuste"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Gadi Eisenkot",
-        "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
-        "metric": "86,775 views/day",
-        "score_num": 86775,
-        "snippet": "Gadi Eisenkot is an Israeli military officer and politician serving as a member of the Knesset for Yashar. He has also served as the party's leader since its September 2025 founding. He led Yashar in the 2026 Israeli leg"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Michael Caine",
-        "url": "https://en.wikipedia.org/wiki/Michael_Caine",
-        "metric": "85,481 views/day",
-        "score_num": 85481,
-        "snippet": "Sir Michael Caine was an English actor. Known for his distinctive leading man roles, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. His accolades includ"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Avengers: Doomsday",
         "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-        "metric": "85,396 views/day",
-        "score_num": 85396,
+        "metric": "105,352 views/day",
+        "score_num": 105352,
         "snippet": "Avengers: Doomsday is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be th"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Marlyne Barrett",
-        "url": "https://en.wikipedia.org/wiki/Marlyne_Barrett",
-        "metric": "85,371 views/day",
-        "score_num": 85371,
-        "snippet": "Marlyne Nayokah Barrett was an American actress. She was best known for her starring role on the NBC medical drama Chicago Med portraying Charge Nurse Maggie Lockwood from 2015 to 2025. Barrett had a recurring role from"
+        "title": "Jeff Bezos",
+        "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+        "metric": "86,166 views/day",
+        "score_num": 86166,
+        "snippet": "Jeffrey Preston Bezos is an American businessman, and the founder, executive chairman, and former president and CEO of Amazon, the world's largest e-commerce and cloud computing company. According to the Bloomberg Billio"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Missionary position",
-        "url": "https://en.wikipedia.org/wiki/Missionary_position",
-        "metric": "81,041 views/day",
-        "score_num": 81041,
-        "snippet": "The missionary position is a sex position in which, generally, a woman lies on her back and spreads her legs and a man lies on top of her while they face each other and engage in vaginal intercourse. The position may als"
+        "title": "List of highest-grossing Indian films",
+        "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
+        "metric": "84,757 views/day",
+        "score_num": 84757,
+        "snippet": "This ranking lists the highest-grossing Indian films produced by Indian cinema, based on conservative global box office estimates as reported by organisations classified as green by Wikipedia. The figures are not adjuste"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Jontay Porter",
-        "url": "https://en.wikipedia.org/wiki/Jontay_Porter",
-        "metric": "79,260 views/day",
-        "score_num": 79260,
-        "snippet": "Jontay Porter is an American professional basketball player for the Seattle Super Hawks of the USBL."
+        "title": "Presley Gerber",
+        "url": "https://en.wikipedia.org/wiki/Presley_Gerber",
+        "metric": "83,732 views/day",
+        "score_num": 83732,
+        "snippet": "Presley Walker Gerber was an American model. He was the elder child of Cindy Crawford and Rande Gerber and the brother of model and actress Kaia Gerber."
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Ulrich Siegmund",
+        "url": "https://en.wikipedia.org/wiki/Ulrich_Siegmund",
+        "metric": "74,056 views/day",
+        "score_num": 74056,
+        "snippet": "Markus Ulrich Siegmund is a German politician of the Alternative for Germany who has served as Minister-President of Saxony-Anhalt since 8 December 2026. He is the first minister-president of a German state from the Alte"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": ".xyz",
+        "url": "https://en.wikipedia.org/wiki/.xyz",
+        "metric": "70,221 views/day",
+        "score_num": 70221,
+        "snippet": ".xyz is a top-level domain name introduced through ICANN's new generic top-level domain (gTLD) Program. Its name consists of the last three letters of the Latin-script alphabet. XYZ.com and CentralNic are the registries"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Michael Caine",
+        "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+        "metric": "69,508 views/day",
+        "score_num": 69508,
+        "snippet": "Sir Michael Caine was an English actor. Known for his distinctive leading man roles and Cockney accent, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture. H"
       },
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "cyberpunk update",
+        "title": "irs tax changes 2027",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "5000+",
+        "snippet": "Breakout search trend (5000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "moise kouame",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "200+",
         "snippet": "Breakout search trend (200+)"
@@ -161,39 +169,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "ian somerhalder",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "ulrich siegmund",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "500+",
-        "snippet": "Breakout search trend (500+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "saxony anhalt",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "20000+",
-        "snippet": "Breakout search trend (20000+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "philadelphia flyers",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "arc raiders update",
+        "title": "nvidia 10q",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "200+",
         "snippet": "Breakout search trend (200+)"
@@ -201,160 +177,152 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "flyers news",
+        "title": "sanofi",
         "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
       },
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "retirement earnings test changes 2027",
+        "title": "hailey bieber",
         "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
+        "metric": "1000+",
+        "snippet": "Breakout search trend (1000+)"
       },
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "teacher",
+        "title": "tennis court",
         "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
       },
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "cyberpunk",
+        "title": "killing castro",
         "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "500+",
-        "snippet": "Breakout search trend (500+)"
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "mel brooks",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "bank",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "5000+",
+        "snippet": "Breakout search trend (5000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "noaa heavy snow forecast",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "1000+",
+        "snippet": "Breakout search trend (1000+)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Ten years ago I asked HN for help",
-        "url": "https://news.ycombinator.com/item?id=50805617",
-        "metric": "551 pts",
-        "score_num": 551,
-        "snippet": "HN discussion (79 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Local LLM Development is here?",
-        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-        "metric": "22 pts",
-        "score_num": 22,
-        "snippet": "HN discussion (17 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Thank You HN: Six Years of Mathematics",
-        "url": "https://news.ycombinator.com/item?id=50798828",
-        "metric": "1105 pts",
-        "score_num": 1105,
-        "snippet": "HN discussion (128 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-        "metric": "657 pts",
-        "score_num": 657,
-        "snippet": "HN discussion (152 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-        "url": "https://carol-lyh.github.io/Jeveration/",
-        "metric": "73 pts",
-        "score_num": 73,
-        "snippet": "HN discussion (11 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Ask HN: Is learning a waste of time?",
-        "url": "https://news.ycombinator.com/item?id=50797973",
-        "metric": "780 pts",
-        "score_num": 780,
-        "snippet": "HN discussion (678 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
-        "url": "https://questdb.com/careers/core-database-engineer/",
-        "metric": "1 pts",
-        "score_num": 1,
-        "snippet": "HN discussion (0 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-        "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-        "metric": "276 pts",
-        "score_num": 276,
+        "title": "Anneal – Formal verification for Rust programs in Lean 4",
+        "url": "https://github.com/google/anneal",
+        "metric": "490 pts",
+        "score_num": 490,
         "snippet": "HN discussion (142 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Nokia Composer in 512 Bytes",
-        "url": "https://zserge.com/posts/nokia/",
-        "metric": "23 pts",
-        "score_num": 23,
-        "snippet": "HN discussion (5 comments)"
+        "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+        "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+        "metric": "244 pts",
+        "score_num": 244,
+        "snippet": "HN discussion (112 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Finding a zero-day RCE in Zoom's custom video codec",
-        "url": "https://mrbruh.com/zoom/",
-        "metric": "242 pts",
-        "score_num": 242,
-        "snippet": "HN discussion (43 comments)"
+        "title": "Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "metric": "1155 pts",
+        "score_num": 1155,
+        "snippet": "HN discussion (530 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "The 10 Levels of Shader Math",
+        "url": "https://fragcoord.xyz/t/tf1bv2g5",
+        "metric": "154 pts",
+        "score_num": 154,
+        "snippet": "HN discussion (27 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "The Intel 8087 chip: logarithm algorithms",
+        "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+        "metric": "98 pts",
+        "score_num": 98,
+        "snippet": "HN discussion (22 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
+        "url": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
+        "metric": "13 pts",
+        "score_num": 13,
+        "snippet": "HN discussion (3 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "metric": "950 pts",
+        "score_num": 950,
+        "snippet": "HN discussion (607 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+        "metric": "408 pts",
+        "score_num": 408,
+        "snippet": "HN discussion (163 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+        "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+        "metric": "178 pts",
+        "score_num": 178,
+        "snippet": "HN discussion (39 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "State of AI, 2026",
+        "url": "https://openrouter.ai/state-of-ai/2026",
+        "metric": "519 pts",
+        "score_num": 519,
+        "snippet": "HN discussion (172 comments)"
       }
     ],
     "page_signals": {
       "nature-ambience-demo": [
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBldVlobXM2WGl2SVYyZWFHZVpGR0hvNy1UazY4U1g5SWFjbm9RR1dzMWlQdHl0NGoyVkxyc0FoeFR3ZFdKRzE1ZE5yZUVEUHRzZHFQa2ZUOWN6RUQ1?oc=5",
-          "metric": "Fri, 06 Nov 2026 08:00:00 GMT",
-          "snippet": "🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos - TechGraph",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUpuY0xTOTUxRWFQVEpLRE0td1VNakd0RFBmNkFVMVJkU0RTSnU2a2JINjdOQWVDdGJRRUhyNE9OaXg4Q2pneEIyU1dPaDJZZGt1YnZZN0F6bVVnZXVSRlZnR1JUa3VLWUhiaVE0WlVDY29MOG0zYW12cWxjeW1CNzVuaFVKZlliUXRGTjNJLUN5QQ?oc=5",
-          "metric": "Wed, 21 Oct 2026 07:00:00 GMT",
-          "snippet": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos&nbsp;&nbsp;TechGraph"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Virtual Window | 雨に霞む古い街並み| Quiet Old Street | Japanese Cozy Rain Sounds |雨の景色ライブ壁紙(1 h) - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzckMtRE9qWGJBUHczbmdQa1RoTV9WZWU5b3UzVjh2Z1JBa0k1UWFtdEM2QnhyVHpwdmdlc21ud01SRWJZWmtvQ3VRM2ZjZHVCZnNISDlJc09SdFct?oc=5",
-          "metric": "Tue, 07 Apr 2026 07:00:00 GMT",
-          "snippet": "Virtual Window | 雨に霞む古い街並み| Quiet Old Street | Japanese Cozy Rain Sounds |雨の景色ライブ壁紙(1 h)&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "No view or cozy nook? An ambiance video can zhuzh up your reading time. - The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnh6ZFpGdS1UaFZtYk9WVW9aUmRYNUxYYndlWDV5MXJHNHBiUEFZbV81SmR3N3dManNVTng2V01CbzRFM0NkdUhWWVNDM0NvcWdiTXBfSVRiUVpvMTUzZXRtcnM2RG5vbUE2b05WMExuUGFjTHJHQy1rTFdYU3pZdklTODlyQ3hCYWVHTGtIWQ?oc=5",
-          "metric": "Sat, 10 Jan 2026 08:00:00 GMT",
-          "snippet": "No view or cozy nook? An ambiance video can zhuzh up your reading time.&nbsp;&nbsp;The Washington Post"
-        },
         {
           "source": "Google News",
           "platform": "Web/News",
@@ -374,18 +342,66 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Nature Sounds - Planeta.com",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NNHR6azJEZ2tkWDZvcUd4dG94MzVMZ0tFNG5UcncyTGhGdzRGVFlIa2QySlU3aC1uUlFkX0VuNEhkbnp6aHV3SmZpbGRqN1U?oc=5",
-          "metric": "Sun, 09 Aug 2026 06:46:41 GMT",
-          "snippet": "Nature Sounds&nbsp;&nbsp;Planeta.com"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
           "title": "Rainy Forest Cabin 🌧️ Cozy Rain Sounds for Sleep, Relaxation & Stress Relief | 2K - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xdk12TDNhY2hVZVRUckxTQmI1b19ZNkNtYlptQmRUVXFqVWU4MHRZWmFwYUhxOHBVSmx2R2Z1dnlxWXNweWdsQmh5NW1iZFRxb3daMU1wY3Z2aDNl?oc=5",
           "metric": "Thu, 15 Oct 2026 07:00:00 GMT",
           "snippet": "Rainy Forest Cabin 🌧️ Cozy Rain Sounds for Sleep, Relaxation & Stress Relief | 2K&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Mindfulness Moments - Misty Morning (Meditation & Mindfulness Prompt) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tMVNkVTJTYkRzTTFVdkFiRFpyVEtZeVNVcFV6VUJiZ1ktTFY5Q3luSTZKdkJubHlEYU5BYlpVNGFmZkJsMS1NazBDbHlhNEsxa3YtZy10NFcydmFn?oc=5",
+          "metric": "Mon, 08 Jun 2026 07:00:00 GMT",
+          "snippet": "Mindfulness Moments - Misty Morning (Meditation & Mindfulness Prompt)&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBldVlobXM2WGl2SVYyZWFHZVpGR0hvNy1UazY4U1g5SWFjbm9RR1dzMWlQdHl0NGoyVkxyc0FoeFR3ZFdKRzE1ZE5yZUVEUHRzZHFQa2ZUOWN6RUQ1?oc=5",
+          "metric": "Fri, 06 Nov 2026 08:00:00 GMT",
+          "snippet": "🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Virtual Window | 雨に霞む古い街並み| Quiet Old Street | Japanese Cozy Rain Sounds |雨の景色ライブ壁紙(1 h) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzckMtRE9qWGJBUHczbmdQa1RoTV9WZWU5b3UzVjh2Z1JBa0k1UWFtdEM2QnhyVHpwdmdlc21ud01SRWJZWmtvQ3VRM2ZjZHVCZnNISDlJc09SdFct?oc=5",
+          "metric": "Tue, 07 Apr 2026 07:00:00 GMT",
+          "snippet": "Virtual Window | 雨に霞む古い街並み| Quiet Old Street | Japanese Cozy Rain Sounds |雨の景色ライブ壁紙(1 h)&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos - TechGraph",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUpuY0xTOTUxRWFQVEpLRE0td1VNakd0RFBmNkFVMVJkU0RTSnU2a2JINjdOQWVDdGJRRUhyNE9OaXg4Q2pneEIyU1dPaDJZZGt1YnZZN0F6bVVnZXVSRlZnR1JUa3VLWUhiaVE0WlVDY29MOG0zYW12cWxjeW1CNzVuaFVKZlliUXRGTjNJLUN5QQ?oc=5",
+          "metric": "Wed, 21 Oct 2026 07:00:00 GMT",
+          "snippet": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos&nbsp;&nbsp;TechGraph"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "No view or cozy nook? An ambiance video can zhuzh up your reading time. - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnh6ZFpGdS1UaFZtYk9WVW9aUmRYNUxYYndlWDV5MXJHNHBiUEFZbV81SmR3N3dManNVTng2V01CbzRFM0NkdUhWWVNDM0NvcWdiTXBfSVRiUVpvMTUzZXRtcnM2RG5vbUE2b05WMExuUGFjTHJHQy1rTFdYU3pZdklTODlyQ3hCYWVHTGtIWQ?oc=5",
+          "metric": "Sat, 10 Jan 2026 08:00:00 GMT",
+          "snippet": "No view or cozy nook? An ambiance video can zhuzh up your reading time.&nbsp;&nbsp;The Washington Post"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Crashing Waves Sounds | Balance your Circadian Rhythm with Deep Sleep - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Bd3pReG44MzR1eGZNNjJZNktYWFBTN0lOaThvYUh2VWZWMHFadDNpWU10Q1VHa1JTTExHOVhFYi1DM01Cc1ZraVF1OURGaHZIMFRKWGNB?oc=5",
+          "metric": "Mon, 07 Dec 2026 01:15:09 GMT",
+          "snippet": "Crashing Waves Sounds | Balance your Circadian Rhythm with Deep Sleep&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "10 Hours of Rain Sound Relaxation / Ultimate Stress Relief, Deep Sleep, Meditation, Yoga,... - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45OWUxTzd0czdOTDJLZDFBQ3NJeC1FdE92SUE3akxDdGZhQ0NydmlIb05DT0JnSFBkYWRJandmeDh5dE1CMVJZVWJ0SllYVEo4REZPSmZB?oc=5",
+          "metric": "Fri, 13 Apr 2018 19:00:00 GMT",
+          "snippet": "10 Hours of Rain Sound Relaxation / Ultimate Stress Relief, Deep Sleep, Meditation, Yoga,...&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
@@ -396,44 +412,20 @@
           "snippet": "4K 📺 Campfire in foggy Forest by the River 🔥 100% Authentic Sounds&nbsp;&nbsp;YouTube"
         },
         {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Forest Nature 4K • Relaxation Film with Peaceful Meditation Music - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0a1RMRmJmTzNJT3VOai00UzlDZlkzYjhFelFlVnhTaFNrQ2xzUHR3YWROTVBBOVp3QnRWemFUQXQ3aGN0c0owaFAya3NDYmNoSzJteGhn?oc=5",
-          "metric": "Wed, 13 Nov 2024 12:58:47 GMT",
-          "snippet": "Forest Nature 4K • Relaxation Film with Peaceful Meditation Music&nbsp;&nbsp;YouTube"
+          "source": "Reddit (Search) r/EarthPorn",
+          "platform": "Reddit",
+          "title": "Sunset reflection of Mt. Rainier, Washington [OC][1800x1203] - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdnpWR0xYUE0zLV9xX1V4cWkyS1pZeTRlYlFPUXJ5Vk05N2NvOGlGemdBVjROR0gtSU9HSUdmelJSdDFKUkI4YkRuWmh2RHhsZWEwNE1HX05oUWNJSzY2Qnp4cXVqLTAzdmNXdUhma0JNUUdZTXA5QVZIZ0t4cGktUmVaeFl4ZWpNbi16MDMzVFNhVS1lTTUzeEM5NA?oc=5",
+          "metric": "Tue, 08 Dec 2026 18:49:41 GMT",
+          "snippet": "Sunset reflection of Mt. Rainier, Washington [OC][1800x1203]&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Hoh Rainforest | 4K Forest Walk, Not AI | Moss Forest | nature sounds | Study & Stress Relief - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52MjFfcmNlZ0JWWDRNOU12RlNhN1kxXzV2dHFtQzA5c00wRGI1dkhHVDFHYUk2QXNWSHh1NU9heUVRbUsxajgwVUdPM1hzR1U2QXZxbDJR?oc=5",
-          "metric": "Wed, 01 Dec 2021 01:00:03 GMT",
-          "snippet": "Hoh Rainforest | 4K Forest Walk, Not AI | Moss Forest | nature sounds | Study & Stress Relief&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Rainy Night Cabin Ambience with Fireplace | Cozy Cabin Rain Sounds for Sleeping well - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96LW5EamFIY29fNkpnMmFLOTBMOFE1bFE5Z2NEaUdzNEJMSVBpWWpUU3BtN19XbTBmelpReEJJQXExbHBQdnJ5WHRYQ2pXXzQtalRaV2pB?oc=5",
-          "metric": "Tue, 30 Sep 2025 17:51:53 GMT",
-          "snippet": "Rainy Night Cabin Ambience with Fireplace | Cozy Cabin Rain Sounds for Sleeping well&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQmtpeFpBQXEyMWpVbWNjYW1EWl9aYXpHaW1lTG1PZVZWdUxnR3ZDUTN6RHF1WGwwOXpxZ1FBOXJ4UVRST3hIamZhMDJXZUozZnZZbVh3?oc=5",
-          "metric": "Sun, 23 Oct 2022 18:00:04 GMT",
-          "snippet": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Rainy Window ◈ Dark Academia Aesthetic Ambience ◈ University Study Session◈ Thundestorm & Soft Music - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sZ1h6aHdlRUdSVzlUZWMyN254YXA1a3lGYkx6N1IyN28zZk90RV9IZUlhSnMxcGZnMjB2a0VXNXo0Vi04aHRHYmpqRFF3ZEtGcGtVRjJ3?oc=5",
-          "metric": "Fri, 18 Jun 2021 16:30:09 GMT",
-          "snippet": "Rainy Window ◈ Dark Academia Aesthetic Ambience ◈ University Study Session◈ Thundestorm & Soft Music&nbsp;&nbsp;YouTube"
+          "source": "Reddit (Search) r/EarthPorn",
+          "platform": "Reddit",
+          "title": "Up High in the North Cascades, Washingon [OC][2000x2500] - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRGRFZkVyRGVmVzQ4ME96Y2VVcnlTLWgzSDZYS0JsbGRhTUlGOFlFS2V6M3JnXzFRVlB3NE9EX0JzVFltQ2h3OW12SVR6UTRUME9LcGlWM1VvRV9sQmZnc2JGNVhDVG1HTVQ5aUlSM2ItV2Q5NjExUGlZVmtOeG0tbFVyelJlM0gxNmZwVU9OWjg5MU91T0xv?oc=5",
+          "metric": "Tue, 08 Dec 2026 20:48:42 GMT",
+          "snippet": "Up High in the North Cascades, Washingon [OC][2000x2500]&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/EarthPorn",
@@ -442,14 +434,6 @@
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWhWQnIyS3JDVmdMRnVfU0w2Ui1xbUJZS19zMUNrRXQ2cnoyNmliNmFuZzY1N1BwX2wzQ3VsdG5MVkRNZlRBQnFjUEJ0SU1ULXpPVzY5bTNTWW1jQmx2WTd6M3pjLUdWWjFkWFZHajFIbXFFQlBNYWxObjlsdzVwakJ5bWxxRkhFTWR4bEhJNkpDQ2o1Sm5SX2xiTQ?oc=5",
           "metric": "Mon, 07 Dec 2026 14:36:39 GMT",
           "snippet": "A break between storms in the Alpine Lakes Wilderness (Washington, USA) [OC][5184x3456]&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/EarthPorn",
-          "platform": "Reddit",
-          "title": "Between storms. Alta, Utah. [OC] [2950x2213] - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdldXaGFRbUdNLTBKS3NBTnpYZVNobDAyZzdRVGFqaWIzMV92TFZFamMzcERJbjNuMHM2MVRZZmhxcUo3M1ZHckcwc1pPUXNJTGhpNnFQMXRLTzFGZVpzaUF0SXNWT0hJS0cyWUsxaEVPQTgzbXFWajdLdEpOZmRQcHVORGhvdWRHLUQzZWN2MmRPNDEt?oc=5",
-          "metric": "Mon, 07 Dec 2026 01:20:15 GMT",
-          "snippet": "Between storms. Alta, Utah. [OC] [2950x2213]&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/EarthPorn",
@@ -466,6 +450,22 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObV9uR29Cd2M1cFFvTmVYSGxIMEJiYkVIeTRGWmRyNWxSQUJyNTdfWkxLYlZlSW1TNmNPNWIxZWFWRzUxVk1HUjJGa3RyX0Itc0FjWm5zMUtQY2tnZk9KcXRseFlmcjhUWWxLVW85YUtTcmFMMktLZGhXYVVZVVdpdjVqTzYzaWhLaW1jZVRWT2Jvb0VtMGFSV2g0cmYzRzRPWkdr?oc=5",
           "metric": "Fri, 15 Mar 2019 07:00:00 GMT",
           "snippet": "I feel like the Great Plains often get overlooked in lieu of more imposing scenery - Scenic, South Dakota [OC][4032x3024]&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQmtpeFpBQXEyMWpVbWNjYW1EWl9aYXpHaW1lTG1PZVZWdUxnR3ZDUTN6RHF1WGwwOXpxZ1FBOXJ4UVRST3hIamZhMDJXZUozZnZZbVh3?oc=5",
+          "metric": "Sun, 23 Oct 2022 18:00:04 GMT",
+          "snippet": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "10 Hours of Rain Sound Relaxation / Ultimate Stress Relief, Deep Sleep, Meditation, Yoga,... - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45OWUxTzd0czdOTDJLZDFBQ3NJeC1FdE92SUE3akxDdGZhQ0NydmlIb05DT0JnSFBkYWRJandmeDh5dE1CMVJZVWJ0SllYVEo4REZPSmZB?oc=5",
+          "metric": "Fri, 13 Apr 2018 19:00:00 GMT",
+          "snippet": "10 Hours of Rain Sound Relaxation / Ultimate Stress Relief, Deep Sleep, Meditation, Yoga,...&nbsp;&nbsp;YouTube"
         }
       ],
       "cozy-cooking-demo": [
@@ -496,34 +496,10 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "20 Cozy Northern Italian Recipes To Make During the Winter Olympics - BuzzFeed",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMnliZ0tCcV9RWlM0U1h1eUFjN2tPZnZKRExWcHZST0UzT242aXVjUmFqdm9jMVc3d09JazFHamh2Rlo1RzVZQklaTnlhLXNCdG5FRE5ROUE4VmJ4VnFXM3AyYXJjbk5GalZ6Vzl2U2hwd3VzblFNaVQtU3NqTGFlUGdNVTR0UQ?oc=5",
-          "metric": "Thu, 12 Feb 2026 08:00:00 GMT",
-          "snippet": "20 Cozy Northern Italian Recipes To Make During the Winter Olympics&nbsp;&nbsp;BuzzFeed"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "NBC 6. . A warning from doctors! \n\nTanghulu, a traditional Chinese snack, can be a challenge to find. But doctors say making it at home — something demonstrated in viral TikTok videos — can be dangerous.\n\nIt's a colorful, crunchy, and sweet treat, with skewers of fresh fruit usually coated in crystalized sugar, but what makes tanghulu stunning can also make it hazardous to tackle as a do-it-yourself project.\n\n#tiktok #viral #trend #tanghulu - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR2tzVFV4WWhnYUs1cFBwcEtBb0VXQ0dRTkFxRnRXTVlDeG9RdHNkaGFmeHNvM0Y1Nm9nMGNUTXJZaHBaNDdJZ0RUU3hBc19yV3UtVEVTVkdwWmZLbEpkTWljWlo2ODljc1pBUkN0VW1PYWR5QVd6clJWaDNkRFd0cVdFMHcwRVg4bDFVeGctcmlNUEFEcUdxa2ZZWGFjSXl4T296TlppQTBicmhaY0dRUzVlWENhYUJJbFgyVG9B?oc=5",
-          "metric": "Thu, 15 Aug 2024 07:00:00 GMT",
-          "snippet": "NBC 6. . A warning from doctors! \n\nTanghulu, a traditional Chinese snack, can be a challenge to find. But doctors say making it at home — something demonstrated in viral TikTok videos — can be dangerous.\n\nIt's a colorful"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "These are the best creators on food TikTok you need to follow for mouth-watering content - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3d4QzZkMm1wR2lSdkdOOGc3R2s5bUVVblVaOEZNREtNT1JQT1cyQ2t3ZVlWdnNkYVlvdzZBbVNzbk01bTBMZWlRcGhEZGh3TTZfRlBjVVZnY1c2ZzlINmx4X0FNeEZuQUVpcmtrS1d1WV9BTzhVTkxUVGVULXFYTmdGVQ?oc=5",
-          "metric": "Thu, 26 Oct 2023 07:00:00 GMT",
-          "snippet": "These are the best creators on food TikTok you need to follow for mouth-watering content&nbsp;&nbsp;Business Insider"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Rappler. . Lumpiang shanghai, the quintessential fried spring roll of Filipino celebrations is ranked 2nd Best Street Food in the World! \n\nFull story: https://www.rappler.com/life-and-style/food-drinks/lumpiang-shanghai-ranking-best-street-world-tasteatlas-2022/ - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeE1ISzh5TjZFbVFjN1Rwc3N4TVUxSjV6REE2RkhJSlRCTTdTQnlEckFpUlhyV3NjQ1Z5TjlFaTR4RHdtaWFjX2M0MzlpZFpPY1lYRUgxMzFQeEN0cTZBN21GVWFybXJMR0lmeWpEWGluZDc5SWJfYkYyRi1GLUNkVUJPYTFYUFpZdlJwa0ppdWVZVzB2R0tyNkFkWVg5VVNFZWZ1bEVEbjFnMmpib05mSDVpX2VFWE5UaHlMMktTWnRfYTBmMm5uU0txR09OWmRmMmxzR2puNlJSWnc?oc=5",
-          "metric": "Thu, 29 Sep 2022 07:00:00 GMT",
-          "snippet": "Rappler. . Lumpiang shanghai, the quintessential fried spring roll of Filipino celebrations is ranked 2nd Best Street Food in the World! \n\nFull story: https://www.rappler.com/life-and-style/food-drinks/lumpiang-shanghai-"
+          "title": "The New York Times. . Warm weather? We have options. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa3B1YVlQNkFBVmhZZ3o4TVlXUUtaQTlfcDBHaURSQUlrdzFYRFFxbUVHTTJRemxRQ01mcGp4SzZnX1dyN0Y3cks5MHZ1TTlaeF9yR1dDYnFtMDlDR184eWdwN1ZYRU5LS01qeU54OVNXS3VhX0Z6dWxjaXphV0ZnVQ?oc=5",
+          "metric": "Sat, 07 Nov 2026 08:00:00 GMT",
+          "snippet": "The New York Times. . Warm weather? We have options.&nbsp;&nbsp;Facebook"
         },
         {
           "source": "Reddit (Search) r/FoodPorn",
@@ -608,13 +584,69 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Hot chocolate around the world #festivefood - TikTok",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIS0toWGJYd1ZaaVptX2hTTGhzZHRaOUhyUlpOS0ctYWNJTlJhb3YzNURfWkFwZlh4aHdoWklpZ3ZQdnk1ZTFsQlVFRUo0dnhLMTh6b1FmSkhTaHM3SnVMMzhxdlNNRzNWRXI0ZERUVQ?oc=5",
-          "metric": "Mon, 07 Dec 2026 18:49:56 GMT",
-          "snippet": "Hot chocolate around the world #festivefood&nbsp;&nbsp;TikTok"
+          "title": "NBC 6. . A warning from doctors! \n\nTanghulu, a traditional Chinese snack, can be a challenge to find. But doctors say making it at home — something demonstrated in viral TikTok videos — can be dangerous.\n\nIt's a colorful, crunchy, and sweet treat, with skewers of fresh fruit usually coated in crystalized sugar, but what makes tanghulu stunning can also make it hazardous to tackle as a do-it-yourself project.\n\n#tiktok #viral #trend #tanghulu - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR2tzVFV4WWhnYUs1cFBwcEtBb0VXQ0dRTkFxRnRXTVlDeG9RdHNkaGFmeHNvM0Y1Nm9nMGNUTXJZaHBaNDdJZ0RUU3hBc19yV3UtVEVTVkdwWmZLbEpkTWljWlo2ODljc1pBUkN0VW1PYWR5QVd6clJWaDNkRFd0cVdFMHcwRVg4bDFVeGctcmlNUEFEcUdxa2ZZWGFjSXl4T296TlppQTBicmhaY0dRUzVlWENhYUJJbFgyVG9B?oc=5",
+          "metric": "Thu, 15 Aug 2024 07:00:00 GMT",
+          "snippet": "NBC 6. . A warning from doctors! \n\nTanghulu, a traditional Chinese snack, can be a challenge to find. But doctors say making it at home — something demonstrated in viral TikTok videos — can be dangerous.\n\nIt's a colorful"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "These are the best creators on food TikTok you need to follow for mouth-watering content - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3d4QzZkMm1wR2lSdkdOOGc3R2s5bUVVblVaOEZNREtNT1JQT1cyQ2t3ZVlWdnNkYVlvdzZBbVNzbk01bTBMZWlRcGhEZGh3TTZfRlBjVVZnY1c2ZzlINmx4X0FNeEZuQUVpcmtrS1d1WV9BTzhVTkxUVGVULXFYTmdGVQ?oc=5",
+          "metric": "Thu, 26 Oct 2023 07:00:00 GMT",
+          "snippet": "These are the best creators on food TikTok you need to follow for mouth-watering content&nbsp;&nbsp;Business Insider"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Rappler. . Lumpiang shanghai, the quintessential fried spring roll of Filipino celebrations is ranked 2nd Best Street Food in the World! \n\nFull story: https://www.rappler.com/life-and-style/food-drinks/lumpiang-shanghai-ranking-best-street-world-tasteatlas-2022/ - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeE1ISzh5TjZFbVFjN1Rwc3N4TVUxSjV6REE2RkhJSlRCTTdTQnlEckFpUlhyV3NjQ1Z5TjlFaTR4RHdtaWFjX2M0MzlpZFpPY1lYRUgxMzFQeEN0cTZBN21GVWFybXJMR0lmeWpEWGluZDc5SWJfYkYyRi1GLUNkVUJPYTFYUFpZdlJwa0ppdWVZVzB2R0tyNkFkWVg5VVNFZWZ1bEVEbjFnMmpib05mSDVpX2VFWE5UaHlMMktTWnRfYTBmMm5uU0txR09OWmRmMmxzR2puNlJSWnc?oc=5",
+          "metric": "Thu, 29 Sep 2022 07:00:00 GMT",
+          "snippet": "Rappler. . Lumpiang shanghai, the quintessential fried spring roll of Filipino celebrations is ranked 2nd Best Street Food in the World! \n\nFull story: https://www.rappler.com/life-and-style/food-drinks/lumpiang-shanghai-"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "I’d love to cook for you your favourite dishes. - - - - Like , Comment , Share . . . . . . . . . . . . . . . . . . . . . aesthetic cooking, home cooked food, comfort food, cozy vibes, cooking reels, food therapy, slow living, mindful cooking, daily life vlog, real life moments, soft mo - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yU1J6enllY1QyTFRFTVpxVDNaOV84NEVpU2hHOUJ6Rkk5bXZfNXF4ZHlRWGNfVnladmI4SmFVaXNxVTRpRkM1Y3I2Uk1uakRua1pyOWxB?oc=5",
+          "metric": "Thu, 08 Jan 2026 08:00:00 GMT",
+          "snippet": "I’d love to cook for you your favourite dishes. - - - - Like , Comment , Share . . . . . . . . . . . . . . . . . . . . . aesthetic cooking, home cooked food, comfort food, cozy vibes, cooking reels, food therapy, slow li"
         }
       ],
       "history-stories-demo": [
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5",
+          "metric": "Sat, 14 Nov 2026 08:00:00 GMT",
+          "snippet": "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was&nbsp;&nbsp;VICE"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5",
+          "metric": "Wed, 22 Jul 2026 07:00:00 GMT",
+          "snippet": "The Bizarre True Story Behind 'A Toxic Love Story'&nbsp;&nbsp;Time Magazine"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The Bizarre True Story of the Beach Boys’ Connection to Charles Manson - Mental Floss",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDJmR3NraHNoZWdoVXE1QXJfTm83SDM2T1U3azJMNzM3M0lpZGNPem54c3NJdG5TVHJQV3JLaFZfLWdkak95ZWJGenFhOThqREFhLTlTUzdTeXNmZlcyQTU0XzhENFJLUGdKYTVHNmJQbEI0N1RkV0o0eEdiT3QwYXVJaDNoT00?oc=5",
+          "metric": "Thu, 13 Aug 2026 07:00:00 GMT",
+          "snippet": "The Bizarre True Story of the Beach Boys’ Connection to Charles Manson&nbsp;&nbsp;Mental Floss"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "19 Of The \"Weirdest\" Historical Events We Have Evidence For That Are Honestly So Wild - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN1R2U0VxODg4bzRQRzlZeFdzbkFydFh5VHd5SXcxSkxLa0pLdHUwWVFka1lkM1Z1bUFmc2dfallQVFlKM3o2dG9LQzd0MDF5Ymx1UHV2b1V4dlVwbVF2WmpoMGVCVHZRNkJBOUN3eFFGM1hNOWV4V09JNmJXS0N0UFd4TWliTXJXX1dWRWpBaUZrMGRm?oc=5",
+          "metric": "Sun, 22 Feb 2026 08:00:00 GMT",
+          "snippet": "19 Of The \"Weirdest\" Historical Events We Have Evidence For That Are Honestly So Wild&nbsp;&nbsp;Yahoo"
+        },
         {
           "source": "Reddit (Search) r/history",
           "platform": "Reddit",
@@ -658,58 +690,50 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5",
-          "metric": "Sat, 14 Nov 2026 08:00:00 GMT",
-          "snippet": "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was&nbsp;&nbsp;VICE"
+          "title": "A New York movie premiere and collaborating with @50cent and @djkhaled is a pretty good way to kick off your birthday 🎉 Happy birthday, my love 🥰 I’m so proud of you. I love how your mind works. You see possibilities other people might miss, you have the - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HSF9qTzMzS2h5a190Q05JOVhCZWN5WUYzRUJMTmEyYWJhNkpZX2x6bkpvSzF2a2duWEVpeUFjTldCcmgxVmhsaUVVdV83QzZaY1E?oc=5",
+          "metric": "Tue, 08 Dec 2026 15:39:04 GMT",
+          "snippet": "A New York movie premiere and collaborating with @50cent and @djkhaled is a pretty good way to kick off your birthday 🎉 Happy birthday, my love 🥰 I’m so proud of you. I love how your mind works. You see possibilities oth"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5",
-          "metric": "Wed, 22 Jul 2026 07:00:00 GMT",
-          "snippet": "The Bizarre True Story Behind 'A Toxic Love Story'&nbsp;&nbsp;Time Magazine"
+          "title": "I lost a brother today. Frank Miller was my co-director, my collaborator and my mentor, but first and always he was my friend. We started off as partners in crime in a place of his own creation: Sin City. The last time I saw him was at the grand opening of the Geor - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwSXV4NFZNWjhNMlotWjM4ek82YU8zT1BsOUpmdXpscVRCV2JscWQ5LTNXNEhlZEEyd1J1M1FTYU10X1ZvMlRuVzhkZDZtM2g5VVE?oc=5",
+          "metric": "Tue, 08 Dec 2026 18:32:38 GMT",
+          "snippet": "I lost a brother today. Frank Miller was my co-director, my collaborator and my mentor, but first and always he was my friend. We started off as partners in crime in a place of his own creation: Sin City. The last time I"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "The Bizarre True Story of the Beach Boys’ Connection to Charles Manson - Mental Floss",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDJmR3NraHNoZWdoVXE1QXJfTm83SDM2T1U3azJMNzM3M0lpZGNPem54c3NJdG5TVHJQV3JLaFZfLWdkak95ZWJGenFhOThqREFhLTlTUzdTeXNmZlcyQTU0XzhENFJLUGdKYTVHNmJQbEI0N1RkV0o0eEdiT3QwYXVJaDNoT00?oc=5",
-          "metric": "Thu, 13 Aug 2026 07:00:00 GMT",
-          "snippet": "The Bizarre True Story of the Beach Boys’ Connection to Charles Manson&nbsp;&nbsp;Mental Floss"
+          "title": "I'm not anti-AI. I use it every day. I'm just tired of hearing that it's going to surpass every human in the next 6 months and take 100% of jobs, when that isn't true. If you want to keep up with what's happening in tech and AI, minus the \"AI will replace every job in 20 - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yZ3diWGI3YTV5VkJ4Yk5ZTDFzYTU3bXdmdzNMSTllYUZTLXVQS2tvM19GT0RVMU16UEZ4V0RHS2dubGRjQ21ic1JWRmZxOUxwMEE?oc=5",
+          "metric": "Mon, 07 Dec 2026 22:38:21 GMT",
+          "snippet": "I'm not anti-AI. I use it every day. I'm just tired of hearing that it's going to surpass every human in the next 6 months and take 100% of jobs, when that isn't true. If you want to keep up with what's happening in tech"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "This Boy Has Baffled The Science Community. Did He Really Reincarnate To Solve His Own Murder? - All That's Interesting",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XampHNHZMVXZoc3RaNXd0YXVla2doOUYzR2RNZ2MweVhRSlpnb3hTV0JEQ1JuZGVnT214MjVETzluYmVlNG90eWZpSHFiMlBLZU1XV0Mxa0lpRUR5bklpMHpxX2tNNWs?oc=5",
-          "metric": "Fri, 24 Jul 2026 07:00:00 GMT",
-          "snippet": "This Boy Has Baffled The Science Community. Did He Really Reincarnate To Solve His Own Murder?&nbsp;&nbsp;All That's Interesting"
+          "title": "Greek Mythology Explained (COMPILATION #1) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VZ2gzZ3o4d1lRWUQtbEx3V2NxZS1XNFpwUGE2cXM3NWZGR0hkLUkyLTV1NmJjT0xFc01DbzdOQVRzYURZNzd6SXZ4d1Vzb01LTkpObGln?oc=5",
+          "metric": "Sat, 04 Feb 2023 20:00:12 GMT",
+          "snippet": "Greek Mythology Explained (COMPILATION #1)&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "The Truth About The Moon Landings - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBadWpJQlhHNFVaMUNOdXVCS0JGcXFlMXVSazFzX29wTFZ2WkpoQk1NMXk0MWJSLXduYnEtWDNXb2NtSmR3ME15b25JTi1xMzZyQm1DelN3?oc=5",
-          "metric": "Thu, 27 Feb 2025 17:00:57 GMT",
-          "snippet": "The Truth About The Moon Landings&nbsp;&nbsp;YouTube"
+          "title": "When I first learned how Mongols are taught in western history classes, I was surprised by how narrow the focus was. Everything centered on conquest, warfare, and the label 'barbaric.' But the story I learned growing up in Mongolia was so different. The Mong - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mdFZCckNfQktyQktPdi1QUWdtRTMzcm5tc3JaTXByYnFjcnFnaVU4ekY2MmtsbzN0bk1tQzBlc28yMVVPNkV4QV9rMFByMXpvV1E?oc=5",
+          "metric": "Tue, 08 Dec 2026 02:28:06 GMT",
+          "snippet": "When I first learned how Mongols are taught in western history classes, I was surprised by how narrow the focus was. Everything centered on conquest, warfare, and the label 'barbaric.' But the story I learned growing up "
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "The REAL Reason Scientists Know Everything Will End - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UQWtCU1oydFgxU0FWNVd5Wk5vc242eE9tQUxmYnJaN2lqV2U0UGladGtWd0k1S0ttRlNfQzAxRWp6eFdGSjk2aEtleWhRTkhoWGNyRTV3?oc=5",
-          "metric": "Thu, 03 Dec 2026 19:00:35 GMT",
-          "snippet": "The REAL Reason Scientists Know Everything Will End&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "King Von - Crazy Story (REMIX) ft. Lil Durk (Official Video) - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5za0lUVlptS0RQSkprVTJvMGJ0cGNpLVM1ek5BRGNNZFpZbFFWVXdZekpQYnBfMUVaZk9MZVFjbzlwV3g4MFNIX0dmdXl6WE0wczhrS0V3?oc=5",
-          "metric": "Mon, 20 May 2019 21:23:40 GMT",
-          "snippet": "King Von - Crazy Story (REMIX) ft. Lil Durk (Official Video)&nbsp;&nbsp;YouTube"
+          "title": "Despite sounding like a name from the 1980s, Tiffany has been around in various forms since at least the 12th century. It comes from Theophania and was often given to girls born around the Christian holiday of Epiphany. Novelist Jo Walton coined the term “Ti - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kWFZUTnRiZ1JaM3NmbzlXN3RHQkVHb05tWTcyamNZTGpuR0UxUnRxaEFrYWt3VmpIM0gxdGNmTWxLcVJqdjhqWWttT2VTQ3hleHc?oc=5",
+          "metric": "Mon, 07 Dec 2026 20:37:20 GMT",
+          "snippet": "Despite sounding like a name from the 1980s, Tiffany has been around in various forms since at least the 12th century. It comes from Theophania and was often given to girls born around the Christian holiday of Epiphany. "
         },
         {
           "source": "Google News",
@@ -722,22 +746,6 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Climate change to identity: The vital lessons in Metamorphoses, Ovid's 2,000-year-old poem - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT1NDaG54NGp5OFZVakVYTjNYa3dRQ0VyQ0d1LUhXMEJSUkJVcXBZbzFwcEdKYmtQaE40YUc2QS1qT2RtQ0V6N2paRkdxd0tWYVNWV1M0dVdCRlRZNTBRb3RzbTktTUJHQ3ZrdWgyTENzaWhqZXRmaC02dHI2RW5LS0pwRmp2cGNtWnN3NXlmQmxHX21XMjhzRUZ4d3EtUjBoTU5aRWl1NjU?oc=5",
-          "metric": "Wed, 18 Mar 2026 07:00:00 GMT",
-          "snippet": "Climate change to identity: The vital lessons in Metamorphoses, Ovid's 2,000-year-old poem&nbsp;&nbsp;BBC"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Unknown Antoninus Liberalis Who Authored the Other Metamorphoses - TheCollector",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeDAtYlNxTTdiRlh1MG5USHZXNFBJVllGZHN2ZE5UUlNId2pCbDNNY0V1WUlGMnVsUVItQVN5dTdrR2FmT3NLSjJSVEp3aFRxeDIzckZRNFpqYU1ObE1sRlY0R3B3UXlBcXd2ZmxlWEZ0YVRBSjVLcUpHT2hxZXlvLVlR?oc=5",
-          "metric": "Thu, 18 Jun 2026 12:09:17 GMT",
-          "snippet": "The Unknown Antoninus Liberalis Who Authored the Other Metamorphoses&nbsp;&nbsp;TheCollector"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
           "title": "The 10 Greatest Historical Books That You Haven't Read - Collider",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FVHkweTNYNlpFMTd1c0J5a0tvbTMxLTZhb1BCd3hYWHlNMzlCNHFHcW1QNHh2ZlFUZmQtMnFyYUxua1M0eDFxNVVRTlRVb3NYZ0ZRNlcyVDV0NGpGZkFiOFBrYjVMbFZJdHhta3NR?oc=5",
           "metric": "Sun, 04 Oct 2026 07:00:00 GMT",
@@ -746,25 +754,17 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "National Geographic Books. . 🎶The greatest stories in history were told in Greek mythology…🎶\n\nBeyond illuminating mysteries of the unknown, Greek myths serve as moral guides, teaching kids the power of making good choices.\n\nUncover the epic tales that have captivated audiences for over 3,000 years: https://amzn.to/4dvGMfd - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPREZsMDU4WHlQV2piYjlWUVVXWFB1TFZOYmVWRkpwSDh1YnpDSG8xOTRYbWRDbGFYU1VtQ3ZqcnV6UGNYQkRpU2JkdTRZeE14aFNCY09YZkFaNW1HckRkWUp6aG5neDNfN09WZEs5TEo2NWpwLWJpbi0wN3BHUHVPSg?oc=5",
-          "metric": "Fri, 30 Aug 2024 07:00:00 GMT",
-          "snippet": "National Geographic Books. . 🎶The greatest stories in history were told in Greek mythology…🎶\n\nBeyond illuminating mysteries of the unknown, Greek myths serve as moral guides, teaching kids the power of making good choice"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Mythology: Timeless Tales of Gods and Heroes is a book written by Edith Hamilton, first published in 1942 by Little, Brown and Company. It has been reissued since then by several publishers, including its 75th-anniversary illustrated edition. The book retells stories of Greek, Roman, and Norse mythology drawn from a variety of sources, including lesser-known stories from Greek and Roman mythology and tales from Norse myths involving deities such as Odin, Thor, and Loki. Most editions include drawings by American illustrator Steele Savage.\n\nEdith Hamilton's \"Mythology\" is widely acclaimed for its ability to bring to life the Greek, Roman, and Norse myths that are the keystone of Western culture. The book has been praised for its role in inspiring human creativity from antiquity to the present and for providing readers with both entertainment and knowledge without an academically esoteric approach or literary pompousness. It is considered a touchstone for books on mythology and is a clas - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81b3hoZXMwY29jVTYxUzdXVWxkSnE0MGhiTU5JMmVtSVkwWmZ5TW1VcWdqYy03dzUxN3JKc09ONlVjT1VseGx3RFQ1T0hidDR1ZWV4SE5KbmhVLVJaZkVDb2UxeWRnMjNNSkpJUEdFZjZISUkzZ3hNWkZSTjI?oc=5",
-          "metric": "Fri, 23 May 2025 07:00:00 GMT",
-          "snippet": "Mythology: Timeless Tales of Gods and Heroes is a book written by Edith Hamilton, first published in 1942 by Little, Brown and Company. It has been reissued since then by several publishers, including its 75th-anniversar"
+          "title": "The Unknown Antoninus Liberalis Who Authored the Other Metamorphoses - TheCollector",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeDAtYlNxTTdiRlh1MG5USHZXNFBJVllGZHN2ZE5UUlNId2pCbDNNY0V1WUlGMnVsUVItQVN5dTdrR2FmT3NLSjJSVEp3aFRxeDIzckZRNFpqYU1ObE1sRlY0R3B3UXlBcXd2ZmxlWEZ0YVRBSjVLcUpHT2hxZXlvLVlR?oc=5",
+          "metric": "Thu, 18 Jun 2026 12:09:17 GMT",
+          "snippet": "The Unknown Antoninus Liberalis Who Authored the Other Metamorphoses&nbsp;&nbsp;TheCollector"
         }
       ]
     },
     "seo_keywords": {
       "nature-ambience-demo": [
-        "cozy room ambience asmr rain on window",
         "cozy raining background",
+        "cozy room ambience asmr rain on window",
         "cozy room ambience rain",
         "misty forest sounds",
         "misty forest background",
@@ -772,8 +772,8 @@
         "misty woods ambience"
       ],
       "cozy-cooking-demo": [
-        "aesthetic dinner recipes",
         "aesthetic dinner ideas",
+        "aesthetic dinner recipes",
         "cozy cooking tiktok",
         "satisfying cake eating asmr",
         "satisfying asmr cake",
@@ -810,7 +810,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
+          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -825,8 +825,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBldVlobXM2WGl2SVYyZWFHZVpGR0hvNy1UazY4U1g5SWFjbm9RR1dzMWlQdHl0NGoyVkxyc0FoeFR3ZFdKRzE1ZE5yZUVEUHRzZHFQa2ZUOWN6RUQ1?oc=5"
+            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
           ]
         },
         {
@@ -834,7 +834,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
+          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -849,8 +849,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBldVlobXM2WGl2SVYyZWFHZVpGR0hvNy1UazY4U1g5SWFjbm9RR1dzMWlQdHl0NGoyVkxyc0FoeFR3ZFdKRzE1ZE5yZUVEUHRzZHFQa2ZUOWN6RUQ1?oc=5"
+            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
           ]
         },
         {
@@ -858,7 +858,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
+          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -873,8 +873,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBldVlobXM2WGl2SVYyZWFHZVpGR0hvNy1UazY4U1g5SWFjbm9RR1dzMWlQdHl0NGoyVkxyc0FoeFR3ZFdKRzE1ZE5yZUVEUHRzZHFQa2ZUOWN6RUQ1?oc=5"
+            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
           ]
         },
         {
@@ -882,7 +882,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
+          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -897,8 +897,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBldVlobXM2WGl2SVYyZWFHZVpGR0hvNy1UazY4U1g5SWFjbm9RR1dzMWlQdHl0NGoyVkxyc0FoeFR3ZFdKRzE1ZE5yZUVEUHRzZHFQa2ZUOWN6RUQ1?oc=5"
+            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
           ]
         },
         {
@@ -906,7 +906,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
+          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -921,8 +921,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBldVlobXM2WGl2SVYyZWFHZVpGR0hvNy1UazY4U1g5SWFjbm9RR1dzMWlQdHl0NGoyVkxyc0FoeFR3ZFdKRzE1ZE5yZUVEUHRzZHFQa2ZUOWN6RUQ1?oc=5"
+            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
           ]
         },
         {
@@ -930,7 +930,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
+          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -945,8 +945,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBldVlobXM2WGl2SVYyZWFHZVpGR0hvNy1UazY4U1g5SWFjbm9RR1dzMWlQdHl0NGoyVkxyc0FoeFR3ZFdKRzE1ZE5yZUVEUHRzZHFQa2ZUOWN6RUQ1?oc=5"
+            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
           ]
         },
         {
@@ -954,7 +954,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
+          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -969,8 +969,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBldVlobXM2WGl2SVYyZWFHZVpGR0hvNy1UazY4U1g5SWFjbm9RR1dzMWlQdHl0NGoyVkxyc0FoeFR3ZFdKRzE1ZE5yZUVEUHRzZHFQa2ZUOWN6RUQ1?oc=5"
+            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
           ]
         },
         {
@@ -978,7 +978,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
+          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -993,8 +993,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBldVlobXM2WGl2SVYyZWFHZVpGR0hvNy1UazY4U1g5SWFjbm9RR1dzMWlQdHl0NGoyVkxyc0FoeFR3ZFdKRzE1ZE5yZUVEUHRzZHFQa2ZUOWN6RUQ1?oc=5"
+            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
           ]
         },
         {
@@ -1002,7 +1002,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
+          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1017,8 +1017,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBldVlobXM2WGl2SVYyZWFHZVpGR0hvNy1UazY4U1g5SWFjbm9RR1dzMWlQdHl0NGoyVkxyc0FoeFR3ZFdKRzE1ZE5yZUVEUHRzZHFQa2ZUOWN6RUQ1?oc=5"
+            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
           ]
         },
         {
@@ -1026,7 +1026,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
+          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1041,8 +1041,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
-            "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBldVlobXM2WGl2SVYyZWFHZVpGR0hvNy1UazY4U1g5SWFjbm9RR1dzMWlQdHl0NGoyVkxyc0FoeFR3ZFdKRzE1ZE5yZUVEUHRzZHFQa2ZUOWN6RUQ1?oc=5"
+            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
           ]
         }
       ]
@@ -1321,7 +1321,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1336,8 +1336,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
-            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
           ]
         },
         {
@@ -1345,7 +1345,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1360,8 +1360,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
-            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
           ]
         },
         {
@@ -1369,7 +1369,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1384,8 +1384,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
-            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
           ]
         },
         {
@@ -1393,7 +1393,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1408,8 +1408,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
-            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
           ]
         },
         {
@@ -1417,7 +1417,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1432,8 +1432,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
-            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
           ]
         },
         {
@@ -1441,7 +1441,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1456,8 +1456,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
-            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
           ]
         },
         {
@@ -1465,7 +1465,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1480,8 +1480,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
-            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
           ]
         },
         {
@@ -1489,7 +1489,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1504,8 +1504,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
-            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
           ]
         },
         {
@@ -1513,7 +1513,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1528,8 +1528,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
-            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
           ]
         },
         {
@@ -1537,7 +1537,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
+          "why_it_hits": "Inspired by A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1552,8 +1552,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke Canadians, aapke school system mein history kaise sikhai jaati hai? - Reddit",
-            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWgwbmRUYlFLdlZkQlpyc2thal9MMThOOGQ3LVVuSkRHRE5Td05SYk9BMHlVN09LakZ3QTRkUmY3WXRhZFRBSl9TNmtNbWFCNjhyMHRsd05OQ1dzRDZhWlBKd3lxZy1qNHpOYTZ0OHcwTmZ6U3NVRkp4SDVXU0FMUVIzUXp1Z2kyalQxYk9ad2N6QjFTb1RHOTlYMldyT3QwTmt4QWlEVjB6WG9ESlpv?oc=5"
+            "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5"
           ]
         }
       ]
