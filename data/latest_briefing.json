@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T17:16:33.397176+00:00",
+  "generated_at": "2026-12-12T16:10:59.940494+00:00",
   "engine": "Offline Demo (Add free Gemini/Meta/Groq key in Settings for fresh AI ideas)",
   "research": {
-    "researched_at": "2026-12-11T17:16:33.394575+00:00",
+    "researched_at": "2026-12-12T16:10:59.937901+00:00",
     "sources_active": {
       "google_trends": true,
       "google_news": true,
@@ -18,55 +18,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "nasa imap heliosphere filament",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "2000+",
-        "snippet": "Breakout search trend (2000+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "hairstyle",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "10000+",
-        "snippet": "Breakout search trend (10000+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "jj mccarthy",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "5000+",
-        "snippet": "Breakout search trend (5000+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "white sharks",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "500+",
-        "snippet": "Breakout search trend (500+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "sonny cumbie",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "500+",
-        "snippet": "Breakout search trend (500+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "friends cast skip nbc anniversary",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "500+",
-        "snippet": "Breakout search trend (500+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "womens world cup draw",
+        "title": "airline customer data compromised",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "200+",
         "snippet": "Breakout search trend (200+)"
@@ -74,7 +26,63 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "mark kelly",
+        "title": "eyüpspor - galatasaray",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "500+",
+        "snippet": "Breakout search trend (500+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "psg vs paris fc",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "10000+",
+        "snippet": "Breakout search trend (10000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "al-nassr vs al-shabab",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "5000+",
+        "snippet": "Breakout search trend (5000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "eyüpspor vs galatasaray",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "1000+",
+        "snippet": "Breakout search trend (1000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "ucf basketball",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "retro 11",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "500+",
+        "snippet": "Breakout search trend (500+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "valencia - barcelona",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "10000+",
+        "snippet": "Breakout search trend (10000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "valencia vs barcelona",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "2000+",
         "snippet": "Breakout search trend (2000+)"
@@ -82,15 +90,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "james lankford",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "2000+",
-        "snippet": "Breakout search trend (2000+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "brian kelly",
+        "title": "matias fernandez-pardo",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "1000+",
         "snippet": "Breakout search trend (1000+)"
@@ -98,55 +98,82 @@
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Eamonn Holmes",
-        "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes",
-        "metric": "490,657 views/day",
-        "score_num": 490657,
-        "snippet": "Eamonn Holmes was a Northern Irish broadcaster and journalist."
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Gadi Eisenkot",
-        "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
-        "metric": "263,558 views/day",
-        "score_num": 263558,
-        "snippet": "Gad \"Gadi\" Eisenkot is an Israeli politician and former military officer who has served as Prime Minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2"
+        "title": "The Game Awards 2026",
+        "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+        "metric": "403,393 views/day",
+        "score_num": 403393,
+        "snippet": "The Game Awards 2026 was an award show honoring the best video games of 2026. It was the thirteenth show hosted by Geoff Keighley, creator and producer of the Game Awards, and held with a live audience at the Peacock The"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Don McLean",
         "url": "https://en.wikipedia.org/wiki/Don_McLean",
-        "metric": "192,046 views/day",
-        "score_num": 192046,
-        "snippet": "Donald McLean was an American musician. Known as the \"American Troubadour\" or \"King of the Trail\", he was best known for his 1971 hit \"American Pie\", an eight-and-a-half-minute folk rock song that has been called a \"cult"
+        "metric": "393,476 views/day",
+        "score_num": 393476,
+        "snippet": "Donald McLean III was an American musician. Known as the \"American Troubadour\" or \"King of the Trail\", he was best known for his 1971 hit \"American Pie\", an eight-and-a-half-minute folk rock song that has been called a \""
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Killing of Jacky Jie Cai Liang",
-        "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-        "metric": "175,043 views/day",
-        "score_num": 175043,
-        "snippet": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen, United States permanent resident, and chef who had moved to New York City in 2022, was attacked and killed by three adolescents while riding the"
+        "title": "Gadi Eisenkot",
+        "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+        "metric": "371,420 views/day",
+        "score_num": 371420,
+        "snippet": "Gad \"Gadi\" Eisenkot is an Israeli politician and former military officer who has served as the Prime Minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Killing of JonBenét Ramsey",
+        "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+        "metric": "226,294 views/day",
+        "score_num": 226294,
+        "snippet": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported m"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Benjamin Netanyahu",
         "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
-        "metric": "158,409 views/day",
-        "score_num": 158409,
-        "snippet": "Benjamin \"Bibi\" Netanyahu is an Israeli politician and diplomat who served as the Prime minister of Israel for three periods from 1996 to 2026, most recently from 2022 to 2026. Having previously served in the role from 1"
+        "metric": "206,154 views/day",
+        "score_num": 206154,
+        "snippet": "Benjamin \"Bibi\" Netanyahu is an Israeli politician and diplomat who served three times as the prime minister of Israel from 1996 to 1999, from 2009 to 2021, and from 2022 to 2026. He currently serves as leader of the opp"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Punch the Monkey",
+        "url": "https://en.wikipedia.org/wiki/Punch_the_Monkey",
+        "metric": "164,041 views/day",
+        "score_num": 164041,
+        "snippet": "Punch-kun , or simply Punch, sometimes also referred to as Punch Monkey or Punch the Monkey, was a baby Japanese macaque, or snow monkey, at the Ichikawa City Zoo in Japan. He gained global attention on social media for"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Eamonn Holmes",
+        "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes",
+        "metric": "160,008 views/day",
+        "score_num": 160008,
+        "snippet": "Eamonn Holmes was a Northern Irish broadcaster and journalist."
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Manni L. Perez",
+        "url": "https://en.wikipedia.org/wiki/Manni_L._Perez",
+        "metric": "155,217 views/day",
+        "score_num": 155217,
+        "snippet": "Manni L. Perez is an American actress. She is best known for her role as Lucia Caminos in the video game Grand Theft Auto VI, for which she won Best Performance at the Game Awards 2026."
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Deaths in 2026",
         "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-        "metric": "147,983 views/day",
-        "score_num": 147983,
+        "metric": "149,513 views/day",
+        "score_num": 149513,
         "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
       },
       {
@@ -154,171 +181,144 @@
         "platform": "Encyclopedia/Facts",
         "title": "Jake Dickert",
         "url": "https://en.wikipedia.org/wiki/Jake_Dickert",
-        "metric": "140,057 views/day",
-        "score_num": 140057,
-        "snippet": "Jacob Dickert is an American college football coach, currently the head football coach at the University of Michigan. He was previously the coach of Wake Forest University, where he had been the head coach since 2025, as"
+        "metric": "129,110 views/day",
+        "score_num": 129110,
+        "snippet": "Jacob Dickert is an American college football coach, currently the head football coach at the University of Michigan. He was previously the coach of Wake Forest University from 2025 until 2026, as well as Washington Stat"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Killing of JonBenét Ramsey",
-        "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-        "metric": "139,972 views/day",
-        "score_num": 139972,
-        "snippet": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported m"
+        "title": "Killing of Jacky Jie Cai Liang",
+        "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+        "metric": "125,990 views/day",
+        "score_num": 125990,
+        "snippet": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen and chef who had moved to New York City in 2022, was attacked and killed by three adolescents while riding the New York City Subway. Beaten uncon"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Avengers: Doomsday",
         "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-        "metric": "112,083 views/day",
-        "score_num": 112083,
+        "metric": "116,995 views/day",
+        "score_num": 116995,
         "snippet": "Avengers: Doomsday is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be th"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Tyson Fury",
+        "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+        "metric": "113,078 views/day",
+        "score_num": 113078,
+        "snippet": "Tyson Luke Fury is a British professional boxer. He held multiple world heavyweight championships, including unified titles from 2015 to 2016, the Ring magazine title twice between 2015 and 2022, and the World Boxing Cou"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Anthony Joshua",
+        "url": "https://en.wikipedia.org/wiki/Anthony_Joshua",
+        "metric": "109,759 views/day",
+        "score_num": 109759,
+        "snippet": "Anthony Oluwafemi Olaseni Joshua is a British professional boxer. He is a three-time heavyweight champion, having held the World Boxing Association (WBA) title since December 2026. He previously held the unified heavywei"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Ramayana (2026 film)",
         "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-        "metric": "103,101 views/day",
-        "score_num": 103101,
+        "metric": "108,871 views/day",
+        "score_num": 108871,
         "snippet": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu"
       },
       {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Ruth Langsford",
-        "url": "https://en.wikipedia.org/wiki/Ruth_Langsford",
-        "metric": "96,010 views/day",
-        "score_num": 96010,
-        "snippet": "Ruth Wendy Langsford is an English television presenter. She has presented various television shows, including This Morning (1999–2022), of which she is the longest-serving presenter, Gift Wrapped (2014), How the Other H"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Eetha",
-        "url": "https://en.wikipedia.org/wiki/Eetha",
-        "metric": "90,783 views/day",
-        "score_num": 90783,
-        "snippet": "Eetha is a 2026 Indian Hindi-language musical dance biographical film directed by Laxman Utekar, who also co-produced with Dinesh Vijan and Karishma Sharma under Maddock Films and Kathputli Creations. It stars Shraddha K"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Dune: Part Three",
-        "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-        "metric": "89,322 views/day",
-        "score_num": 89322,
-        "snippet": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, specifically Dune Messiah (1969), it is"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Nicky Hilton",
-        "url": "https://en.wikipedia.org/wiki/Nicky_Hilton",
-        "metric": "88,165 views/day",
-        "score_num": 88165,
-        "snippet": "Nicholai Olivia Hilton is an American heiress, socialite, fashion designer, and model. She is a member of the Hilton family by birth and of the Rothschild family following her 2015 marriage to financier James Rothschild."
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Time Person of the Year",
-        "url": "https://en.wikipedia.org/wiki/Time_Person_of_the_Year",
-        "metric": "85,064 views/day",
-        "score_num": 85064,
-        "snippet": "Person of the Year, called Man of the Year or Woman of the Year until 1999, is an annual issue of the American news magazine and website Time featuring a person, group, idea, or object that \"for better or for worse ... h"
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+        "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+        "metric": "238 pts",
+        "score_num": 238,
+        "snippet": "HN discussion (114 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "OpenFace – A permanent archive for open-source AI models",
-        "url": "https://openface.co/",
-        "metric": "449 pts",
-        "score_num": 449,
-        "snippet": "HN discussion (101 comments)"
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "metric": "447 pts",
+        "score_num": 447,
+        "snippet": "HN discussion (131 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Is your son an open source AI hacker?",
-        "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-        "metric": "915 pts",
-        "score_num": 915,
-        "snippet": "HN discussion (161 comments)"
+        "title": "GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "metric": "1611 pts",
+        "score_num": 1611,
+        "snippet": "HN discussion (892 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Radius",
-        "url": "https://earendil.com/posts/radius/",
-        "metric": "150 pts",
-        "score_num": 150,
-        "snippet": "HN discussion (102 comments)"
+        "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+        "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+        "metric": "51 pts",
+        "score_num": 51,
+        "snippet": "HN discussion (6 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "DeepSeek weighs $250B IPO, filing by February",
-        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-        "metric": "344 pts",
-        "score_num": 344,
-        "snippet": "HN discussion (399 comments)"
+        "title": "Show HN: Building a Peer to Peer \"Internet\"",
+        "url": "https://github.com/plainprince/pwb",
+        "metric": "94 pts",
+        "score_num": 94,
+        "snippet": "HN discussion (52 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Stop the STOP CSAM Act",
-        "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-        "metric": "434 pts",
-        "score_num": 434,
-        "snippet": "HN discussion (126 comments)"
+        "title": "Which UK city leaves you with the most money after rent?",
+        "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+        "metric": "39 pts",
+        "score_num": 39,
+        "snippet": "HN discussion (35 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-        "url": "https://twitter.com/jcenters/status/2131159012800626885",
-        "metric": "49 pts",
-        "score_num": 49,
-        "snippet": "HN discussion (22 comments)"
+        "title": "Notes on the TRACE Act",
+        "url": "https://neilmacintyre.com/posts/trace-act/",
+        "metric": "230 pts",
+        "score_num": 230,
+        "snippet": "HN discussion (81 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
-        "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
-        "metric": "9 pts",
-        "score_num": 9,
-        "snippet": "HN discussion (0 comments)"
+        "title": "What are your favorite niche books?",
+        "url": "https://news.ycombinator.com/item?id=50865757",
+        "metric": "32 pts",
+        "score_num": 32,
+        "snippet": "HN discussion (38 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Compromising Global Passport, Visa and Immigration Systems",
-        "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-        "metric": "333 pts",
-        "score_num": 333,
-        "snippet": "HN discussion (121 comments)"
+        "title": "Where We Live, and Where We Don't",
+        "url": "https://wherewelive.bogachev.fr/",
+        "metric": "17 pts",
+        "score_num": 17,
+        "snippet": "HN discussion (3 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "A Statement from Cryptography Researchers",
-        "url": "https://cryptography-letter.ai",
-        "metric": "93 pts",
-        "score_num": 93,
-        "snippet": "HN discussion (15 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
-        "url": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
-        "metric": "14 pts",
-        "score_num": 14,
-        "snippet": "HN discussion (2 comments)"
+        "title": "How Diplomats See the World",
+        "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+        "metric": "437 pts",
+        "score_num": 437,
+        "snippet": "HN discussion (104 comments)"
       }
     ],
     "page_signals": {
@@ -358,10 +358,10 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBldVlobXM2WGl2SVYyZWFHZVpGR0hvNy1UazY4U1g5SWFjbm9RR1dzMWlQdHl0NGoyVkxyc0FoeFR3ZFdKRzE1ZE5yZUVEUHRzZHFQa2ZUOWN6RUQ1?oc=5",
-          "metric": "Fri, 06 Nov 2026 08:00:00 GMT",
-          "snippet": "🪟 Cozy Rainy Village Window & Fireplace Ambience | animated TV frames&nbsp;&nbsp;YouTube"
+          "title": "Cozy Cabin Rain Sounds & Fireplace Ambience for Deep Sleep (30 Min) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vZ1p5M3J2ZjZoN2RxcEhjVHBVblVYb3NudFo2eWVxYWVxQlRrN254ZXM3bnUyLWl0aVI4bEJNZlpNQzFwdGV1aE9pNlVWY3FDQUpWM0w2bkhLek0y?oc=5",
+          "metric": "Thu, 26 Nov 2026 08:00:00 GMT",
+          "snippet": "Cozy Cabin Rain Sounds & Fireplace Ambience for Deep Sleep (30 Min)&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
@@ -390,14 +390,6 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Vertical Air Conditioner White Noise for Deep Sleep & Relaxation (10 Hours) - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGdXdSbGtXS1BtNWlaYmZrSGMtcjBQaERZMWFuaXB1Ym9majR1NTRlTjdLMzZYZWE0UHE5MGRLRENWTzdzdmRlYmdhcnJkR0pxWTdCMk1n?oc=5",
-          "metric": "Thu, 10 Dec 2026 20:45:21 GMT",
-          "snippet": "Vertical Air Conditioner White Noise for Deep Sleep & Relaxation (10 Hours)&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
           "title": "Forest Nature 4K • Relaxation Film with Peaceful Meditation Music - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0a1RMRmJmTzNJT3VOai00UzlDZlkzYjhFelFlVnhTaFNrQ2xzUHR3YWROTVBBOVp3QnRWemFUQXQ3aGN0c0owaFAya3NDYmNoSzJteGhn?oc=5",
           "metric": "Wed, 13 Nov 2024 12:58:47 GMT",
@@ -414,18 +406,18 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Cozy Window Rain & Thunder | Be Asleep in 10 min | Heavy Rain for Sleep, Study and Relaxation - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85a2FlNGNkUUFTOGJxdGJzYThBT2dFcXRJTXVMTFVmUmRkZUF6T3ZsaC1KLTROQ1M5QzlnNGtpS3RwS2hpZWZ1bWYyYTJZYXJjWVNYdGJ3?oc=5",
-          "metric": "Tue, 28 Sep 2021 18:26:39 GMT",
-          "snippet": "Cozy Window Rain & Thunder | Be Asleep in 10 min | Heavy Rain for Sleep, Study and Relaxation&nbsp;&nbsp;YouTube"
+          "title": "Misty Forest River with Birdsong | Gentle Stream & Relaxing Nature Sounds for Sleep & Focus - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PcUZkWDE3Z1FXUTZBM2JwNlNJZ2JiRFg1WE51UnpGYnI5Z0x4MXNFT1Y3UzlLTEVTclNFejZfaTRyNVdKR3BuRHlYOUg1elQ1Z2poQ29n?oc=5",
+          "metric": "Mon, 03 Feb 2025 13:28:02 GMT",
+          "snippet": "Misty Forest River with Birdsong | Gentle Stream & Relaxing Nature Sounds for Sleep & Focus&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Fall Library Cafe Ambience with Calm Jazz Music & Rain for Studying, Focus, & Relaxation - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CbVoxVmhObjA0VkczUHRhVVhKNFlXc093UlZKTjNiZ0NYQWoySkdfT3NiaG5KcW1QeTFjSGlCck14bDVMTUtzY0xTemI1Q3h1T2tYME5n?oc=5",
-          "metric": "Fri, 06 Sep 2024 18:53:01 GMT",
-          "snippet": "Fall Library Cafe Ambience with Calm Jazz Music & Rain for Studying, Focus, & Relaxation&nbsp;&nbsp;YouTube"
+          "title": "4K Rainy Medieval Castle Window View - Cozy Thunderstorm Sounds - Ambience for Reading - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JZ2hFRDhFQ0xCWUVLOTRVeDZ6b0hyQzNfN09GazI1cjg4aGV0bG5VZ3kxUE1BbUVJLTJUQ3VVRXFLYUd4c2U3SzhydEFuRWNmcDdjdmhn?oc=5",
+          "metric": "Fri, 01 Aug 2025 16:01:03 GMT",
+          "snippet": "4K Rainy Medieval Castle Window View - Cozy Thunderstorm Sounds - Ambience for Reading&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
@@ -434,6 +426,30 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQmtpeFpBQXEyMWpVbWNjYW1EWl9aYXpHaW1lTG1PZVZWdUxnR3ZDUTN6RHF1WGwwOXpxZ1FBOXJ4UVRST3hIamZhMDJXZUozZnZZbVh3?oc=5",
           "metric": "Sun, 23 Oct 2022 18:00:04 GMT",
           "snippet": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Rainy Window ◈ Dark Academia Aesthetic Ambience ◈ University Study Session◈ Thundestorm & Soft Music - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sZ1h6aHdlRUdSVzlUZWMyN254YXA1a3lGYkx6N1IyN28zZk90RV9IZUlhSnMxcGZnMjB2a0VXNXo0Vi04aHRHYmpqRFF3ZEtGcGtVRjJ3?oc=5",
+          "metric": "Fri, 18 Jun 2021 16:30:09 GMT",
+          "snippet": "Rainy Window ◈ Dark Academia Aesthetic Ambience ◈ University Study Session◈ Thundestorm & Soft Music&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Reddit (Search) r/EarthPorn",
+          "platform": "Reddit",
+          "title": "Guardian of the woods - N. Florida (4142x5522)(OC) - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSTZrUXZPcW5ydncza0duazdNc09IN3RZYXlBR3Y5d2tLTXFzYlJGenJwb3lMR0ZtY25RSEtNMXdZR3dEU1ZVWFd6SWRxUTJDNW9IT0xnTkNhVTUxU2VVYXNXa0lYNXBMWTFma3ZsSmpVX2tQTC10d3RBTmZxb1E2ZjJNOVg0eERrYi1rakVLVTl0LWpUb09ySWNGaFc?oc=5",
+          "metric": "Thu, 10 Dec 2026 20:35:53 GMT",
+          "snippet": "Guardian of the woods - N. Florida (4142x5522)(OC)&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/EarthPorn",
+          "platform": "Reddit",
+          "title": "Burntside Lake, Ely, MN [OC] [3992x2242] - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYnBHNEE4OXdyU3ZBN28wdmhvamlQODFSd3YxWDNHVWRheW1kSUN0M0o1TWFSeHdTRWdzQVNTQTJoR0w2OHEweGVRQm50MWZzRmtKT3NzS2hkUENWWkhvNGdwZFM4Nmc4Zm4xdWFBT2lLZzA5ajlLMzN2YmJ3dmJZc3NHX2ZpV2xRQjZwRllDcw?oc=5",
+          "metric": "Tue, 26 Jun 2018 07:00:00 GMT",
+          "snippet": "Burntside Lake, Ely, MN [OC] [3992x2242]&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/EarthPorn",
@@ -450,22 +466,6 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObV9uR29Cd2M1cFFvTmVYSGxIMEJiYkVIeTRGWmRyNWxSQUJyNTdfWkxLYlZlSW1TNmNPNWIxZWFWRzUxVk1HUjJGa3RyX0Itc0FjWm5zMUtQY2tnZk9KcXRseFlmcjhUWWxLVW85YUtTcmFMMktLZGhXYVVZVVdpdjVqTzYzaWhLaW1jZVRWT2Jvb0VtMGFSV2g0cmYzRzRPWkdr?oc=5",
           "metric": "Fri, 15 Mar 2019 07:00:00 GMT",
           "snippet": "I feel like the Great Plains often get overlooked in lieu of more imposing scenery - Scenic, South Dakota [OC][4032x3024]&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/EarthPorn",
-          "platform": "Reddit",
-          "title": "EarthPorn: Amazing images of light and landscape - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHckxJeWtNb1pyMmRiZXMzazczMlljODV1X0ZmbVExbkF0ODA0LVFKcG9xc1ROVmdyWGRyaVBobF9jUFpRanAxa1l4QQ?oc=5",
-          "metric": "Fri, 29 Nov 2013 03:05:02 GMT",
-          "snippet": "EarthPorn: Amazing images of light and landscape&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/EarthPorn",
-          "platform": "Reddit",
-          "title": "sunrise on Lanikai Beach overlooking the Mokulua Islands, Oahu, Hawaii [OC] [4608 x 2184] - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3JwVDMxTnYtZkxjNktkcWI3MXh3VFNyNmRBZ3FTcFhwU2ZlcWxidmNXSkpfX0JKTWZSZWFiZHBzdkpFdTczQ1pySDJwOXVCSjdnZzVzTGpnLUFGT0Z6UWN3b3o2dWxGMkhNNEU1NnJjVXFEZk9iMzlJWldKWnJuem9OaTh0U05vd295UUpEYXluRUhCWldaZWZ1OS04RmtWRlE?oc=5",
-          "metric": "Fri, 11 Mar 2022 08:00:00 GMT",
-          "snippet": "sunrise on Lanikai Beach overlooking the Mokulua Islands, Oahu, Hawaii [OC] [4608 x 2184]&nbsp;&nbsp;Reddit"
         }
       ],
       "cozy-cooking-demo": [
@@ -473,8 +473,8 @@
           "source": "Google News",
           "platform": "Web/News",
           "title": "The New York Times. . Warm weather? We have options. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbEFpbk14S2lvVVZ3YW8wRFp1UXJMZkxtYWZUanktQlFyTlRYTVJiWGdfR3dTY2RjV0loa1BVYXh0MHh6OTJoRkNwWmp5ZXd6TVRyMEllaUwwNXRjTVVrVWdWZGdKNzh1R01ZR2hHMnJPeUhMVTNndXpTMWkzNU1pWQ?oc=5",
-          "metric": "Sat, 14 Nov 2026 08:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVpSMjNLdnhBdDhEZDhrSjk2RGprZzBGQzZBT2FtTnc1bER5dmpoUzZWei1Mb2pVSDh0RHRZSHNCOGlUZGVxWHBWbE5PX1doc3p2MU9CN1M3UjdpS0wxOC1WT01nbUpfVHlfZkNMaktpNWw0QzFONkhlYkhlUnlkYw?oc=5",
+          "metric": "Tue, 10 Nov 2026 08:00:00 GMT",
           "snippet": "The New York Times. . Warm weather? We have options.&nbsp;&nbsp;Facebook"
         },
         {
@@ -488,58 +488,18 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "The New York Times. . Warm weather? We have options. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdkNnckRvODU2QzRuckFUbzR5MFU4a1p5dWxZVU1XUjI5elpyUWNsaDY2ZEJTTjlnWkswZjdqSF93ZklZTmtWZVVuam1uZVlrOHhOUkhlQk41T1kyWGlCTmJXRk53TzB2MThyV2J3dW40WXNKem5mTlJoSmJMNEVtWg?oc=5",
-          "metric": "Wed, 28 Oct 2026 07:00:00 GMT",
-          "snippet": "The New York Times. . Warm weather? We have options.&nbsp;&nbsp;Facebook"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
           "title": "Only the Best For Grandma! 35 Thoughtful Gifts She’ll Love - TODAY.com",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GZHBINlg3UmdTY0FWQjNhWHd3OW1mVmVMZjN4SzhpTWtST1p4VTR3Vng5S2Fjbno3LWI3SGdfek9OUWRiaTk3cHhSU1lQUHJTM24yOWx6LVRCQ19GbGlZVWZDRjk3R0xO?oc=5",
           "metric": "Mon, 02 Nov 2026 08:00:00 GMT",
           "snippet": "Only the Best For Grandma! 35 Thoughtful Gifts She’ll Love&nbsp;&nbsp;TODAY.com"
         },
         {
-          "source": "Reddit (Search) r/Cozy",
-          "platform": "Reddit",
-          "title": "all the cozy imaginary rooms I made this year! - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWVrQ2NwX0tCSlVvUERYUG85bkNqQVdEa0lmS19NUzdIbnl1OUdvY2FnMDNYeFZReGg4TzVHU2Rlb0djSmZScXBYM3NUX045My13Z05KMWpsbFk0SVdDRms3QUNTYUVBZkwxRHI3czljOUtkRGwwTzB3NmZ2LVI5bF9Ja05yYl9PMTVYNlpPdTVDUk5OX2VGOQ?oc=5",
-          "metric": "Fri, 04 Dec 2026 17:54:48 GMT",
-          "snippet": "all the cozy imaginary rooms I made this year!&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/Cozy",
-          "platform": "Reddit",
-          "title": "Is there any youtube channels which have cozy snowing scenery that isn't AI? I always like to have some on my tv so I would like to find one. Something like this but not AI. Thanks in advance - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObFNiWWpwd2ltXzc3Tm14VmpRQTY1Y0xSZWhtVlFVNWZWUDJHSTRGcmhmSDdidllXRkdXM05IUFFpdHhaeTJLWE5faWJYd1oxOG5NWE9ra3A1bUpNcXphWXdoQXVrdHNGRm1TVTJpRTVuVUtQaVp2eUFiMUplNFAzOUEyTzRsWGhUMmxsSWhEalZaa2ktV01oag?oc=5",
-          "metric": "Fri, 24 Jan 2025 08:00:00 GMT",
-          "snippet": "Is there any youtube channels which have cozy snowing scenery that isn't AI? I always like to have some on my tv so I would like to find one. Something like this but not AI. Thanks in advance&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/Cozy",
-          "platform": "Reddit",
-          "title": "Name the top 3 things you have done to make your home extra cozy - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWlBsMHhMc1ItRE03V0pDNnJodUc3eGYwWUo4Qmp0M0k4WHBpTDNZTDlvQnl4T2pGTnJhc2ZQQ2thUm4xTWkyMTNuR0xfb200cXVWTHlrME5IZ3ZwOE9JdWVNd3hOaWM4d2RtTnpyLS1tMmN4dVFOU1ZyQ0F0TDlUd25iMUt2Tk1EZEpCRDR2NVVDU2NzUkhvVC1XSnc?oc=5",
-          "metric": "Fri, 22 Aug 2025 07:00:00 GMT",
-          "snippet": "Name the top 3 things you have done to make your home extra cozy&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/Cozy",
-          "platform": "Reddit",
-          "title": "How do i make my room more Cozy - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMGpJVVNKZVY1NEpUTjRHQlBPcWdWX2lKbllna0FidFRnNWt0WVItQlJVZmM4OElqMFRDNDlaUDdzcDdibmp1Y3BKUW5vcms3al9MY3pfcUt5Y1FJNVZ1WmY0UmhHRTNnSnNYdnBJLUVRTFhXMGl4eUdna1JsZ3hVa0Zldzk2dw?oc=5",
-          "metric": "Mon, 17 Nov 2025 08:00:00 GMT",
-          "snippet": "How do i make my room more Cozy&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/Cozy",
-          "platform": "Reddit",
-          "title": "Has anyone found any cozy, affordable cardigans on Amazon? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcU5vdkhVNE9zUVJ2b2dWTU1laHdLSXBLT3hLd1lOa1hwSkNiTzRQbE5ZNlVVN3JqY2NSbmQxY3dQdW1DcUxLRHNpTk5FelFzeUxvYzdmajVPeW5LUnY1RDBlamFULWJ2Rlc2UE5rOFhVRlZOaUlWQnBYSFljLTZNbkNsZjlUMldpY2Roc1FHQWRaa3VLTE8zNDVlSE45Zw?oc=5",
-          "metric": "Sat, 22 Feb 2025 08:00:00 GMT",
-          "snippet": "Has anyone found any cozy, affordable cardigans on Amazon?&nbsp;&nbsp;Reddit"
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The New York Times. . Chilly weather? We have options. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM3JfcmFibDVNS0tlcWdaVUtUczd4R0JkdFg4YXVrVk9ieTdsU1ZpUU44WmlqSV9hVXBiLTFlMW1ibWZnb2F0ZlpiaUVrQVdBaU5YNjAwUjNzUExNaTJGTDRpbVU1UWp1Nk9zVnpESDNJQjRkYVl0OXlnQjRUclpMeA?oc=5",
+          "metric": "Tue, 06 Oct 2026 07:00:00 GMT",
+          "snippet": "The New York Times. . Chilly weather? We have options.&nbsp;&nbsp;Facebook"
         },
         {
           "source": "Google News",
@@ -612,6 +572,46 @@
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT1RrdmRtTXA4SUpwRXgzdERXRVhvSkRtN1A0Q284SVo0Unhkd3FUVjJrblBhNmdqQmdaczNiSHBjWnNTVDIyMy1yNjZ4TWNDXzlMUzR6b2R4OUtOSG9uRHpsT3doWTUtNUM1bXBkOWVNWm42VnhiUWM0VVM2ZXc2N1hUeEUzMVQ5Q09xcV8yTEk4WWpTWkxTTDB6SlRrUmlC?oc=5",
           "metric": "Thu, 17 Mar 2022 07:00:00 GMT",
           "snippet": "Learned to marinate salmon, I’m never not doing it again&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
+          "title": "Is there any youtube channels which have cozy snowing scenery that isn't AI? I always like to have some on my tv so I would like to find one. Something like this but not AI. Thanks in advance - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObFNiWWpwd2ltXzc3Tm14VmpRQTY1Y0xSZWhtVlFVNWZWUDJHSTRGcmhmSDdidllXRkdXM05IUFFpdHhaeTJLWE5faWJYd1oxOG5NWE9ra3A1bUpNcXphWXdoQXVrdHNGRm1TVTJpRTVuVUtQaVp2eUFiMUplNFAzOUEyTzRsWGhUMmxsSWhEalZaa2ktV01oag?oc=5",
+          "metric": "Fri, 24 Jan 2025 08:00:00 GMT",
+          "snippet": "Is there any youtube channels which have cozy snowing scenery that isn't AI? I always like to have some on my tv so I would like to find one. Something like this but not AI. Thanks in advance&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
+          "title": "Name the top 3 things you have done to make your home extra cozy - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWlBsMHhMc1ItRE03V0pDNnJodUc3eGYwWUo4Qmp0M0k4WHBpTDNZTDlvQnl4T2pGTnJhc2ZQQ2thUm4xTWkyMTNuR0xfb200cXVWTHlrME5IZ3ZwOE9JdWVNd3hOaWM4d2RtTnpyLS1tMmN4dVFOU1ZyQ0F0TDlUd25iMUt2Tk1EZEpCRDR2NVVDU2NzUkhvVC1XSnc?oc=5",
+          "metric": "Fri, 22 Aug 2025 07:00:00 GMT",
+          "snippet": "Name the top 3 things you have done to make your home extra cozy&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
+          "title": "How do i make my room more Cozy - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMGpJVVNKZVY1NEpUTjRHQlBPcWdWX2lKbllna0FidFRnNWt0WVItQlJVZmM4OElqMFRDNDlaUDdzcDdibmp1Y3BKUW5vcms3al9MY3pfcUt5Y1FJNVZ1WmY0UmhHRTNnSnNYdnBJLUVRTFhXMGl4eUdna1JsZ3hVa0Zldzk2dw?oc=5",
+          "metric": "Mon, 17 Nov 2025 08:00:00 GMT",
+          "snippet": "How do i make my room more Cozy&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
+          "title": "Has anyone found any cozy, affordable cardigans on Amazon? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcU5vdkhVNE9zUVJ2b2dWTU1laHdLSXBLT3hLd1lOa1hwSkNiTzRQbE5ZNlVVN3JqY2NSbmQxY3dQdW1DcUxLRHNpTk5FelFzeUxvYzdmajVPeW5LUnY1RDBlamFULWJ2Rlc2UE5rOFhVRlZOaUlWQnBYSFljLTZNbkNsZjlUMldpY2Roc1FHQWRaa3VLTE8zNDVlSE45Zw?oc=5",
+          "metric": "Sat, 22 Feb 2025 08:00:00 GMT",
+          "snippet": "Has anyone found any cozy, affordable cardigans on Amazon?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
+          "title": "cozy ikea recommendations? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53NXlGZXF2V0tKUGktT0dXZ2IyRFd4R2FKSVpkUWlzaHJpd2EwWXpxbUU5VG9vb1diVzhDNDVhWS02TEp4QkhJTHRMMGRiSlZkQWhmck9ET0xxMy1KR2xhWnN1MmtVUmtRQkFfQmhhZXNsVVNuSUZfYTFSMU5RQQ?oc=5",
+          "metric": "Fri, 29 Aug 2025 07:00:00 GMT",
+          "snippet": "cozy ikea recommendations?&nbsp;&nbsp;Reddit"
         }
       ],
       "history-stories-demo": [
@@ -626,6 +626,14 @@
         {
           "source": "Google News",
           "platform": "Web/News",
+          "title": "What’s the True Story That Inspired Monster: The Lizzie Borden Story? - Netflix",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaFNPQlBUcEdmUGNmbXJyUjhXVktkLVcyaVZFSlk2dlpITldGN2d6MlZvWHI1WUFCa25VRnRjVm9kNVJjdXR4QWF6Q2pPWkhJZWo0MGg5Y01DdUQ2MEo0UnlfYWN2cVlaeW1pZDlxWEd3S09hN09NQkNOeWpjVk40UUQtRHJjRDgy?oc=5",
+          "metric": "Thu, 17 Sep 2026 07:00:00 GMT",
+          "snippet": "What’s the True Story That Inspired Monster: The Lizzie Borden Story?&nbsp;&nbsp;Netflix"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
           "title": "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5",
           "metric": "Wed, 22 Jul 2026 07:00:00 GMT",
@@ -634,18 +642,66 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Zaire, that World Cup free kick and the sad story behind one of the World Cup’s strangest moments - The Athletic - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORFY5WUNEZUJwNHpKS0FKb2xiaTFWRXBuNmJYcWczYnUtVUdjbXd3QUdmV0FvOFpfb0o2MkVOWHdYUDdDWThXZkhjMTl1V3EzY1JISlM2T3A5THZYanRka0lmT3VUNlZQTzJPOXAwQ1J1Z1lkZlVlcktqMzVpNnNWX0E1TTNpb2Fn?oc=5",
-          "metric": "Sat, 27 Jun 2026 07:00:00 GMT",
-          "snippet": "Zaire, that World Cup free kick and the sad story behind one of the World Cup’s strangest moments - The Athletic&nbsp;&nbsp;The New York Times"
+          "title": "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5",
+          "metric": "Fri, 09 Oct 2026 07:00:00 GMT",
+          "snippet": "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’&nbsp;&nbsp;Taste of Country"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "The Bizarre True Story of the Beach Boys’ Connection to Charles Manson - Mental Floss",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDJmR3NraHNoZWdoVXE1QXJfTm83SDM2T1U3azJMNzM3M0lpZGNPem54c3NJdG5TVHJQV3JLaFZfLWdkak95ZWJGenFhOThqREFhLTlTUzdTeXNmZlcyQTU0XzhENFJLUGdKYTVHNmJQbEI0N1RkV0o0eEdiT3QwYXVJaDNoT00?oc=5",
-          "metric": "Thu, 13 Aug 2026 07:00:00 GMT",
-          "snippet": "The Bizarre True Story of the Beach Boys’ Connection to Charles Manson&nbsp;&nbsp;Mental Floss"
+          "title": "The SHOCKING Truth About The Pyramids No One Tells You - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lMGIwa0J4MFVydmVwbExHbEpBY2stdnU1WWdxck9oM21OU25kbmN6dzZqRV9Ra1htLU9jSDZfZVRpb29zbHEwa1lhNEFZR3VVTTM5T3VB?oc=5",
+          "metric": "Fri, 12 Jun 2026 18:00:35 GMT",
+          "snippet": "The SHOCKING Truth About The Pyramids No One Tells You&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "In the months following the Dec. 13, 2025, tragedy on Brown's campus, members of the Brown community turned to art as a way to process grief, find comfort and express emotions that can be difficult to put into words. As the one-year mark approaches, Sadie - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81cmJMUTJhcWhFT1RtWGF1V0RHRjZsdlNfWkVlNzFBYWVKZ0hqV0Q2XzVhckg3bUN5YmdUNFJjX2FxTnhReWhQdzJibXE0M2JlVlE?oc=5",
+          "metric": "Fri, 11 Dec 2026 14:31:15 GMT",
+          "snippet": "In the months following the Dec. 13, 2025, tragedy on Brown's campus, members of the Brown community turned to art as a way to process grief, find comfort and express emotions that can be difficult to put into words. As "
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The good old days ❤️ #NBC100: The Live Celebration NOW on NBC and Peacock. - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xeVBOTms2MDRqazhfSXk1cHdCSlJ0Vng5OGpFQk5NRzVsZHdRZjlEcmRfUzZKdGhhZkEyQmpCNml5VXh2N3RaVzRWYUg2aHVsWi1ZR0VB?oc=5",
+          "metric": "Sat, 12 Dec 2026 03:17:23 GMT",
+          "snippet": "The good old days ❤️ #NBC100: The Live Celebration NOW on NBC and Peacock.&nbsp;&nbsp;Instagram"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Adapting ‘The Odyssey’ Is a Challenge of Mythic Scale. Why Do We Keep Returning to This Ancient Epic? - Georgetown University",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZTE44OFZmRjRzWmVJZWZMNk5wbXJpaG5kVDFuMk5iNlRPUHpGU2YyTUp5c1VKaS1RdkZXNndHZHJKUkpIYXl1bGxKbGsxTWM1bjY5WmRGRjA1eHdBT0NJa2hKOVo0VTRsN0Q0LUlJY2R2UUk2UDRUMUhMWEY?oc=5",
+          "metric": "Thu, 09 Jul 2026 07:00:00 GMT",
+          "snippet": "Adapting ‘The Odyssey’ Is a Challenge of Mythic Scale. Why Do We Keep Returning to This Ancient Epic?&nbsp;&nbsp;Georgetown University"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Climate change to identity: The vital lessons in Metamorphoses, Ovid's 2,000-year-old poem - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT1NDaG54NGp5OFZVakVYTjNYa3dRQ0VyQ0d1LUhXMEJSUkJVcXBZbzFwcEdKYmtQaE40YUc2QS1qT2RtQ0V6N2paRkdxd0tWYVNWV1M0dVdCRlRZNTBRb3RzbTktTUJHQ3ZrdWgyTENzaWhqZXRmaC02dHI2RW5LS0pwRmp2cGNtWnN3NXlmQmxHX21XMjhzRUZ4d3EtUjBoTU5aRWl1NjU?oc=5",
+          "metric": "Wed, 18 Mar 2026 07:00:00 GMT",
+          "snippet": "Climate change to identity: The vital lessons in Metamorphoses, Ovid's 2,000-year-old poem&nbsp;&nbsp;BBC"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The Unknown Antoninus Liberalis Who Authored the Other Metamorphoses - TheCollector",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeDAtYlNxTTdiRlh1MG5USHZXNFBJVllGZHN2ZE5UUlNId2pCbDNNY0V1WUlGMnVsUVItQVN5dTdrR2FmT3NLSjJSVEp3aFRxeDIzckZRNFpqYU1ObE1sRlY0R3B3UXlBcXd2ZmxlWEZ0YVRBSjVLcUpHT2hxZXlvLVlR?oc=5",
+          "metric": "Thu, 18 Jun 2026 12:09:17 GMT",
+          "snippet": "The Unknown Antoninus Liberalis Who Authored the Other Metamorphoses&nbsp;&nbsp;TheCollector"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The 10 Greatest Historical Books That You Haven't Read - Collider",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FVHkweTNYNlpFMTd1c0J5a0tvbTMxLTZhb1BCd3hYWHlNMzlCNHFHcW1QNHh2ZlFUZmQtMnFyYUxua1M0eDFxNVVRTlRVb3NYZ0ZRNlcyVDV0NGpGZkFiOFBrYjVMbFZJdHhta3NR?oc=5",
+          "metric": "Sun, 04 Oct 2026 07:00:00 GMT",
+          "snippet": "The 10 Greatest Historical Books That You Haven't Read&nbsp;&nbsp;Collider"
         },
         {
           "source": "Reddit (Search) r/history",
@@ -690,74 +746,18 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "King Von - Crazy Story, Pt. 3 (Official Video) - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XWUdkbUpfSmFHTlZLbDA2N09raWw2YTlPaTlVRi1lTFNOd21hZXFYUk1ZSjRoVURteFEtR09yelI5ekZNaDByVmRWSnllbXdJZFdhNHdR?oc=5",
-          "metric": "Thu, 30 Jan 2020 20:00:09 GMT",
-          "snippet": "King Von - Crazy Story, Pt. 3 (Official Video)&nbsp;&nbsp;YouTube"
+          "title": "Alanis Morissette – You Oughta Know | Classical Musicians React & Analyze - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01bXBnRWZWTFM4M3lPT3lYb2FEcnp6RTZXNkcwSHVPeER1akdCRGlSLUR3NUNCVHU1bENMNHBYMDJpdnpYR0RHR0JCN2RKNkZCLWc3V3Jn?oc=5",
+          "metric": "Sat, 12 Dec 2026 13:30:16 GMT",
+          "snippet": "Alanis Morissette – You Oughta Know | Classical Musicians React & Analyze&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "The SHOCKING Truth About The Pyramids No One Tells You - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lMGIwa0J4MFVydmVwbExHbEpBY2stdnU1WWdxck9oM21OU25kbmN6dzZqRV9Ra1htLU9jSDZfZVRpb29zbHEwa1lhNEFZR3VVTTM5T3VB?oc=5",
-          "metric": "Fri, 12 Jun 2026 18:00:35 GMT",
-          "snippet": "The SHOCKING Truth About The Pyramids No One Tells You&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "A History of Chuck E. Cheese: Last Squeak Tonight with John Oliver (Web Exclusive) - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ubjZkaGtlR21DSnJlLXczbFJYZU04RkNnUXg2bFNIZTlTVHdxRXVrQ2t4VncxNm5TaTZ3SXkyQUpXZXlrWWFEcEhsNUtqRWlVS0pHWkxn?oc=5",
-          "metric": "Mon, 05 Feb 2024 04:00:01 GMT",
-          "snippet": "A History of Chuck E. Cheese: Last Squeak Tonight with John Oliver (Web Exclusive)&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Adapting ‘The Odyssey’ Is a Challenge of Mythic Scale. Why Do We Keep Returning to This Ancient Epic? - Georgetown University",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZTE44OFZmRjRzWmVJZWZMNk5wbXJpaG5kVDFuMk5iNlRPUHpGU2YyTUp5c1VKaS1RdkZXNndHZHJKUkpIYXl1bGxKbGsxTWM1bjY5WmRGRjA1eHdBT0NJa2hKOVo0VTRsN0Q0LUlJY2R2UUk2UDRUMUhMWEY?oc=5",
-          "metric": "Thu, 09 Jul 2026 07:00:00 GMT",
-          "snippet": "Adapting ‘The Odyssey’ Is a Challenge of Mythic Scale. Why Do We Keep Returning to This Ancient Epic?&nbsp;&nbsp;Georgetown University"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Climate change to identity: The vital lessons in Metamorphoses, Ovid's 2,000-year-old poem - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT1NDaG54NGp5OFZVakVYTjNYa3dRQ0VyQ0d1LUhXMEJSUkJVcXBZbzFwcEdKYmtQaE40YUc2QS1qT2RtQ0V6N2paRkdxd0tWYVNWV1M0dVdCRlRZNTBRb3RzbTktTUJHQ3ZrdWgyTENzaWhqZXRmaC02dHI2RW5LS0pwRmp2cGNtWnN3NXlmQmxHX21XMjhzRUZ4d3EtUjBoTU5aRWl1NjU?oc=5",
-          "metric": "Wed, 18 Mar 2026 07:00:00 GMT",
-          "snippet": "Climate change to identity: The vital lessons in Metamorphoses, Ovid's 2,000-year-old poem&nbsp;&nbsp;BBC"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Unknown Antoninus Liberalis Who Authored the Other Metamorphoses - TheCollector",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeDAtYlNxTTdiRlh1MG5USHZXNFBJVllGZHN2ZE5UUlNId2pCbDNNY0V1WUlGMnVsUVItQVN5dTdrR2FmT3NLSjJSVEp3aFRxeDIzckZRNFpqYU1ObE1sRlY0R3B3UXlBcXd2ZmxlWEZ0YVRBSjVLcUpHT2hxZXlvLVlR?oc=5",
-          "metric": "Thu, 18 Jun 2026 12:09:17 GMT",
-          "snippet": "The Unknown Antoninus Liberalis Who Authored the Other Metamorphoses&nbsp;&nbsp;TheCollector"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The 10 Greatest Historical Books That You Haven't Read - Collider",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FVHkweTNYNlpFMTd1c0J5a0tvbTMxLTZhb1BCd3hYWHlNMzlCNHFHcW1QNHh2ZlFUZmQtMnFyYUxua1M0eDFxNVVRTlRVb3NYZ0ZRNlcyVDV0NGpGZkFiOFBrYjVMbFZJdHhta3NR?oc=5",
-          "metric": "Sun, 04 Oct 2026 07:00:00 GMT",
-          "snippet": "The 10 Greatest Historical Books That You Haven't Read&nbsp;&nbsp;Collider"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The pig is out of the bag 🐷 We loved working on this personal Chinese zodiac piece for @thv ♥️ so thoughtful with the details he wanted on his very own bespoke Cece Ring! Year of the Pig 🐽 #cecejewellery - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKYVlBWjEzUFhJVk9pWkJPWXVueGkzNmNldEEta0xBT3NzVk12azVVZ2FNeXVWOHB6R3ZWMVFuTXVvYUpTNVFEZ040MEozUlZUNEE?oc=5",
-          "metric": "Thu, 10 Dec 2026 18:30:01 GMT",
-          "snippet": "The pig is out of the bag 🐷 We loved working on this personal Chinese zodiac piece for @thv ♥️ so thoughtful with the details he wanted on his very own bespoke Cece Ring! Year of the Pig 🐽 #cecejewellery&nbsp;&nbsp;Insta"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The myth of Icarus and Daedalus - Amy Adkins - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LR3VjRldhbVliWlJ6SUhBOXB0aThxN0oybzRzUjZfRXo4R0ZnNkE0NXZ3VTZRZXVMdzFvZ2plTm9HSmVzOGhUeFlJbW5BNWZzOFBEbU5n?oc=5",
-          "metric": "Mon, 13 Mar 2017 15:01:14 GMT",
-          "snippet": "The myth of Icarus and Daedalus - Amy Adkins&nbsp;&nbsp;YouTube"
+          "title": "National Geographic Books. . 🎶The greatest stories in history were told in Greek mythology…🎶\n\nBeyond illuminating mysteries of the unknown, Greek myths serve as moral guides, teaching kids the power of making good choices.\n\nUncover the epic tales that have captivated audiences for over 3,000 years: https://amzn.to/4dvGMfd - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPREZsMDU4WHlQV2piYjlWUVVXWFB1TFZOYmVWRkpwSDh1YnpDSG8xOTRYbWRDbGFYU1VtQ3ZqcnV6UGNYQkRpU2JkdTRZeE14aFNCY09YZkFaNW1HckRkWUp6aG5neDNfN09WZEs5TEo2NWpwLWJpbi0wN3BHUHVPSg?oc=5",
+          "metric": "Fri, 30 Aug 2024 07:00:00 GMT",
+          "snippet": "National Geographic Books. . 🎶The greatest stories in history were told in Greek mythology…🎶\n\nBeyond illuminating mysteries of the unknown, Greek myths serve as moral guides, teaching kids the power of making good choice"
         }
       ]
     },
@@ -781,8 +781,8 @@
       ],
       "history-stories-demo": [
         "nobody knows real story",
-        "nobody knows the truth",
         "nobody know my story",
+        "nobody knows the truth",
         "ancient myths and legends"
       ]
     }
@@ -1081,7 +1081,7 @@
           },
           "sources_used": [
             "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbEFpbk14S2lvVVZ3YW8wRFp1UXJMZkxtYWZUanktQlFyTlRYTVJiWGdfR3dTY2RjV0loa1BVYXh0MHh6OTJoRkNwWmp5ZXd6TVRyMEllaUwwNXRjTVVrVWdWZGdKNzh1R01ZR2hHMnJPeUhMVTNndXpTMWkzNU1pWQ?oc=5"
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVpSMjNLdnhBdDhEZDhrSjk2RGprZzBGQzZBT2FtTnc1bER5dmpoUzZWei1Mb2pVSDh0RHRZSHNCOGlUZGVxWHBWbE5PX1doc3p2MU9CN1M3UjdpS0wxOC1WT01nbUpfVHlfZkNMaktpNWw0QzFONkhlYkhlUnlkYw?oc=5"
           ]
         },
         {
@@ -1105,7 +1105,7 @@
           },
           "sources_used": [
             "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbEFpbk14S2lvVVZ3YW8wRFp1UXJMZkxtYWZUanktQlFyTlRYTVJiWGdfR3dTY2RjV0loa1BVYXh0MHh6OTJoRkNwWmp5ZXd6TVRyMEllaUwwNXRjTVVrVWdWZGdKNzh1R01ZR2hHMnJPeUhMVTNndXpTMWkzNU1pWQ?oc=5"
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVpSMjNLdnhBdDhEZDhrSjk2RGprZzBGQzZBT2FtTnc1bER5dmpoUzZWei1Mb2pVSDh0RHRZSHNCOGlUZGVxWHBWbE5PX1doc3p2MU9CN1M3UjdpS0wxOC1WT01nbUpfVHlfZkNMaktpNWw0QzFONkhlYkhlUnlkYw?oc=5"
           ]
         },
         {
@@ -1129,7 +1129,7 @@
           },
           "sources_used": [
             "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbEFpbk14S2lvVVZ3YW8wRFp1UXJMZkxtYWZUanktQlFyTlRYTVJiWGdfR3dTY2RjV0loa1BVYXh0MHh6OTJoRkNwWmp5ZXd6TVRyMEllaUwwNXRjTVVrVWdWZGdKNzh1R01ZR2hHMnJPeUhMVTNndXpTMWkzNU1pWQ?oc=5"
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVpSMjNLdnhBdDhEZDhrSjk2RGprZzBGQzZBT2FtTnc1bER5dmpoUzZWei1Mb2pVSDh0RHRZSHNCOGlUZGVxWHBWbE5PX1doc3p2MU9CN1M3UjdpS0wxOC1WT01nbUpfVHlfZkNMaktpNWw0QzFONkhlYkhlUnlkYw?oc=5"
           ]
         },
         {
@@ -1153,7 +1153,7 @@
           },
           "sources_used": [
             "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbEFpbk14S2lvVVZ3YW8wRFp1UXJMZkxtYWZUanktQlFyTlRYTVJiWGdfR3dTY2RjV0loa1BVYXh0MHh6OTJoRkNwWmp5ZXd6TVRyMEllaUwwNXRjTVVrVWdWZGdKNzh1R01ZR2hHMnJPeUhMVTNndXpTMWkzNU1pWQ?oc=5"
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVpSMjNLdnhBdDhEZDhrSjk2RGprZzBGQzZBT2FtTnc1bER5dmpoUzZWei1Mb2pVSDh0RHRZSHNCOGlUZGVxWHBWbE5PX1doc3p2MU9CN1M3UjdpS0wxOC1WT01nbUpfVHlfZkNMaktpNWw0QzFONkhlYkhlUnlkYw?oc=5"
           ]
         },
         {
@@ -1177,7 +1177,7 @@
           },
           "sources_used": [
             "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbEFpbk14S2lvVVZ3YW8wRFp1UXJMZkxtYWZUanktQlFyTlRYTVJiWGdfR3dTY2RjV0loa1BVYXh0MHh6OTJoRkNwWmp5ZXd6TVRyMEllaUwwNXRjTVVrVWdWZGdKNzh1R01ZR2hHMnJPeUhMVTNndXpTMWkzNU1pWQ?oc=5"
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVpSMjNLdnhBdDhEZDhrSjk2RGprZzBGQzZBT2FtTnc1bER5dmpoUzZWei1Mb2pVSDh0RHRZSHNCOGlUZGVxWHBWbE5PX1doc3p2MU9CN1M3UjdpS0wxOC1WT01nbUpfVHlfZkNMaktpNWw0QzFONkhlYkhlUnlkYw?oc=5"
           ]
         },
         {
@@ -1201,7 +1201,7 @@
           },
           "sources_used": [
             "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbEFpbk14S2lvVVZ3YW8wRFp1UXJMZkxtYWZUanktQlFyTlRYTVJiWGdfR3dTY2RjV0loa1BVYXh0MHh6OTJoRkNwWmp5ZXd6TVRyMEllaUwwNXRjTVVrVWdWZGdKNzh1R01ZR2hHMnJPeUhMVTNndXpTMWkzNU1pWQ?oc=5"
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVpSMjNLdnhBdDhEZDhrSjk2RGprZzBGQzZBT2FtTnc1bER5dmpoUzZWei1Mb2pVSDh0RHRZSHNCOGlUZGVxWHBWbE5PX1doc3p2MU9CN1M3UjdpS0wxOC1WT01nbUpfVHlfZkNMaktpNWw0QzFONkhlYkhlUnlkYw?oc=5"
           ]
         },
         {
@@ -1225,7 +1225,7 @@
           },
           "sources_used": [
             "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbEFpbk14S2lvVVZ3YW8wRFp1UXJMZkxtYWZUanktQlFyTlRYTVJiWGdfR3dTY2RjV0loa1BVYXh0MHh6OTJoRkNwWmp5ZXd6TVRyMEllaUwwNXRjTVVrVWdWZGdKNzh1R01ZR2hHMnJPeUhMVTNndXpTMWkzNU1pWQ?oc=5"
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVpSMjNLdnhBdDhEZDhrSjk2RGprZzBGQzZBT2FtTnc1bER5dmpoUzZWei1Mb2pVSDh0RHRZSHNCOGlUZGVxWHBWbE5PX1doc3p2MU9CN1M3UjdpS0wxOC1WT01nbUpfVHlfZkNMaktpNWw0QzFONkhlYkhlUnlkYw?oc=5"
           ]
         },
         {
@@ -1249,7 +1249,7 @@
           },
           "sources_used": [
             "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbEFpbk14S2lvVVZ3YW8wRFp1UXJMZkxtYWZUanktQlFyTlRYTVJiWGdfR3dTY2RjV0loa1BVYXh0MHh6OTJoRkNwWmp5ZXd6TVRyMEllaUwwNXRjTVVrVWdWZGdKNzh1R01ZR2hHMnJPeUhMVTNndXpTMWkzNU1pWQ?oc=5"
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVpSMjNLdnhBdDhEZDhrSjk2RGprZzBGQzZBT2FtTnc1bER5dmpoUzZWei1Mb2pVSDh0RHRZSHNCOGlUZGVxWHBWbE5PX1doc3p2MU9CN1M3UjdpS0wxOC1WT01nbUpfVHlfZkNMaktpNWw0QzFONkhlYkhlUnlkYw?oc=5"
           ]
         },
         {
@@ -1273,7 +1273,7 @@
           },
           "sources_used": [
             "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbEFpbk14S2lvVVZ3YW8wRFp1UXJMZkxtYWZUanktQlFyTlRYTVJiWGdfR3dTY2RjV0loa1BVYXh0MHh6OTJoRkNwWmp5ZXd6TVRyMEllaUwwNXRjTVVrVWdWZGdKNzh1R01ZR2hHMnJPeUhMVTNndXpTMWkzNU1pWQ?oc=5"
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVpSMjNLdnhBdDhEZDhrSjk2RGprZzBGQzZBT2FtTnc1bER5dmpoUzZWei1Mb2pVSDh0RHRZSHNCOGlUZGVxWHBWbE5PX1doc3p2MU9CN1M3UjdpS0wxOC1WT01nbUpfVHlfZkNMaktpNWw0QzFONkhlYkhlUnlkYw?oc=5"
           ]
         },
         {
@@ -1297,7 +1297,7 @@
           },
           "sources_used": [
             "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbEFpbk14S2lvVVZ3YW8wRFp1UXJMZkxtYWZUanktQlFyTlRYTVJiWGdfR3dTY2RjV0loa1BVYXh0MHh6OTJoRkNwWmp5ZXd6TVRyMEllaUwwNXRjTVVrVWdWZGdKNzh1R01ZR2hHMnJPeUhMVTNndXpTMWkzNU1pWQ?oc=5"
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVpSMjNLdnhBdDhEZDhrSjk2RGprZzBGQzZBT2FtTnc1bER5dmpoUzZWei1Mb2pVSDh0RHRZSHNCOGlUZGVxWHBWbE5PX1doc3p2MU9CN1M3UjdpS0wxOC1WT01nbUpfVHlfZkNMaktpNWw0QzFONkhlYkhlUnlkYw?oc=5"
           ]
         }
       ]
