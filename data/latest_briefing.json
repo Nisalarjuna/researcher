@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T16:29:21.647782+00:00",
+  "generated_at": "2026-12-15T20:56:14.281639+00:00",
   "engine": "Offline Demo (Add free Gemini/Meta/Groq key in Settings for fresh AI ideas)",
   "research": {
-    "researched_at": "2026-12-14T16:29:21.645657+00:00",
+    "researched_at": "2026-12-15T20:56:14.278369+00:00",
     "sources_active": {
       "google_trends": true,
       "google_news": true,
@@ -20,8 +20,8 @@
         "platform": "Encyclopedia/Facts",
         "title": "Lee Majors",
         "url": "https://en.wikipedia.org/wiki/Lee_Majors",
-        "metric": "735,726 views/day",
-        "score_num": 735726,
+        "metric": "385,034 views/day",
+        "score_num": 385034,
         "snippet": "Harvey Lee Yeary, known professionally as Lee Majors, was an American actor. He portrayed the characters of Heath Barkley on the American television Western series The Big Valley (1965–1969), Colonel Steve Austin on the"
       },
       {
@@ -29,139 +29,131 @@
         "platform": "Encyclopedia/Facts",
         "title": "Killing of JonBenét Ramsey",
         "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-        "metric": "305,916 views/day",
-        "score_num": 305916,
+        "metric": "275,118 views/day",
+        "score_num": 275118,
         "snippet": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported m"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "UFC 335",
-        "url": "https://en.wikipedia.org/wiki/UFC_335",
-        "metric": "211,554 views/day",
-        "score_num": 211554,
-        "snippet": "UFC 335: Oliveira vs. Lopes was a mixed martial arts event produced by the Ultimate Fighting Championship that took place on December 12, 2026, at the T-Mobile Arena in Paradise, Nevada, part of the Las Vegas Valley, Uni"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Deen Castronovo",
-        "url": "https://en.wikipedia.org/wiki/Deen_Castronovo",
-        "metric": "150,053 views/day",
-        "score_num": 150053,
-        "snippet": "Deen Joseph Castronovo was an American drummer and singer best known for being a member of hard rock acts Bad English, Hardline and Journey. He played drums and sang for the bands Generation Radio and Revolution Saints."
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Deaths in 2026",
-        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-        "metric": "149,864 views/day",
-        "score_num": 149864,
-        "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Killing of Jacky Jie Cai Liang",
-        "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-        "metric": "137,892 views/day",
-        "score_num": 137892,
-        "snippet": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen, was attacked and killed by three adolescents while riding the New York City Subway. Beaten unconscious, he suffered severe blunt force injuries"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Avengers: Doomsday",
         "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-        "metric": "134,678 views/day",
-        "score_num": 134678,
-        "snippet": "Avengers: Doomsday is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be th"
+        "metric": "193,043 views/day",
+        "score_num": 193043,
+        "snippet": "Avengers: Doomsday is a 2026 American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be the seq"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Diego Lopes (fighter)",
-        "url": "https://en.wikipedia.org/wiki/Diego_Lopes_(fighter)",
-        "metric": "131,677 views/day",
-        "score_num": 131677,
-        "snippet": "Diego Lopes da Silva is a Brazilian professional mixed martial artist who currently competes in the Lightweight division of the Ultimate Fighting Championship (UFC), where he is the current symbolic UFC \"BMF\" titleholder"
+        "title": "Deen Castronovo",
+        "url": "https://en.wikipedia.org/wiki/Deen_Castronovo",
+        "metric": "162,964 views/day",
+        "score_num": 162964,
+        "snippet": "Deen Joseph Castronovo was an American drummer and singer best known for being a member of hard rock acts Bad English, Hardline, and Journey. He played drums and sang for the bands Generation Radio and Revolution Saints."
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Deaths in 2026",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+        "metric": "156,043 views/day",
+        "score_num": 156043,
+        "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "The Lord of the Rings: The Hunt for Gollum",
+        "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum",
+        "metric": "130,078 views/day",
+        "score_num": 130078,
+        "snippet": "The Lord of the Rings: The Hunt for Gollum is an upcoming fantasy film directed by Andy Serkis, written by Fran Walsh, Philippa Boyens, Phoebe Gittins, and Arty Papageorgiou, and based on characters created by J. R. R. T"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Dick Van Dyke",
         "url": "https://en.wikipedia.org/wiki/Dick_Van_Dyke",
-        "metric": "130,299 views/day",
-        "score_num": 130299,
+        "metric": "119,991 views/day",
+        "score_num": 119991,
         "snippet": "Richard Wayne Van Dyke is an American actor, comedian, singer, dancer and writer. His work spans screen and stage, and his awards include six Emmy Awards, a Grammy Award, and a Tony Award. He was inducted into the Hollyw"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Farrah Fawcett",
-        "url": "https://en.wikipedia.org/wiki/Farrah_Fawcett",
-        "metric": "105,455 views/day",
-        "score_num": 105455,
-        "snippet": "Mary Ferrah Leni Fawcett was an American actress. A four-time Primetime Emmy Award nominee and six-time Golden Globe Award nominee, Fawcett rose to international fame when she played a starring role in the first season o"
+        "title": "Killing of Jacky Jie Cai Liang",
+        "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+        "metric": "119,127 views/day",
+        "score_num": 119127,
+        "snippet": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen, was attacked and killed by three adolescents while riding the New York City Subway. Beaten unconscious, he suffered severe blunt force injuries"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "List of Playboy Playmates of 1984",
-        "url": "https://en.wikipedia.org/wiki/List_of_Playboy_Playmates_of_1984",
-        "metric": "104,816 views/day",
-        "score_num": 104816,
-        "snippet": "The following is a list of Playboy Playmates of 1984, the 30th anniversary year of the publication. Playboy magazine names their Playmate of the Month each month throughout the year."
+        "title": "G20",
+        "url": "https://en.wikipedia.org/wiki/G20",
+        "metric": "107,176 views/day",
+        "score_num": 107176,
+        "snippet": "The Group of 20 (G20) is an intergovernmental forum comprising 19 sovereign countries, the European Union (EU), and the African Union (AU). It works to address major issues related to the global economy, such as internat"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Ansel Adams",
-        "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
-        "metric": "101,411 views/day",
-        "score_num": 101411,
-        "snippet": "Ansel Easton Adams was an American landscape photographer and environmentalist who was known for his black-and-white photographs of the American West. He helped found Group f/64, an association of photographers advocatin"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Ramayana (2026 film)",
-        "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-        "metric": "100,676 views/day",
-        "score_num": 100676,
-        "snippet": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu"
+        "title": "Paul Martin",
+        "url": "https://en.wikipedia.org/wiki/Paul_Martin",
+        "metric": "105,055 views/day",
+        "score_num": 105055,
+        "snippet": "Paul Edgar Philippe Martin, also known as Paul Martin Jr., was a Canadian lawyer, businessman, author and politician who served as the 21st prime minister of Canada and the leader of the Liberal Party from 2003 to 2006."
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Patsy Ramsey",
         "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
-        "metric": "100,486 views/day",
-        "score_num": 100486,
+        "metric": "86,761 views/day",
+        "score_num": 86761,
         "snippet": "Patricia Ann Ramsey was an American beauty pageant winner and the mother of JonBenét Ramsey, a six-year-old child beauty pageant contestant who was found murdered in the Ramsey family home in Boulder, Colorado, on Decemb"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Jake Lang",
-        "url": "https://en.wikipedia.org/wiki/Jake_Lang",
-        "metric": "99,408 views/day",
-        "score_num": 99408,
-        "snippet": "Edward Jacob Lang is an American far-right activist and provocateur. He participated in the 2021 January 6 United States Capitol attack and spent four years in prison awaiting trial on charges that included attacking pol"
+        "title": "Ramayana (2026 film)",
+        "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+        "metric": "84,349 views/day",
+        "score_num": 84349,
+        "snippet": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "John Bennett Ramsey",
+        "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey",
+        "metric": "83,376 views/day",
+        "score_num": 83376,
+        "snippet": "John Bennett Ramsey is an American businessman who is best known as the father of JonBenét Ramsey, the victim of an unsolved homicide."
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Eetha",
+        "url": "https://en.wikipedia.org/wiki/Eetha",
+        "metric": "81,542 views/day",
+        "score_num": 81542,
+        "snippet": "Eetha is a 2026 Indian Hindi-language musical dance biographical film directed by Laxman Utekar, who also co-produced with Dinesh Vijan and Karishma Sharma under Maddock Films and Kathputli Creations. It stars Shraddha K"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Dario Amodei",
+        "url": "https://en.wikipedia.org/wiki/Dario_Amodei",
+        "metric": "80,885 views/day",
+        "score_num": 80885,
+        "snippet": "Dario Gabriele Amodei is an American artificial intelligence (AI) entrepreneur and researcher, who is the co-founder and CEO of Anthropic, the company behind the large language model series Claude. At over US$1.5 trillio"
       },
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "mtg news",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "1000+",
-        "snippet": "Breakout search trend (1000+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "sacred heart basketball",
+        "title": "mackenzie scott",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "500+",
         "snippet": "Breakout search trend (500+)"
@@ -169,15 +161,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "supreme court",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "10000+",
-        "snippet": "Breakout search trend (10000+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "kenny smith",
+        "title": "rhonj season 15 trailer",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "200+",
         "snippet": "Breakout search trend (200+)"
@@ -185,39 +169,15 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "tampa international airport",
+        "title": "karim adeyemi",
         "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "1000+",
-        "snippet": "Breakout search trend (1000+)"
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
       },
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "medicaid work requirements",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "1000+",
-        "snippet": "Breakout search trend (1000+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "new nissan skyline 2027",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "10000+",
-        "snippet": "Breakout search trend (10000+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "butch jones",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "500+",
-        "snippet": "Breakout search trend (500+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "orcl",
+        "title": "charleston shooting",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "2000+",
         "snippet": "Breakout search trend (2000+)"
@@ -225,100 +185,140 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "ps5 pro",
+        "title": "barcelona schedule",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "500+",
         "snippet": "Breakout search trend (500+)"
       },
       {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "DeepSeek-v4.1-Flash-1214",
-        "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-        "metric": "973 pts",
-        "score_num": 973,
-        "snippet": "HN discussion (485 comments)"
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "fa cup",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "500+",
+        "snippet": "Breakout search trend (500+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "knicks hornets karl-anthony towns trade",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "2000+",
+        "snippet": "Breakout search trend (2000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "damian lillard",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "2000+",
+        "snippet": "Breakout search trend (2000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "zamora cf vs real betis",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "500+",
+        "snippet": "Breakout search trend (500+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "fc cartagena vs sevilla",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "2000+",
+        "snippet": "Breakout search trend (2000+)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-        "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-        "metric": "1133 pts",
-        "score_num": 1133,
-        "snippet": "HN discussion (166 comments)"
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "metric": "1229 pts",
+        "score_num": 1229,
+        "snippet": "HN discussion (572 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Algorithmic Wage Experiments Destabilize Nursing",
-        "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-        "metric": "70 pts",
-        "score_num": 70,
-        "snippet": "HN discussion (39 comments)"
+        "title": "OpenPilot 1.0",
+        "url": "https://blog.comma.ai/openpilot1.0/",
+        "metric": "208 pts",
+        "score_num": 208,
+        "snippet": "HN discussion (56 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Service Degradation on Microsoft 365",
-        "url": "https://status.cloud.microsoft/#2026-12-14",
-        "metric": "48 pts",
-        "score_num": 48,
-        "snippet": "HN discussion (9 comments)"
+        "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+        "url": "https://github.com/rfgplk/fibmalloc",
+        "metric": "97 pts",
+        "score_num": 97,
+        "snippet": "HN discussion (25 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "HashiCorp HCP Terraform is still down after the weekend",
-        "url": "https://status.hashicorp.com",
+        "title": "Ask HN: How do I stop getting dumber",
+        "url": "https://news.ycombinator.com/item?id=50906074",
+        "metric": "401 pts",
+        "score_num": 401,
+        "snippet": "HN discussion (308 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+        "url": "https://jo3-l.dev/posts/chonky-sdk/",
+        "metric": "113 pts",
+        "score_num": 113,
+        "snippet": "HN discussion (48 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Go Contributions in the LLM Era",
+        "url": "https://go.dev/blog/llm-era",
         "metric": "205 pts",
         "score_num": 205,
-        "snippet": "HN discussion (130 comments)"
+        "snippet": "HN discussion (43 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-        "metric": "285 pts",
-        "score_num": 285,
-        "snippet": "HN discussion (133 comments)"
+        "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+        "url": "https://news.ycombinator.com/item?id=50905886",
+        "metric": "18 pts",
+        "score_num": 18,
+        "snippet": "HN discussion (4 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-        "url": "https://agentjam.com",
-        "metric": "11 pts",
-        "score_num": 11,
-        "snippet": "HN discussion (2 comments)"
+        "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+        "url": "https://news.ycombinator.com/item?id=50908326",
+        "metric": "101 pts",
+        "score_num": 101,
+        "snippet": "HN discussion (90 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "GPUI Kit 1.0",
-        "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
-        "metric": "42 pts",
-        "score_num": 42,
-        "snippet": "HN discussion (8 comments)"
+        "title": "ZRuby: A Ruby Implementation in Zig",
+        "url": "https://github.com/tenderlove/zruby",
+        "metric": "136 pts",
+        "score_num": 136,
+        "snippet": "HN discussion (28 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Recalculating How We Use WebAssembly",
-        "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
-        "metric": "19 pts",
-        "score_num": 19,
-        "snippet": "HN discussion (3 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "If Lisp and C made a super-baby",
-        "url": "https://x2c-lang.dev/",
-        "metric": "34 pts",
-        "score_num": 34,
-        "snippet": "HN discussion (31 comments)"
+        "title": "Pwned Rewind",
+        "url": "https://rewind.haveibeenpwned.com/",
+        "metric": "10 pts",
+        "score_num": 10,
+        "snippet": "HN discussion (0 comments)"
       }
     ],
     "page_signals": {
@@ -358,50 +358,58 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Cozy Cabin Rain Sounds & Fireplace Ambience for Deep Sleep (30 Min) - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vZ1p5M3J2ZjZoN2RxcEhjVHBVblVYb3NudFo2eWVxYWVxQlRrN254ZXM3bnUyLWl0aVI4bEJNZlpNQzFwdGV1aE9pNlVWY3FDQUpWM0w2bkhLek0y?oc=5",
-          "metric": "Thu, 26 Nov 2026 08:00:00 GMT",
-          "snippet": "Cozy Cabin Rain Sounds & Fireplace Ambience for Deep Sleep (30 Min)&nbsp;&nbsp;YouTube"
+          "title": "Relaxing Sound of Rain and Wind in Forest 1 Hour / Rain Drops Falling From Trees with Wind - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GN0FZaWRGSHZTeDJGMmNHc3JDRFBWenJtck5UNVhJRHlCY2dkaFIycHR5VlIyUDhOWW5mejBKWHJ3V05WUmVodVhaRmFnOUd1WC1qVnNR?oc=5",
+          "metric": "Fri, 15 Sep 2017 17:00:05 GMT",
+          "snippet": "Relaxing Sound of Rain and Wind in Forest 1 Hour / Rain Drops Falling From Trees with Wind&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Virtual Window | 雨に霞む古い街並み| Quiet Old Street | Japanese Cozy Rain Sounds |雨の景色ライブ壁紙(1 h) - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzckMtRE9qWGJBUHczbmdQa1RoTV9WZWU5b3UzVjh2Z1JBa0k1UWFtdEM2QnhyVHpwdmdlc21ud01SRWJZWmtvQ3VRM2ZjZHVCZnNISDlJc09SdFct?oc=5",
-          "metric": "Tue, 07 Apr 2026 07:00:00 GMT",
-          "snippet": "Virtual Window | 雨に霞む古い街並み| Quiet Old Street | Japanese Cozy Rain Sounds |雨の景色ライブ壁紙(1 h)&nbsp;&nbsp;YouTube"
+          "title": "Rainy Night Walk in Seoul: Lotte World Tower & Christmas Lights by Seokchon Lake 4K - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RcDZJa2R3aWRpVkFxWWtNeWRBd2hjMGhQd3ZzNzgxcDdiallYaVN2SEhwdm9ldXF2eXlraXJkdjdxUEJLYmN5T29wZktveUxzMlhqd3ln?oc=5",
+          "metric": "Tue, 15 Dec 2026 13:49:15 GMT",
+          "snippet": "Rainy Night Walk in Seoul: Lotte World Tower & Christmas Lights by Seokchon Lake 4K&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos - TechGraph",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUpuY0xTOTUxRWFQVEpLRE0td1VNakd0RFBmNkFVMVJkU0RTSnU2a2JINjdOQWVDdGJRRUhyNE9OaXg4Q2pneEIyU1dPaDJZZGt1YnZZN0F6bVVnZXVSRlZnR1JUa3VLWUhiaVE0WlVDY29MOG0zYW12cWxjeW1CNzVuaFVKZlliUXRGTjNJLUN5QQ?oc=5",
-          "metric": "Wed, 21 Oct 2026 07:00:00 GMT",
-          "snippet": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos&nbsp;&nbsp;TechGraph"
+          "title": "Misty Forest Mountain River Rapids | 4K White Noise Nature Sounds for Sleep and Relaxation - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzdV9BVDlTa1VwOGYwWGlGOU5Vb183Sl93b0h2S2ZFVFdXQWtZNmdlWlZJSl9ISjRiU0ZTOU93dnlPNDZ5XzNCcjlzUC1xUnU4dm9KNTRR?oc=5",
+          "metric": "Mon, 30 Sep 2024 13:45:47 GMT",
+          "snippet": "Misty Forest Mountain River Rapids | 4K White Noise Nature Sounds for Sleep and Relaxation&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "No view or cozy nook? An ambiance video can zhuzh up your reading time. - The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnh6ZFpGdS1UaFZtYk9WVW9aUmRYNUxYYndlWDV5MXJHNHBiUEFZbV81SmR3N3dManNVTng2V01CbzRFM0NkdUhWWVNDM0NvcWdiTXBfSVRiUVpvMTUzZXRtcnM2RG5vbUE2b05WMExuUGFjTHJHQy1rTFdYU3pZdklTODlyQ3hCYWVHTGtIWQ?oc=5",
-          "metric": "Sat, 10 Jan 2026 08:00:00 GMT",
-          "snippet": "No view or cozy nook? An ambiance video can zhuzh up your reading time.&nbsp;&nbsp;The Washington Post"
+          "title": "Cozy Window Rain & Thunder | Be Asleep in 10 min | Heavy Rain for Sleep, Study and Relaxation - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85a2FlNGNkUUFTOGJxdGJzYThBT2dFcXRJTXVMTFVmUmRkZUF6T3ZsaC1KLTROQ1M5QzlnNGtpS3RwS2hpZWZ1bWYyYTJZYXJjWVNYdGJ3?oc=5",
+          "metric": "Tue, 28 Sep 2021 18:26:39 GMT",
+          "snippet": "Cozy Window Rain & Thunder | Be Asleep in 10 min | Heavy Rain for Sleep, Study and Relaxation&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Best Rain Sounds for Sleeping 🌧️ | Peaceful Forest Bedroom Ambience - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kUWZvdWhJREdfbi0xR0dPMGhTYXlELVA0cEJHeFJmN3lUQlgwZTlkck50REQ1LUlUYXM0Vkh0OHdhdzVmeUJSbEg2SWt2LU5lQzZSY1JR?oc=5",
+          "metric": "Mon, 14 Dec 2026 01:04:11 GMT",
+          "snippet": "Best Rain Sounds for Sleeping 🌧️ | Peaceful Forest Bedroom Ambience&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQmtpeFpBQXEyMWpVbWNjYW1EWl9aYXpHaW1lTG1PZVZWdUxnR3ZDUTN6RHF1WGwwOXpxZ1FBOXJ4UVRST3hIamZhMDJXZUozZnZZbVh3?oc=5",
+          "metric": "Sun, 23 Oct 2022 18:00:04 GMT",
+          "snippet": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Reddit (Search) r/CozyPlaces",
           "platform": "Reddit",
-          "title": "I love my little corner of the universe - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZXN4RjlYYVFKbkxaakVKR1cyOHBKZVdNenAtZHdTR0w5WnRWanVXQkRDS0VJTVhQUU5xNHJhQ0tPMm1sb1p5UDFvSlp3RUpBVFc1dnViZk1INlNZNHZ1QWE4Um51Qmc4S0s3Mk1HbFlMdjBRcVQyN1dMTnpLRjNzcUFqY1FPUG9ocXNScWktSm5uR2NVYnVwZA?oc=5",
-          "metric": "Mon, 14 Dec 2026 02:36:53 GMT",
-          "snippet": "I love my little corner of the universe&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/CozyPlaces",
-          "platform": "Reddit",
-          "title": "Already feeling nostalgic for the present - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOFFwU1l3alhJUWs0V2xMVzRmQXA3NExGLUxEOTd2RnBtRVEyXzhiNHBQdUdVQXZWUWJWMmxWSDVaOS01T2JBQ2xHSWNtdHA4eEU2VFU3eVZjQlQzOVg5YlpaNDJhcTR5RXp0QmhiMTZGN0tzZ2ZPekotczhTZk5NTFRoVWwxVkdMQzc1SVlVZHk2RUg3WEdXUV9KQQ?oc=5",
-          "metric": "Mon, 14 Dec 2026 01:07:22 GMT",
-          "snippet": "Already feeling nostalgic for the present&nbsp;&nbsp;Reddit"
+          "title": "Our library; growing collection of books and records - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVDBZbzNoOEVJYnNkSUxCOXBBaWs4VnJYSTljRkszaDl1MWFSbTZtZURXZlNRbGowbGdOdzVUYjVQMWlJUjNSZ1pFUGpaS285S2VpRW5JQk1rbmNSRWRFc3J1MHctc2N2YzBMUWVjd2U4QTh2dDR2Szhjc3B4NDZxclBhTWNSU1VpVFFIYm5hM2ZNWlRLY1l5RlBGTEtKUQ?oc=5",
+          "metric": "Mon, 14 Dec 2026 02:28:56 GMT",
+          "snippet": "Our library; growing collection of books and records&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/CozyPlaces",
@@ -414,18 +422,42 @@
         {
           "source": "Reddit (Search) r/CozyPlaces",
           "platform": "Reddit",
-          "title": "These are days when home feels more appealing than staying at work - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZGF1dXVHaWJ2dTBtZTYzZ1VDcnZnWUpQcTBIYmQtQkdWWmpaT2RFdnN2THRybTdHaXBKU0FxVWpoU25qZGVhWHJrTFNWWVRhWHQwVWtJdlhTT2dLVS1OUVhnSGJqYXVMYnhka2lzVC1RQ2tCMFFaX19GdmZIRDlqWTBLM2lqMVBMLUhwcHE2bzlxTkVLWnFDQzAwQlBvZDZY?oc=5",
-          "metric": "Thu, 10 Dec 2026 12:15:17 GMT",
-          "snippet": "These are days when home feels more appealing than staying at work&nbsp;&nbsp;Reddit"
+          "title": "My one bedroom dojo on the Southern California coastline. - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRFFxenVNRmJWdzZKUmlmU0NTWjVSQ2RMajY0TEdxRnhPVnl0c2xpNWgwNjczdWxNQzN5VmlOQnBrQUY3dGt2QW5HdkpINTktQ2kyM2N4T3JUaTByTVUxcDFHOUw4RFBCbl9hdV9rTjMzNTU5MEtVYWExc1Jzb2RlVm5ONjRZVzBRb1Z0VEN1bHp0TEdsS2hJZHJIYlZadnI3MVE?oc=5",
+          "metric": "Mon, 14 Dec 2026 04:27:01 GMT",
+          "snippet": "My one bedroom dojo on the Southern California coastline.&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/CozyPlaces",
           "platform": "Reddit",
-          "title": "Fire. Tree. Deluxe-looking Beagle. - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMEFReEFkc09UTi00T2ZFSG9XOEhOR0FTMnBONTQ3WHJFSXg1c2NxUGt3VnRaQ0todlJZRjF2ZlROa1NsNkpLTFlNaDUzc0tGVmJmV01kZ25YRDdXNDkwTnYyc0hQd2wwSmZCczlhcXdqY2Zzb3pKU2lDdmtzaFBZY0JjaWlYQkU5N1dnVg?oc=5",
-          "metric": "Sat, 12 Dec 2026 02:55:24 GMT",
-          "snippet": "Fire. Tree. Deluxe-looking Beagle.&nbsp;&nbsp;Reddit"
+          "title": "I finally got the canopy bed of my dreams! - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlA3NW8xakFsY0RpUW9qaG1JRmlhV3h0TV9FWHd3VkF3c0ZUU3B4dFk3XzA0ZWRnSmdwZ1hLMHYyR2pHbnd0cC1vNm9pcHRydG53dFgzOFF2SmNCcTBtZ0txT2tPb3FBOHNxQS1tS3lJSEJ6N3p6RGxsVXBSSzFaRFZVbFNmVUVRSHlSMVpHRkRQbkJUNWw3MkJkdw?oc=5",
+          "metric": "Mon, 10 Feb 2025 08:00:00 GMT",
+          "snippet": "I finally got the canopy bed of my dreams!&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/CozyPlaces",
+          "platform": "Reddit",
+          "title": "Chicago Athletic Association’s lobby area - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaU1ZVjgtNTk4TGxLX3RHMFp1SUZlNkZycGxHSUtCeEhsb1NKTTlKY0c5bFhzNnBvdWlzRnBzbHFGLWlheDBCbHF1UENmRndiNEJJMjA5c3pXbFRFcFNwbmdwNGVLWUVmaEM5LXNFa3gzTEhpTWhiVnE0Tkh1amZ4eEZoajZsZk5WaXhYNWhQOG55bXFBSmd0Mmln?oc=5",
+          "metric": "Mon, 23 Dec 2024 08:00:00 GMT",
+          "snippet": "Chicago Athletic Association’s lobby area&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/EarthPorn",
+          "platform": "Reddit",
+          "title": "Beautiful sunrise on the Washington Coast [OC][1797x1322] - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZllJaFYxRnowVTRtSnktX1VpNUJ5X09WSEJ4RlhLb3g4bHdhcVlwM3lNZEFlaE43NXZDb2hXVWJSNW0xMy1PbmdKS3FnY2RNQUxxSms1ZGhPSk40YXpvcEFPTGt3RHZ2akdtNzg1QmZNejZBeXdRNzh4a1BuVmN6X1pkcDZhMUN3c08xZnAycDZzbDdtMTl3SXln?oc=5",
+          "metric": "Mon, 14 Dec 2026 19:41:08 GMT",
+          "snippet": "Beautiful sunrise on the Washington Coast [OC][1797x1322]&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/EarthPorn",
+          "platform": "Reddit",
+          "title": "Diablo Lake, Washington (3620x4828)(OC) - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNDdzcWx2RGU3SDVLbU9xWlFVc2IwbkdNbmRoajl0QTNVZG5HZWsxbnpObEw0NkVkeEcwamcxcnpGMUJoZHhXeXZxeDRjUnU3MzNCem5vamllTE00b0FXNjZ5T0xnNUpWWEk3bnFtb2FkcUNfaGdaNGN0cXQ5S0dud29nZjJiNTZKb0l3cnNIalQ?oc=5",
+          "metric": "Mon, 14 Dec 2026 17:56:00 GMT",
+          "snippet": "Diablo Lake, Washington (3620x4828)(OC)&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/EarthPorn",
@@ -434,49 +466,9 @@
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNk9kLWtab0hTcG14VXYzYXZpaDBfTzVqZXRyUTNucHllQk9la0tvclZibklhRnlOUTBkODJGNGs1WmRBdnhDaklmYkpnUndZdGczcVAyekZ5d2R2SFpNQUhhdDh4WkJvQVdkM3BZSEMwTU1qRTMyMDdObWdyc052TWRSRlVMQlFrMHZUcDQ4RXlOenc?oc=5",
           "metric": "Sun, 13 Dec 2026 22:31:40 GMT",
           "snippet": "Taughannock Falls in NY [6336x9504] [OC]&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/EarthPorn",
-          "platform": "Reddit",
-          "title": "Bald cypresses among the fog in N. Florida (3024x4032)(OC) - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGNkbTh5TlUteGNnVU5lNHA2OTBUZXFJQjFDNUJQY295eFVFdWRjekFlTExjUmZ0aWxOUlFwblFKX3MxXy0zX0NrQkRubzY0WjJ3SWpxelNPUEJGMklWY2gyM210dUszcE9mcm5zS0dXX0U2REVfZ002MG5rZ3UyZnZHUFJmWkF1Y3lOcm9yQVVFdjgwNVByYXJB?oc=5",
-          "metric": "Sun, 13 Dec 2026 18:35:34 GMT",
-          "snippet": "Bald cypresses among the fog in N. Florida (3024x4032)(OC)&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/EarthPorn",
-          "platform": "Reddit",
-          "title": "Sunset reflection of Mt. Rainier, Washington [OC][1800x1203] - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdnpWR0xYUE0zLV9xX1V4cWkyS1pZeTRlYlFPUXJ5Vk05N2NvOGlGemdBVjROR0gtSU9HSUdmelJSdDFKUkI4YkRuWmh2RHhsZWEwNE1HX05oUWNJSzY2Qnp4cXVqLTAzdmNXdUhma0JNUUdZTXA5QVZIZ0t4cGktUmVaeFl4ZWpNbi16MDMzVFNhVS1lTTUzeEM5NA?oc=5",
-          "metric": "Tue, 08 Dec 2026 18:49:41 GMT",
-          "snippet": "Sunset reflection of Mt. Rainier, Washington [OC][1800x1203]&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/EarthPorn",
-          "platform": "Reddit",
-          "title": "Up High in the North Cascades, Washingon [OC][2000x2500] - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRGRFZkVyRGVmVzQ4ME96Y2VVcnlTLWgzSDZYS0JsbGRhTUlGOFlFS2V6M3JnXzFRVlB3NE9EX0JzVFltQ2h3OW12SVR6UTRUME9LcGlWM1VvRV9sQmZnc2JGNVhDVG1HTVQ5aUlSM2ItV2Q5NjExUGlZVmtOeG0tbFVyelJlM0gxNmZwVU9OWjg5MU91T0xv?oc=5",
-          "metric": "Tue, 08 Dec 2026 20:48:42 GMT",
-          "snippet": "Up High in the North Cascades, Washingon [OC][2000x2500]&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/EarthPorn",
-          "platform": "Reddit",
-          "title": "Burntside Lake, Ely, MN [OC] [3992x2242] - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYnBHNEE4OXdyU3ZBN28wdmhvamlQODFSd3YxWDNHVWRheW1kSUN0M0o1TWFSeHdTRWdzQVNTQTJoR0w2OHEweGVRQm50MWZzRmtKT3NzS2hkUENWWkhvNGdwZFM4Nmc4Zm4xdWFBT2lLZzA5ajlLMzN2YmJ3dmJZc3NHX2ZpV2xRQjZwRllDcw?oc=5",
-          "metric": "Tue, 26 Jun 2018 07:00:00 GMT",
-          "snippet": "Burntside Lake, Ely, MN [OC] [3992x2242]&nbsp;&nbsp;Reddit"
         }
       ],
       "cozy-cooking-demo": [
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The New York Times. . Warm weather? We have options. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnpWdUFNbHQ2eVlaLXBqT2lOYndQd2RQNXh4MTNLSW9sS0lUazFzY2FJajlxb3g3bW9ueUhqbG9BTmVEVHFsVDM4YzFSNnZyNHN0bVlTVDFQUDAyUlJjUXpyUHhGemI0bDVENjdpakVXbzZMakdRckQzOFlvQ0ZhRQ?oc=5",
-          "metric": "Sat, 14 Nov 2026 08:00:00 GMT",
-          "snippet": "The New York Times. . Warm weather? We have options.&nbsp;&nbsp;Facebook"
-        },
         {
           "source": "Google News",
           "platform": "Web/News",
@@ -488,10 +480,10 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "The New York Times. . Chilly weather? We have options. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM3JfcmFibDVNS0tlcWdaVUtUczd4R0JkdFg4YXVrVk9ieTdsU1ZpUU44WmlqSV9hVXBiLTFlMW1ibWZnb2F0ZlpiaUVrQVdBaU5YNjAwUjNzUExNaTJGTDRpbVU1UWp1Nk9zVnpESDNJQjRkYVl0OXlnQjRUclpMeA?oc=5",
-          "metric": "Tue, 06 Oct 2026 07:00:00 GMT",
-          "snippet": "The New York Times. . Chilly weather? We have options.&nbsp;&nbsp;Facebook"
+          "title": "Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlBQRmVqblZheFh5V1dqaHRRQk5oQklnb0psT1d2WEdHNHZCTm9VUEx5YUZfSjZRZGliWTZ2WjRxRUxSMEJXRnF0MUdURmoxYzQwVTdhOHJVRFBieGhwMWpsUXRmbzR0ZjBZOTBGUnNNMmFfZTJ5TTZZOTJrUHhjUEc1eFVFN1ZVQ0liVU9wXy1RQQ?oc=5",
+          "metric": "Tue, 13 Oct 2026 07:00:00 GMT",
+          "snippet": "Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall&nbsp;&nbsp;Good Housekeeping"
         },
         {
           "source": "Google News",
@@ -500,6 +492,14 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5",
           "metric": "Wed, 21 Jan 2026 08:00:00 GMT",
           "snippet": "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food&nbsp;&nbsp;Woman's World"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "This Viral Butternut-Squash-Mac-and-Cheese Recipe Is \"Fall and Cozy\" on a Fork - Popsugar",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCd2NLOVdaaDVNbDk5Wm94a1VndG93cWd4cW1IWmJXX2kyYlV6THpnNVg2VWwtNW5pRjBkTXZlcFBEXzQ0alV2Y0dseTMwbTlleENGeDNZeDdfUkdIcnhCNmlNWS10U19oQ0ZhTWhnTHNQSHItd3YtOHRLYw?oc=5",
+          "metric": "Tue, 17 Oct 2023 07:00:00 GMT",
+          "snippet": "This Viral Butternut-Squash-Mac-and-Cheese Recipe Is \"Fall and Cozy\" on a Fork&nbsp;&nbsp;Popsugar"
         },
         {
           "source": "Reddit (Search) r/FoodPorn",
@@ -552,6 +552,14 @@
         {
           "source": "Reddit (Search) r/Cozy",
           "platform": "Reddit",
+          "title": "Cozy girlfriend core - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mVXFuY0FhbHJ1RUVNOTlkcXEwcFFtSjFROTRTNTVIUmtuRENyS2hfVnVnTzNPSE92N2hGXzNkdXhyM2Y2VXUtYjdZNjB5UUsxcElacDFsWl9ZQlBidDg4TXJJanZWRGdpYzNqYklvUlpydjI0aEdr?oc=5",
+          "metric": "Sat, 04 Nov 2023 07:00:00 GMT",
+          "snippet": "Cozy girlfriend core&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
           "title": "Name the top 3 things you have done to make your home extra cozy - Reddit",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWlBsMHhMc1ItRE03V0pDNnJodUc3eGYwWUo4Qmp0M0k4WHBpTDNZTDlvQnl4T2pGTnJhc2ZQQ2thUm4xTWkyMTNuR0xfb200cXVWTHlrME5IZ3ZwOE9JdWVNd3hOaWM4d2RtTnpyLS1tMmN4dVFOU1ZyQ0F0TDlUd25iMUt2Tk1EZEpCRDR2NVVDU2NzUkhvVC1XSnc?oc=5",
           "metric": "Fri, 22 Aug 2025 07:00:00 GMT",
@@ -574,103 +582,39 @@
           "snippet": "Has anyone found any cozy, affordable cardigans on Amazon?&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Reddit (Search) r/Cozy",
-          "platform": "Reddit",
-          "title": "cozy ikea recommendations? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53NXlGZXF2V0tKUGktT0dXZ2IyRFd4R2FKSVpkUWlzaHJpd2EwWXpxbUU5VG9vb1diVzhDNDVhWS02TEp4QkhJTHRMMGRiSlZkQWhmck9ET0xxMy1KR2xhWnN1MmtVUmtRQkFfQmhhZXNsVVNuSUZfYTFSMU5RQQ?oc=5",
-          "metric": "Fri, 29 Aug 2025 07:00:00 GMT",
-          "snippet": "cozy ikea recommendations?&nbsp;&nbsp;Reddit"
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Viral Lasagna Soup 🥣 - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONE85NnpJOWhQbVphMnByXy1aLWVOaFl1RzY3bzJWX3gxSEkza2tVdWVlZE5zS3pqY0RRUlRZZGh2aUlXWmg4WUs0UnRQYm1Fb04zekNiR28tc05TV1JMWTRLR3RwS0tmSWRzYVo1RFlnVjFvdFduS0RZczFFZUlpaUZhT1lDVlBzUkhTWg?oc=5",
+          "metric": "Sun, 22 Nov 2026 08:00:00 GMT",
+          "snippet": "Viral Lasagna Soup 🥣&nbsp;&nbsp;Facebook"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Anaya chocolate 🍫# #asmr #ytshorts #contentcreator #satisfying - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Ma1NRdUFvUS1YeWJLMFptdzJDUXFKbUxQblRvdkJXNC0yMUhvcVhFd0VOX1JMM2pPMlpHRUZaamE0UQ?oc=5",
-          "metric": "Sun, 13 Sep 2026 07:00:00 GMT",
-          "snippet": "Anaya chocolate 🍫# #asmr #ytshorts #contentcreator #satisfying&nbsp;&nbsp;YouTube"
+          "title": "Soft toast soaked in creamy strawberry milk, topped with fresh strawberries and pure comfort 🤍 This strawberry milk toast is the kind of simple, cozy food that feels like a warm hug. Perfect for slow mornings, aesthetic breakfasts, easy desserts, and those days w - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2Nmw2czMydXVCcEZjTU5qcUYtVUVYNFRTQ0g1d0N5cm9WTWFPSGpnS1BjbFJYaWFvMGFXVWktMFlaUVh0dVFlX19QbEUzeW9LSERobE5n?oc=5",
+          "metric": "Thu, 25 Dec 2025 08:00:00 GMT",
+          "snippet": "Soft toast soaked in creamy strawberry milk, topped with fresh strawberries and pure comfort 🤍 This strawberry milk toast is the kind of simple, cozy food that feels like a warm hug. Perfect for slow mornings, aesthetic "
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "This rich, chocolate confection, with its fudgy Nutella sauce and crunchy chocolate topping, has an A.S.M.R.-worthy crunch that makes each bite more satisfying than the last. https://nyti.ms/4gx7ubs - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLXVwRDdnSENQMWlTc3lXNXZ0RmxGaDBkSERDV3FwQ3JmRDRzWDZsWmFGSUJNYnZYQ0drd2JMbU44TERvdTF2NVZsY3k0TklwUWVTbnotc3I0QlpwVWROdlo2RnpiakNaMGhYUmxOcEloUlZjSjlNN2RrbVNSeVZ2aUZMb01SQ0thaEJZVlJhMDNVNlVQSnFtVXczUm1lWmNtSW1obXdrWWE2NUFWTWhNdGo4MXViaXZTLU1QWjZKMmhPTlc0T0RUWDcyM19kdkthZHRV?oc=5",
-          "metric": "Thu, 03 Sep 2026 07:00:00 GMT",
-          "snippet": "This rich, chocolate confection, with its fudgy Nutella sauce and crunchy chocolate topping, has an A.S.M.R.-worthy crunch that makes each bite more satisfying than the last. https://nyti.ms/4gx7ubs&nbsp;&nbsp;Facebook"
+          "title": "For the love of pasta, quiet evenings, and recipes that feel like a warm hug 🍝💌 This marinara spaghetti with bocconcini is honestly the easiest thing ever, but tastes like effort. And maybe that’s the best kind of food: simple, beautiful, and comforting. Should I ma - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54SjJiTGtzcFJsUEhSVWlLWVFmV25sOWRhYVpSbFhSUldoQS1uRlIxdU9GUEFyczlVS1VRbFNEUFVyNUZpa1NoZ1FwTFFtWjloSTdkUDBB?oc=5",
+          "metric": "Tue, 25 Nov 2025 08:00:00 GMT",
+          "snippet": "For the love of pasta, quiet evenings, and recipes that feel like a warm hug 🍝💌 This marinara spaghetti with bocconcini is honestly the easiest thing ever, but tastes like effort. And maybe that’s the best kind of food: "
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "These are the best creators on food TikTok you need to follow for mouth-watering content - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3d4QzZkMm1wR2lSdkdOOGc3R2s5bUVVblVaOEZNREtNT1JQT1cyQ2t3ZVlWdnNkYVlvdzZBbVNzbk01bTBMZWlRcGhEZGh3TTZfRlBjVVZnY1c2ZzlINmx4X0FNeEZuQUVpcmtrS1d1WV9BTzhVTkxUVGVULXFYTmdGVQ?oc=5",
-          "metric": "Thu, 26 Oct 2023 07:00:00 GMT",
-          "snippet": "These are the best creators on food TikTok you need to follow for mouth-watering content&nbsp;&nbsp;Business Insider"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "NBC 6. . A warning from doctors! \n\nTanghulu, a traditional Chinese snack, can be a challenge to find. But doctors say making it at home — something demonstrated in viral TikTok videos — can be dangerous.\n\nIt's a colorful, crunchy, and sweet treat, with skewers of fresh fruit usually coated in crystalized sugar, but what makes tanghulu stunning can also make it hazardous to tackle as a do-it-yourself project.\n\n#tiktok #viral #trend #tanghulu - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR2tzVFV4WWhnYUs1cFBwcEtBb0VXQ0dRTkFxRnRXTVlDeG9RdHNkaGFmeHNvM0Y1Nm9nMGNUTXJZaHBaNDdJZ0RUU3hBc19yV3UtVEVTVkdwWmZLbEpkTWljWlo2ODljc1pBUkN0VW1PYWR5QVd6clJWaDNkRFd0cVdFMHcwRVg4bDFVeGctcmlNUEFEcUdxa2ZZWGFjSXl4T296TlppQTBicmhaY0dRUzVlWENhYUJJbFgyVG9B?oc=5",
-          "metric": "Thu, 15 Aug 2024 07:00:00 GMT",
-          "snippet": "NBC 6. . A warning from doctors! \n\nTanghulu, a traditional Chinese snack, can be a challenge to find. But doctors say making it at home — something demonstrated in viral TikTok videos — can be dangerous.\n\nIt's a colorful"
+          "title": "Banana Ada Recipe | Traditional Homemade Sweet | Cooking ASMR | Travstin Machan #shorts - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pYnpRN1A5ZmVZNnNZZV9rdnQ2aDJzTjVnSFdsSldGdlQ3VzNPVGdRQ1RLdHYzVTRtTjVRTWNXZXFHOWlsMHRpSzhvdldXZ2ExM011ZA?oc=5",
+          "metric": "Mon, 14 Dec 2026 14:30:20 GMT",
+          "snippet": "Banana Ada Recipe | Traditional Homemade Sweet | Cooking ASMR | Travstin Machan #shorts&nbsp;&nbsp;YouTube"
         }
       ],
       "history-stories-demo": [
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQ3hxYmtLWWd1VVNkSjJsejAzdXNpNDNTaFJTVGdZcVhqQ0tYeDlEZEZCUVFqZVZGZjVXbVloLVdvTnM1WmxUb3hNcGRwZXhJZC1ZZER3?oc=5",
-          "metric": "Mon, 14 Dec 2026 08:00:28 GMT",
-          "snippet": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "A Collection Of Strange History Stories - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jSWQ2M1lWOFZCdUdIV2RmVHdSN2o0SnJ6OENKMDBvV1ZFRmtJTUU1V3pGRUpyUTVyWE84cEI1TzdLT25ya2RvdTRtOENLTW0ya09GS2JB?oc=5",
-          "metric": "Mon, 21 Jul 2025 14:37:27 GMT",
-          "snippet": "A Collection Of Strange History Stories&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Uncle Sam Won't Spill the UAP Secret. His Rivals Might. - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtOGh5MmhJQWhYcFpkNlozRDNJY1RUZ2lRR1ZncmNfeER2OEtpNmJZLXhZcDk1WDdYdC1YX0NSN25XVktILVphM2VoejhFNmREQUotaExn?oc=5",
-          "metric": "Fri, 04 Dec 2026 22:00:06 GMT",
-          "snippet": "Uncle Sam Won't Spill the UAP Secret. His Rivals Might.&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5",
-          "metric": "Wed, 22 Jul 2026 07:00:00 GMT",
-          "snippet": "The Bizarre True Story Behind 'A Toxic Love Story'&nbsp;&nbsp;Time Magazine"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was - VICE",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZlRrLWZlYnVOS2lQaEdlQk04TldKOEhHaTQyRnhXdEpTMFFQODdzaldoeU1jQTZwQmxCS2Y3NTNwVHVycTYwd0REUWFFSi02T1p3QlFyXzlzaDVhZjBTNUhVbm5DVFlaUUtJTGduSngzSXQ3V2FNWUhYZ3dkNThzal9vNnp0cC04bVFzZDVMV1pqSndiWjJ0Sk9odTBCM1A1MVlVRDlOeEZTU3FKcXpHSno3TXR5UG1kQ2UtelN3?oc=5",
-          "metric": "Sat, 14 Nov 2026 08:00:00 GMT",
-          "snippet": "A Bizarre Jellyfish-Shaped UFO Appeared Over Alaska, and Nobody Knows Exactly What It Was&nbsp;&nbsp;VICE"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Zaire, that World Cup free kick and the sad story behind one of the World Cup’s strangest moments - The Athletic - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORFY5WUNEZUJwNHpKS0FKb2xiaTFWRXBuNmJYcWczYnUtVUdjbXd3QUdmV0FvOFpfb0o2MkVOWHdYUDdDWThXZkhjMTl1V3EzY1JISlM2T3A5THZYanRka0lmT3VUNlZQTzJPOXAwQ1J1Z1lkZlVlcktqMzVpNnNWX0E1TTNpb2Fn?oc=5",
-          "metric": "Sat, 27 Jun 2026 07:00:00 GMT",
-          "snippet": "Zaire, that World Cup free kick and the sad story behind one of the World Cup’s strangest moments - The Athletic&nbsp;&nbsp;The New York Times"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Bizarre True Story of the Beach Boys’ Connection to Charles Manson - Mental Floss",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDJmR3NraHNoZWdoVXE1QXJfTm83SDM2T1U3azJMNzM3M0lpZGNPem54c3NJdG5TVHJQV3JLaFZfLWdkak95ZWJGenFhOThqREFhLTlTUzdTeXNmZlcyQTU0XzhENFJLUGdKYTVHNmJQbEI0N1RkV0o0eEdiT3QwYXVJaDNoT00?oc=5",
-          "metric": "Thu, 13 Aug 2026 07:00:00 GMT",
-          "snippet": "The Bizarre True Story of the Beach Boys’ Connection to Charles Manson&nbsp;&nbsp;Mental Floss"
-        },
         {
           "source": "Reddit (Search) r/history",
           "platform": "Reddit",
@@ -678,6 +622,14 @@
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5",
           "metric": "Sat, 12 Dec 2026 22:38:10 GMT",
           "snippet": "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/history",
+          "platform": "Reddit",
+          "title": "Why we duel: how duels in many societies regulated violence instead of just glorifying it - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjJwSm5jS1p2S1NVVUNmdnVLeUptRWEySHRoTDV5ajYzMW93U1pMaG1wdkpQMk56Q0wyeGR1QmtUa2M4U1lqUVhLajBFNDF3RGt4aC1SZGM3ZUgwRmxsR1JqVDdTTzdhTldSRVJWcmNxaDFVMDdhdXBhVFBkUWlTOGV5TmxfRWJlTS04ejFybnRQaV93Q0ZJZ2ItZ1JHRkFOOXc?oc=5",
+          "metric": "Fri, 11 Dec 2026 18:35:12 GMT",
+          "snippet": "Why we duel: how duels in many societies regulated violence instead of just glorifying it&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/history",
@@ -704,44 +656,68 @@
           "snippet": "What did Hitler do in his free time?&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Reddit (Search) r/history",
-          "platform": "Reddit",
-          "title": "What is the Holy Roman Empire? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaHR3b1Nwb0ZKN1VvQjJvQTNfaVc5OE1ZdTJ1VGRTSWMzOXRpaG5vemVZRF84YklHODNkbnNLSTY5dXUzTEtYUnhWa3NGWjZMQTlySXpCYkc3eU9ORzRRZk9mSF9QOHZORGN0SFhuei14Nlk4SllqSWJCRnJza1kyamZRSS1uZw?oc=5",
-          "metric": "Mon, 11 Mar 2019 07:00:00 GMT",
-          "snippet": "What is the Holy Roman Empire?&nbsp;&nbsp;Reddit"
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5",
+          "metric": "Wed, 22 Jul 2026 07:00:00 GMT",
+          "snippet": "The Bizarre True Story Behind 'A Toxic Love Story'&nbsp;&nbsp;Time Magazine"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Adapting ‘The Odyssey’ Is a Challenge of Mythic Scale. Why Do We Keep Returning to This Ancient Epic? - Georgetown University",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZTE44OFZmRjRzWmVJZWZMNk5wbXJpaG5kVDFuMk5iNlRPUHpGU2YyTUp5c1VKaS1RdkZXNndHZHJKUkpIYXl1bGxKbGsxTWM1bjY5WmRGRjA1eHdBT0NJa2hKOVo0VTRsN0Q0LUlJY2R2UUk2UDRUMUhMWEY?oc=5",
-          "metric": "Thu, 09 Jul 2026 07:00:00 GMT",
-          "snippet": "Adapting ‘The Odyssey’ Is a Challenge of Mythic Scale. Why Do We Keep Returning to This Ancient Epic?&nbsp;&nbsp;Georgetown University"
+          "title": "What’s the True Story That Inspired Monster: The Lizzie Borden Story? - Netflix",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaFNPQlBUcEdmUGNmbXJyUjhXVktkLVcyaVZFSlk2dlpITldGN2d6MlZvWHI1WUFCa25VRnRjVm9kNVJjdXR4QWF6Q2pPWkhJZWo0MGg5Y01DdUQ2MEo0UnlfYWN2cVlaeW1pZDlxWEd3S09hN09NQkNOeWpjVk40UUQtRHJjRDgy?oc=5",
+          "metric": "Thu, 17 Sep 2026 07:00:00 GMT",
+          "snippet": "What’s the True Story That Inspired Monster: The Lizzie Borden Story?&nbsp;&nbsp;Netflix"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "The 10 Greatest Historical Books That You Haven't Read - Collider",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FVHkweTNYNlpFMTd1c0J5a0tvbTMxLTZhb1BCd3hYWHlNMzlCNHFHcW1QNHh2ZlFUZmQtMnFyYUxua1M0eDFxNVVRTlRVb3NYZ0ZRNlcyVDV0NGpGZkFiOFBrYjVMbFZJdHhta3NR?oc=5",
-          "metric": "Sun, 04 Oct 2026 07:00:00 GMT",
-          "snippet": "The 10 Greatest Historical Books That You Haven't Read&nbsp;&nbsp;Collider"
+          "title": "The strange story of casu marzu, Sardinia’s famous maggot cheese - National Geographic",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVVhqTG5kZHJOTnFDMWVZMG9CemFsWjI3SE1VUi1SZDNHWkh1MndKRTlDc1FfRVJhSE11bGZGQkx5d1I2aEVfZ08xZTRrcVZSaDlrbjJKWUc5T3JUY0NKTWZnMnlXbzk0eWJvWVYxTjl6Q3NWeVE5QmoteUJfR0RXRVlUc2ZralNFbEE5YjZCVHlPOWJP?oc=5",
+          "metric": "Mon, 04 May 2026 07:00:00 GMT",
+          "snippet": "The strange story of casu marzu, Sardinia’s famous maggot cheese&nbsp;&nbsp;National Geographic"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "The Unknown Antoninus Liberalis Who Authored the Other Metamorphoses - TheCollector",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeDAtYlNxTTdiRlh1MG5USHZXNFBJVllGZHN2ZE5UUlNId2pCbDNNY0V1WUlGMnVsUVItQVN5dTdrR2FmT3NLSjJSVEp3aFRxeDIzckZRNFpqYU1ObE1sRlY0R3B3UXlBcXd2ZmxlWEZ0YVRBSjVLcUpHT2hxZXlvLVlR?oc=5",
-          "metric": "Thu, 18 Jun 2026 12:09:17 GMT",
-          "snippet": "The Unknown Antoninus Liberalis Who Authored the Other Metamorphoses&nbsp;&nbsp;TheCollector"
+          "title": "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5",
+          "metric": "Fri, 09 Oct 2026 07:00:00 GMT",
+          "snippet": "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’&nbsp;&nbsp;Taste of Country"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Climate change to identity: The vital lessons in Metamorphoses, Ovid's 2,000-year-old poem - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT1NDaG54NGp5OFZVakVYTjNYa3dRQ0VyQ0d1LUhXMEJSUkJVcXBZbzFwcEdKYmtQaE40YUc2QS1qT2RtQ0V6N2paRkdxd0tWYVNWV1M0dVdCRlRZNTBRb3RzbTktTUJHQ3ZrdWgyTENzaWhqZXRmaC02dHI2RW5LS0pwRmp2cGNtWnN3NXlmQmxHX21XMjhzRUZ4d3EtUjBoTU5aRWl1NjU?oc=5",
-          "metric": "Wed, 18 Mar 2026 07:00:00 GMT",
-          "snippet": "Climate change to identity: The vital lessons in Metamorphoses, Ovid's 2,000-year-old poem&nbsp;&nbsp;BBC"
+          "title": "Uncle Sam Won't Spill the UAP Secret. His Rivals Might. - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtOGh5MmhJQWhYcFpkNlozRDNJY1RUZ2lRR1ZncmNfeER2OEtpNmJZLXhZcDk1WDdYdC1YX0NSN25XVktILVphM2VoejhFNmREQUotaExn?oc=5",
+          "metric": "Fri, 04 Dec 2026 22:00:06 GMT",
+          "snippet": "Uncle Sam Won't Spill the UAP Secret. His Rivals Might.&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "King Von - Crazy Story, Pt. 3 (Official Video) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XWUdkbUpfSmFHTlZLbDA2N09raWw2YTlPaTlVRi1lTFNOd21hZXFYUk1ZSjRoVURteFEtR09yelI5ekZNaDByVmRWSnllbXdJZFdhNHdR?oc=5",
+          "metric": "Thu, 30 Jan 2020 20:00:09 GMT",
+          "snippet": "King Von - Crazy Story, Pt. 3 (Official Video)&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "What The Neighbors Saw | Full Episode - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15Z1BtMGtCb25vZUxjUUoyZzBKYzdWT3dzNWhCYWpsdVlTQ0MxeWdNd28zY0pNVi12bWxHRVd6VEFER21EVm1ueFVXajhYQnltSlRvR01n?oc=5",
+          "metric": "Fri, 27 Mar 2026 11:01:30 GMT",
+          "snippet": "What The Neighbors Saw | Full Episode&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Knights of the Old Republic Story Explained - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ORUFzZ2hHTGNqTElRakpOckVyMzdYbnNqa0FNc2NMWE93RVptWFNrYjJEN3JaNDBva2NQSFV2OW81Mm1NWi1ONlBaSVpfXzlTbU12OWl3?oc=5",
+          "metric": "Wed, 04 Jun 2025 09:40:22 GMT",
+          "snippet": "Knights of the Old Republic Story Explained&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
@@ -754,17 +730,41 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Mahagatha: 100 Tales from the Puranas – A Journey Through Time and Myth Satyarth Nayak’s Mahagatha: 100 Tales from the Puranas is not just a retelling of Hindu mythology—it is a masterfully woven tapestry of interconnected tales, revealing the deeper m - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TUnhCbFlWSVozT1JNY0dUM1BPTGRYaDBZNXhXU3QwaWdNNV9NYlA4WVlmMmY0WHU3UTVtUHpPODhvSnF2MHZ4MDF3RjBieWx0eUE?oc=5",
-          "metric": "Sun, 27 Apr 2025 07:00:00 GMT",
-          "snippet": "Mahagatha: 100 Tales from the Puranas – A Journey Through Time and Myth Satyarth Nayak’s Mahagatha: 100 Tales from the Puranas is not just a retelling of Hindu mythology—it is a masterfully woven tapestry of interconnect"
+          "title": "Mythology: Timeless Tales of Gods and Heroes is a book written by Edith Hamilton, first published in 1942 by Little, Brown and Company. It has been reissued since then by several publishers, including its 75th-anniversary illustrated edition. The book retells stories of Greek, Roman, and Norse mythology drawn from a variety of sources, including lesser-known stories from Greek and Roman mythology and tales from Norse myths involving deities such as Odin, Thor, and Loki. Most editions include drawings by American illustrator Steele Savage.\n\nEdith Hamilton's \"Mythology\" is widely acclaimed for its ability to bring to life the Greek, Roman, and Norse myths that are the keystone of Western culture. The book has been praised for its role in inspiring human creativity from antiquity to the present and for providing readers with both entertainment and knowledge without an academically esoteric approach or literary pompousness. It is considered a touchstone for books on mythology and is a clas - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81b3hoZXMwY29jVTYxUzdXVWxkSnE0MGhiTU5JMmVtSVkwWmZ5TW1VcWdqYy03dzUxN3JKc09ONlVjT1VseGx3RFQ1T0hidDR1ZWV4SE5KbmhVLVJaZkVDb2UxeWRnMjNNSkpJUEdFZjZISUkzZ3hNWkZSTjI?oc=5",
+          "metric": "Fri, 23 May 2025 07:00:00 GMT",
+          "snippet": "Mythology: Timeless Tales of Gods and Heroes is a book written by Edith Hamilton, first published in 1942 by Little, Brown and Company. It has been reissued since then by several publishers, including its 75th-anniversar"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The Greek Myths and Heroes That Inspired All 5 'Percy Jackson and the Olympians' Books - Mental Floss",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVEVmWmgxSDlHN2ZrYlFVVGFPZzJDM2plLVJsVzc0YUluNEc0UmZxZEFzXzhXR0pDWnI3VUlKd3FVdXZ2Qi16MHNVWl9Rc1FoQUNUQ2NsQ1BMQ1pWN0kzV1RCVDJGRXpINkV5ck5oUXZyWmVBR29ad3JVV3gtc1NBSUNBNGN6MVd4ZFFxRm0xZG1VWXZWdmh1VlVuVXo?oc=5",
+          "metric": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "snippet": "The Greek Myths and Heroes That Inspired All 5 'Percy Jackson and the Olympians' Books&nbsp;&nbsp;Mental Floss"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "7 Myths and Fairy Tales That Inspired 'A Court of Thorns and Roses' - Collider",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTTk5d20yM0JaRWdsamlFclNrWmJhWF9oY1JWcVJPWFBZZ0Z6LUtPb1Znb1FPbWxyRnBaWUpPR0NQeHpNWG9sdlctOHZ4NzljZ0k4Z1kta1pGQ1NkVHZpZEZiTmVlU2g1cGRNa2JLQnBtU2ZYY25zQUFKNmJnV0FIUkZR?oc=5",
+          "metric": "Sat, 07 Nov 2026 08:00:00 GMT",
+          "snippet": "7 Myths and Fairy Tales That Inspired 'A Court of Thorns and Roses'&nbsp;&nbsp;Collider"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The 10 Greatest Historical Books That You Haven't Read - Collider",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FVHkweTNYNlpFMTd1c0J5a0tvbTMxLTZhb1BCd3hYWHlNMzlCNHFHcW1QNHh2ZlFUZmQtMnFyYUxua1M0eDFxNVVRTlRVb3NYZ0ZRNlcyVDV0NGpGZkFiOFBrYjVMbFZJdHhta3NR?oc=5",
+          "metric": "Sun, 04 Oct 2026 07:00:00 GMT",
+          "snippet": "The 10 Greatest Historical Books That You Haven't Read&nbsp;&nbsp;Collider"
         }
       ]
     },
     "seo_keywords": {
       "nature-ambience-demo": [
-        "cozy room ambience asmr rain on window",
         "cozy raining background",
+        "cozy room ambience asmr rain on window",
         "cozy room ambience rain",
         "misty forest sounds",
         "misty forest background",
@@ -772,12 +772,8 @@
         "misty woods ambience"
       ],
       "cozy-cooking-demo": [
-        "aesthetic dinner recipes",
         "aesthetic dinner ideas",
-        "cozy cooking tiktok",
-        "satisfying cake eating asmr",
-        "satisfying asmr cake",
-        "satisfying food videos desserts"
+        "aesthetic dinner recipes"
       ],
       "history-stories-demo": [
         "nobody knows real story",
@@ -1065,7 +1061,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The New York Times. . Warm weather? We have options. - Facebook",
+          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1080,8 +1076,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnpWdUFNbHQ2eVlaLXBqT2lOYndQd2RQNXh4MTNLSW9sS0lUazFzY2FJajlxb3g3bW9ueUhqbG9BTmVEVHFsVDM4YzFSNnZyNHN0bVlTVDFQUDAyUlJjUXpyUHhGemI0bDVENjdpakVXbzZMakdRckQzOFlvQ0ZhRQ?oc=5"
+            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
           ]
         },
         {
@@ -1089,7 +1085,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The New York Times. . Warm weather? We have options. - Facebook",
+          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1104,8 +1100,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnpWdUFNbHQ2eVlaLXBqT2lOYndQd2RQNXh4MTNLSW9sS0lUazFzY2FJajlxb3g3bW9ueUhqbG9BTmVEVHFsVDM4YzFSNnZyNHN0bVlTVDFQUDAyUlJjUXpyUHhGemI0bDVENjdpakVXbzZMakdRckQzOFlvQ0ZhRQ?oc=5"
+            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
           ]
         },
         {
@@ -1113,7 +1109,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The New York Times. . Warm weather? We have options. - Facebook",
+          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1128,8 +1124,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnpWdUFNbHQ2eVlaLXBqT2lOYndQd2RQNXh4MTNLSW9sS0lUazFzY2FJajlxb3g3bW9ueUhqbG9BTmVEVHFsVDM4YzFSNnZyNHN0bVlTVDFQUDAyUlJjUXpyUHhGemI0bDVENjdpakVXbzZMakdRckQzOFlvQ0ZhRQ?oc=5"
+            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
           ]
         },
         {
@@ -1137,7 +1133,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The New York Times. . Warm weather? We have options. - Facebook",
+          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1152,8 +1148,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnpWdUFNbHQ2eVlaLXBqT2lOYndQd2RQNXh4MTNLSW9sS0lUazFzY2FJajlxb3g3bW9ueUhqbG9BTmVEVHFsVDM4YzFSNnZyNHN0bVlTVDFQUDAyUlJjUXpyUHhGemI0bDVENjdpakVXbzZMakdRckQzOFlvQ0ZhRQ?oc=5"
+            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
           ]
         },
         {
@@ -1161,7 +1157,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The New York Times. . Warm weather? We have options. - Facebook",
+          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1176,8 +1172,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnpWdUFNbHQ2eVlaLXBqT2lOYndQd2RQNXh4MTNLSW9sS0lUazFzY2FJajlxb3g3bW9ueUhqbG9BTmVEVHFsVDM4YzFSNnZyNHN0bVlTVDFQUDAyUlJjUXpyUHhGemI0bDVENjdpakVXbzZMakdRckQzOFlvQ0ZhRQ?oc=5"
+            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
           ]
         },
         {
@@ -1185,7 +1181,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The New York Times. . Warm weather? We have options. - Facebook",
+          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1200,8 +1196,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnpWdUFNbHQ2eVlaLXBqT2lOYndQd2RQNXh4MTNLSW9sS0lUazFzY2FJajlxb3g3bW9ueUhqbG9BTmVEVHFsVDM4YzFSNnZyNHN0bVlTVDFQUDAyUlJjUXpyUHhGemI0bDVENjdpakVXbzZMakdRckQzOFlvQ0ZhRQ?oc=5"
+            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
           ]
         },
         {
@@ -1209,7 +1205,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The New York Times. . Warm weather? We have options. - Facebook",
+          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1224,8 +1220,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnpWdUFNbHQ2eVlaLXBqT2lOYndQd2RQNXh4MTNLSW9sS0lUazFzY2FJajlxb3g3bW9ueUhqbG9BTmVEVHFsVDM4YzFSNnZyNHN0bVlTVDFQUDAyUlJjUXpyUHhGemI0bDVENjdpakVXbzZMakdRckQzOFlvQ0ZhRQ?oc=5"
+            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
           ]
         },
         {
@@ -1233,7 +1229,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The New York Times. . Warm weather? We have options. - Facebook",
+          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1248,8 +1244,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnpWdUFNbHQ2eVlaLXBqT2lOYndQd2RQNXh4MTNLSW9sS0lUazFzY2FJajlxb3g3bW9ueUhqbG9BTmVEVHFsVDM4YzFSNnZyNHN0bVlTVDFQUDAyUlJjUXpyUHhGemI0bDVENjdpakVXbzZMakdRckQzOFlvQ0ZhRQ?oc=5"
+            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
           ]
         },
         {
@@ -1257,7 +1253,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The New York Times. . Warm weather? We have options. - Facebook",
+          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1272,8 +1268,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnpWdUFNbHQ2eVlaLXBqT2lOYndQd2RQNXh4MTNLSW9sS0lUazFzY2FJajlxb3g3bW9ueUhqbG9BTmVEVHFsVDM4YzFSNnZyNHN0bVlTVDFQUDAyUlJjUXpyUHhGemI0bDVENjdpakVXbzZMakdRckQzOFlvQ0ZhRQ?oc=5"
+            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
           ]
         },
         {
@@ -1281,7 +1277,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The New York Times. . Warm weather? We have options. - Facebook",
+          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1296,8 +1292,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The New York Times. . Warm weather? We have options. - Facebook",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnpWdUFNbHQ2eVlaLXBqT2lOYndQd2RQNXh4MTNLSW9sS0lUazFzY2FJajlxb3g3bW9ueUhqbG9BTmVEVHFsVDM4YzFSNnZyNHN0bVlTVDFQUDAyUlJjUXpyUHhGemI0bDVENjdpakVXbzZMakdRckQzOFlvQ0ZhRQ?oc=5"
+            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
           ]
         }
       ]
@@ -1321,7 +1317,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
+          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1336,8 +1332,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQ3hxYmtLWWd1VVNkSjJsejAzdXNpNDNTaFJTVGdZcVhqQ0tYeDlEZEZCUVFqZVZGZjVXbVloLVdvTnM1WmxUb3hNcGRwZXhJZC1ZZER3?oc=5"
+            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
           ]
         },
         {
@@ -1345,7 +1341,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
+          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1360,8 +1356,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQ3hxYmtLWWd1VVNkSjJsejAzdXNpNDNTaFJTVGdZcVhqQ0tYeDlEZEZCUVFqZVZGZjVXbVloLVdvTnM1WmxUb3hNcGRwZXhJZC1ZZER3?oc=5"
+            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
           ]
         },
         {
@@ -1369,7 +1365,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
+          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1384,8 +1380,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQ3hxYmtLWWd1VVNkSjJsejAzdXNpNDNTaFJTVGdZcVhqQ0tYeDlEZEZCUVFqZVZGZjVXbVloLVdvTnM1WmxUb3hNcGRwZXhJZC1ZZER3?oc=5"
+            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
           ]
         },
         {
@@ -1393,7 +1389,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
+          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1408,8 +1404,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQ3hxYmtLWWd1VVNkSjJsejAzdXNpNDNTaFJTVGdZcVhqQ0tYeDlEZEZCUVFqZVZGZjVXbVloLVdvTnM1WmxUb3hNcGRwZXhJZC1ZZER3?oc=5"
+            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
           ]
         },
         {
@@ -1417,7 +1413,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
+          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1432,8 +1428,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQ3hxYmtLWWd1VVNkSjJsejAzdXNpNDNTaFJTVGdZcVhqQ0tYeDlEZEZCUVFqZVZGZjVXbVloLVdvTnM1WmxUb3hNcGRwZXhJZC1ZZER3?oc=5"
+            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
           ]
         },
         {
@@ -1441,7 +1437,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
+          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1456,8 +1452,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQ3hxYmtLWWd1VVNkSjJsejAzdXNpNDNTaFJTVGdZcVhqQ0tYeDlEZEZCUVFqZVZGZjVXbVloLVdvTnM1WmxUb3hNcGRwZXhJZC1ZZER3?oc=5"
+            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
           ]
         },
         {
@@ -1465,7 +1461,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
+          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1480,8 +1476,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQ3hxYmtLWWd1VVNkSjJsejAzdXNpNDNTaFJTVGdZcVhqQ0tYeDlEZEZCUVFqZVZGZjVXbVloLVdvTnM1WmxUb3hNcGRwZXhJZC1ZZER3?oc=5"
+            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
           ]
         },
         {
@@ -1489,7 +1485,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
+          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1504,8 +1500,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQ3hxYmtLWWd1VVNkSjJsejAzdXNpNDNTaFJTVGdZcVhqQ0tYeDlEZEZCUVFqZVZGZjVXbVloLVdvTnM1WmxUb3hNcGRwZXhJZC1ZZER3?oc=5"
+            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
           ]
         },
         {
@@ -1513,7 +1509,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
+          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1528,8 +1524,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQ3hxYmtLWWd1VVNkSjJsejAzdXNpNDNTaFJTVGdZcVhqQ0tYeDlEZEZCUVFqZVZGZjVXbVloLVdvTnM1WmxUb3hNcGRwZXhJZC1ZZER3?oc=5"
+            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
           ]
         },
         {
@@ -1537,7 +1533,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
+          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1552,8 +1548,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQ3hxYmtLWWd1VVNkSjJsejAzdXNpNDNTaFJTVGdZcVhqQ0tYeDlEZEZCUVFqZVZGZjVXbVloLVdvTnM1WmxUb3hNcGRwZXhJZC1ZZER3?oc=5"
+            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
           ]
         }
       ]
