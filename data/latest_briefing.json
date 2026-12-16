@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T20:56:14.281639+00:00",
+  "generated_at": "2026-12-16T12:56:29.745158+00:00",
   "engine": "Offline Demo (Add free Gemini/Meta/Groq key in Settings for fresh AI ideas)",
   "research": {
-    "researched_at": "2026-12-15T20:56:14.278369+00:00",
+    "researched_at": "2026-12-16T12:56:29.741923+00:00",
     "sources_active": {
       "google_trends": true,
       "google_news": true,
@@ -18,46 +18,28 @@
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Lee Majors",
-        "url": "https://en.wikipedia.org/wiki/Lee_Majors",
-        "metric": "385,034 views/day",
-        "score_num": 385034,
-        "snippet": "Harvey Lee Yeary, known professionally as Lee Majors, was an American actor. He portrayed the characters of Heath Barkley on the American television Western series The Big Valley (1965–1969), Colonel Steve Austin on the"
+        "title": "Avengers: Doomsday",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+        "metric": "595,017 views/day",
+        "score_num": 595017,
+        "snippet": "Avengers: Doomsday is a 2026 American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Killing of JonBenét Ramsey",
         "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-        "metric": "275,118 views/day",
-        "score_num": 275118,
+        "metric": "238,596 views/day",
+        "score_num": 238596,
         "snippet": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported m"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Avengers: Doomsday",
-        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-        "metric": "193,043 views/day",
-        "score_num": 193043,
-        "snippet": "Avengers: Doomsday is a 2026 American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be the seq"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Deen Castronovo",
-        "url": "https://en.wikipedia.org/wiki/Deen_Castronovo",
-        "metric": "162,964 views/day",
-        "score_num": 162964,
-        "snippet": "Deen Joseph Castronovo was an American drummer and singer best known for being a member of hard rock acts Bad English, Hardline, and Journey. He played drums and sang for the bands Generation Radio and Revolution Saints."
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Deaths in 2026",
         "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-        "metric": "156,043 views/day",
-        "score_num": 156043,
+        "metric": "144,993 views/day",
+        "score_num": 144993,
         "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
       },
       {
@@ -65,53 +47,98 @@
         "platform": "Encyclopedia/Facts",
         "title": "The Lord of the Rings: The Hunt for Gollum",
         "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum",
-        "metric": "130,078 views/day",
-        "score_num": 130078,
+        "metric": "140,450 views/day",
+        "score_num": 140450,
         "snippet": "The Lord of the Rings: The Hunt for Gollum is an upcoming fantasy film directed by Andy Serkis, written by Fran Walsh, Philippa Boyens, Phoebe Gittins, and Arty Papageorgiou, and based on characters created by J. R. R. T"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Dick Van Dyke",
-        "url": "https://en.wikipedia.org/wiki/Dick_Van_Dyke",
-        "metric": "119,991 views/day",
-        "score_num": 119991,
-        "snippet": "Richard Wayne Van Dyke is an American actor, comedian, singer, dancer and writer. His work spans screen and stage, and his awards include six Emmy Awards, a Grammy Award, and a Tony Award. He was inducted into the Hollyw"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Killing of Jacky Jie Cai Liang",
         "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-        "metric": "119,127 views/day",
-        "score_num": 119127,
-        "snippet": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen, was attacked and killed by three adolescents while riding the New York City Subway. Beaten unconscious, he suffered severe blunt force injuries"
+        "metric": "133,012 views/day",
+        "score_num": 133012,
+        "snippet": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen who worked as a chef in New York City, was fatally attacked while riding the the subway. Two boys, ages 12 and 17, were accused of beating Liang"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Jeff Bezos",
+        "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+        "metric": "124,754 views/day",
+        "score_num": 124754,
+        "snippet": "Jeffrey Preston Bezos is an American businessman, and the founder, executive chairman, and former president and CEO of Amazon, the world's largest e-commerce and cloud computing company. According to the Bloomberg Billio"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Lee Majors",
+        "url": "https://en.wikipedia.org/wiki/Lee_Majors",
+        "metric": "121,015 views/day",
+        "score_num": 121015,
+        "snippet": "Harvey Lee Yeary, known professionally as Lee Majors, was an American actor. He portrayed the characters of Heath Barkley on the American television Western series The Big Valley (1965–1969), Colonel Steve Austin on the"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "G20",
         "url": "https://en.wikipedia.org/wiki/G20",
-        "metric": "107,176 views/day",
-        "score_num": 107176,
+        "metric": "114,516 views/day",
+        "score_num": 114516,
         "snippet": "The Group of 20 (G20) is an intergovernmental forum comprising 19 sovereign countries, the European Union (EU), and the African Union (AU). It works to address major issues related to the global economy, such as internat"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Paul Martin",
-        "url": "https://en.wikipedia.org/wiki/Paul_Martin",
-        "metric": "105,055 views/day",
-        "score_num": 105055,
-        "snippet": "Paul Edgar Philippe Martin, also known as Paul Martin Jr., was a Canadian lawyer, businessman, author and politician who served as the 21st prime minister of Canada and the leader of the Liberal Party from 2003 to 2006."
+        "title": "King (2026 film)",
+        "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+        "metric": "108,216 views/day",
+        "score_num": 108216,
+        "snippet": "King is an upcoming Indian Hindi-language action thriller film directed by Siddharth Anand, who co-wrote the screenplay with Sujoy Ghosh and Suresh Nair. Produced by Gauri Khan and Mamta Anand under Red Chillies Entertai"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Dune: Part Three",
+        "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+        "metric": "106,709 views/day",
+        "score_num": 106709,
+        "snippet": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (202"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Raoni Metuktire",
+        "url": "https://en.wikipedia.org/wiki/Raoni_Metuktire",
+        "metric": "85,061 views/day",
+        "score_num": 85061,
+        "snippet": "Raoni Metuktire, also known as Chief Ropni, was an Indigenous Brazilian leader and an environmentalist. He was a chief of the Kayapó people, a Brazilian Indigenous group from the plain lands of the states of Mato Grosso"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": ".xyz",
+        "url": "https://en.wikipedia.org/wiki/.xyz",
+        "metric": "82,752 views/day",
+        "score_num": 82752,
+        "snippet": ".xyz is a top-level domain name introduced through ICANN's new generic top-level domain (gTLD) Program. Its name consists of the last three letters of the Latin-script alphabet. XYZ.com and CentralNic are the registries"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Warren Buffett",
+        "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+        "metric": "81,524 views/day",
+        "score_num": 81524,
+        "snippet": "Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. Buffett was dubbed one of the greatest investors of all time. Accordi"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Patsy Ramsey",
         "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
-        "metric": "86,761 views/day",
-        "score_num": 86761,
+        "metric": "74,624 views/day",
+        "score_num": 74624,
         "snippet": "Patricia Ann Ramsey was an American beauty pageant winner and the mother of JonBenét Ramsey, a six-year-old child beauty pageant contestant who was found murdered in the Ramsey family home in Boulder, Colorado, on Decemb"
       },
       {
@@ -119,49 +146,14 @@
         "platform": "Encyclopedia/Facts",
         "title": "Ramayana (2026 film)",
         "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-        "metric": "84,349 views/day",
-        "score_num": 84349,
+        "metric": "73,536 views/day",
+        "score_num": 73536,
         "snippet": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu"
       },
       {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "John Bennett Ramsey",
-        "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey",
-        "metric": "83,376 views/day",
-        "score_num": 83376,
-        "snippet": "John Bennett Ramsey is an American businessman who is best known as the father of JonBenét Ramsey, the victim of an unsolved homicide."
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Eetha",
-        "url": "https://en.wikipedia.org/wiki/Eetha",
-        "metric": "81,542 views/day",
-        "score_num": 81542,
-        "snippet": "Eetha is a 2026 Indian Hindi-language musical dance biographical film directed by Laxman Utekar, who also co-produced with Dinesh Vijan and Karishma Sharma under Maddock Films and Kathputli Creations. It stars Shraddha K"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Dario Amodei",
-        "url": "https://en.wikipedia.org/wiki/Dario_Amodei",
-        "metric": "80,885 views/day",
-        "score_num": 80885,
-        "snippet": "Dario Gabriele Amodei is an American artificial intelligence (AI) entrepreneur and researcher, who is the co-founder and CEO of Anthropic, the company behind the large language model series Claude. At over US$1.5 trillio"
-      },
-      {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "mackenzie scott",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "500+",
-        "snippet": "Breakout search trend (500+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "rhonj season 15 trailer",
+        "title": "sydney sweeney",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "200+",
         "snippet": "Breakout search trend (200+)"
@@ -169,7 +161,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "karim adeyemi",
+        "title": "stellantis stock",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "200+",
         "snippet": "Breakout search trend (200+)"
@@ -177,15 +169,47 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "charleston shooting",
+        "title": "ea",
         "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "2000+",
-        "snippet": "Breakout search trend (2000+)"
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
       },
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "barcelona schedule",
+        "title": "511",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "tesla autopilot",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "weather miami",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "weather this week",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "new covid variant symptoms",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "500+",
         "snippet": "Breakout search trend (500+)"
@@ -193,132 +217,108 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "fa cup",
+        "title": "who won love island australia season 8",
         "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "500+",
-        "snippet": "Breakout search trend (500+)"
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
       },
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "knicks hornets karl-anthony towns trade",
+        "title": "weather",
         "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "2000+",
-        "snippet": "Breakout search trend (2000+)"
+        "metric": "100000+",
+        "snippet": "Breakout search trend (100000+)"
       },
       {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "damian lillard",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "2000+",
-        "snippet": "Breakout search trend (2000+)"
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+        "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+        "metric": "271 pts",
+        "score_num": 271,
+        "snippet": "HN discussion (156 comments)"
       },
       {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "zamora cf vs real betis",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "500+",
-        "snippet": "Breakout search trend (500+)"
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+        "url": "https://cloud-lab-lovis.vercel.app",
+        "metric": "128 pts",
+        "score_num": 128,
+        "snippet": "HN discussion (18 comments)"
       },
       {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "fc cartagena vs sevilla",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "2000+",
-        "snippet": "Breakout search trend (2000+)"
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+        "metric": "785 pts",
+        "score_num": 785,
+        "snippet": "HN discussion (219 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
         "title": "Researcher releases iOS zero-day after no response from Apple",
         "url": "https://github.com/lostfnm/hotd0g",
-        "metric": "1229 pts",
-        "score_num": 1229,
-        "snippet": "HN discussion (572 comments)"
+        "metric": "2298 pts",
+        "score_num": 2298,
+        "snippet": "HN discussion (1150 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+        "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+        "metric": "47 pts",
+        "score_num": 47,
+        "snippet": "HN discussion (9 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "AI attack tools are making margin calls on tech debt",
+        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "metric": "285 pts",
+        "score_num": 285,
+        "snippet": "HN discussion (197 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Pwned Rewind: Your Data Breach History in Review",
+        "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+        "metric": "27 pts",
+        "score_num": 27,
+        "snippet": "HN discussion (7 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
+        "url": "https://www.ycombinator.com/companies/truevault",
+        "metric": "1 pts",
+        "score_num": 1,
+        "snippet": "HN discussion (0 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Myths of Maths: The Golden Ratio",
+        "url": "https://plus.maths.org/myths-maths-golden-ratio",
+        "metric": "72 pts",
+        "score_num": 72,
+        "snippet": "HN discussion (17 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
         "title": "OpenPilot 1.0",
         "url": "https://blog.comma.ai/openpilot1.0/",
-        "metric": "208 pts",
-        "score_num": 208,
-        "snippet": "HN discussion (56 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-        "url": "https://github.com/rfgplk/fibmalloc",
-        "metric": "97 pts",
-        "score_num": 97,
-        "snippet": "HN discussion (25 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Ask HN: How do I stop getting dumber",
-        "url": "https://news.ycombinator.com/item?id=50906074",
-        "metric": "401 pts",
-        "score_num": 401,
-        "snippet": "HN discussion (308 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-        "url": "https://jo3-l.dev/posts/chonky-sdk/",
-        "metric": "113 pts",
-        "score_num": 113,
-        "snippet": "HN discussion (48 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Go Contributions in the LLM Era",
-        "url": "https://go.dev/blog/llm-era",
-        "metric": "205 pts",
-        "score_num": 205,
-        "snippet": "HN discussion (43 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-        "url": "https://news.ycombinator.com/item?id=50905886",
-        "metric": "18 pts",
-        "score_num": 18,
-        "snippet": "HN discussion (4 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-        "url": "https://news.ycombinator.com/item?id=50908326",
-        "metric": "101 pts",
-        "score_num": 101,
-        "snippet": "HN discussion (90 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "ZRuby: A Ruby Implementation in Zig",
-        "url": "https://github.com/tenderlove/zruby",
-        "metric": "136 pts",
-        "score_num": 136,
-        "snippet": "HN discussion (28 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Pwned Rewind",
-        "url": "https://rewind.haveibeenpwned.com/",
-        "metric": "10 pts",
-        "score_num": 10,
-        "snippet": "HN discussion (0 comments)"
+        "metric": "945 pts",
+        "score_num": 945,
+        "snippet": "HN discussion (326 comments)"
       }
     ],
     "page_signals": {
@@ -358,18 +358,50 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Relaxing Sound of Rain and Wind in Forest 1 Hour / Rain Drops Falling From Trees with Wind - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GN0FZaWRGSHZTeDJGMmNHc3JDRFBWenJtck5UNVhJRHlCY2dkaFIycHR5VlIyUDhOWW5mejBKWHJ3V05WUmVodVhaRmFnOUd1WC1qVnNR?oc=5",
-          "metric": "Fri, 15 Sep 2017 17:00:05 GMT",
-          "snippet": "Relaxing Sound of Rain and Wind in Forest 1 Hour / Rain Drops Falling From Trees with Wind&nbsp;&nbsp;YouTube"
+          "title": "Virtual Window | 雨に霞む古い街並み| Quiet Old Street | Japanese Cozy Rain Sounds |雨の景色ライブ壁紙(1 h) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzckMtRE9qWGJBUHczbmdQa1RoTV9WZWU5b3UzVjh2Z1JBa0k1UWFtdEM2QnhyVHpwdmdlc21ud01SRWJZWmtvQ3VRM2ZjZHVCZnNISDlJc09SdFct?oc=5",
+          "metric": "Tue, 07 Apr 2026 07:00:00 GMT",
+          "snippet": "Virtual Window | 雨に霞む古い街並み| Quiet Old Street | Japanese Cozy Rain Sounds |雨の景色ライブ壁紙(1 h)&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Rainy Night Walk in Seoul: Lotte World Tower & Christmas Lights by Seokchon Lake 4K - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RcDZJa2R3aWRpVkFxWWtNeWRBd2hjMGhQd3ZzNzgxcDdiallYaVN2SEhwdm9ldXF2eXlraXJkdjdxUEJLYmN5T29wZktveUxzMlhqd3ln?oc=5",
-          "metric": "Tue, 15 Dec 2026 13:49:15 GMT",
-          "snippet": "Rainy Night Walk in Seoul: Lotte World Tower & Christmas Lights by Seokchon Lake 4K&nbsp;&nbsp;YouTube"
+          "title": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos - TechGraph",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUpuY0xTOTUxRWFQVEpLRE0td1VNakd0RFBmNkFVMVJkU0RTSnU2a2JINjdOQWVDdGJRRUhyNE9OaXg4Q2pneEIyU1dPaDJZZGt1YnZZN0F6bVVnZXVSRlZnR1JUa3VLWUhiaVE0WlVDY29MOG0zYW12cWxjeW1CNzVuaFVKZlliUXRGTjNJLUN5QQ?oc=5",
+          "metric": "Wed, 21 Oct 2026 07:00:00 GMT",
+          "snippet": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos&nbsp;&nbsp;TechGraph"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "No view or cozy nook? An ambiance video can zhuzh up your reading time. - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnh6ZFpGdS1UaFZtYk9WVW9aUmRYNUxYYndlWDV5MXJHNHBiUEFZbV81SmR3N3dManNVTng2V01CbzRFM0NkdUhWWVNDM0NvcWdiTXBfSVRiUVpvMTUzZXRtcnM2RG5vbUE2b05WMExuUGFjTHJHQy1rTFdYU3pZdklTODlyQ3hCYWVHTGtIWQ?oc=5",
+          "metric": "Sat, 10 Jan 2026 08:00:00 GMT",
+          "snippet": "No view or cozy nook? An ambiance video can zhuzh up your reading time.&nbsp;&nbsp;The Washington Post"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "50 Fall iPhone Wallpapers That'll Instantly Make You Feel Cozy - Popsugar",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSNzhzbmdoaTlzSlc2M2JvTGxrSHlyWktjcTk2MUpJeWFUUG1xam5VbmZ6RENKbkRkbW4wU20wVXl1TmhOWUp4aV9CR2pyS1QtdVl6aXFaSl9qLTd3TnhuanVRZC1VdFNKVGJXT0d5dmR0UEk?oc=5",
+          "metric": "Wed, 19 Oct 2022 07:00:00 GMT",
+          "snippet": "50 Fall iPhone Wallpapers That'll Instantly Make You Feel Cozy&nbsp;&nbsp;Popsugar"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Gentle Stream Sounds | Relaxing Stream Sounds use for Relaxation, Sleep, insomnia - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBudWQ5d0pwMFdUX0hEcjVfOGdfY1VxU1RMRTFxdnl3RWlTMG45dEhDYUZDMkhfcDBOQldydkhfTWFBcEJrYVhzN292QXlyMWFWa2tESHZR?oc=5",
+          "metric": "Tue, 03 Oct 2017 02:30:01 GMT",
+          "snippet": "Gentle Stream Sounds | Relaxing Stream Sounds use for Relaxation, Sleep, insomnia&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Relaxing Lush Forest Thunderstorm, Walking in the Rain ASMR, Nature Sounds for Sleep - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PcTU1UkM5Vi1FaTh2X2lhcVhKSzVHbmE3OWxWRHNDalRJS1pNX2EtWTM5Nkx4dzd4SzNSd3otb1ItQ3M2WC1lbnNSRnhDWEcwaWhsZ1Nn?oc=5",
+          "metric": "Mon, 14 Aug 2023 16:00:04 GMT",
+          "snippet": "Relaxing Lush Forest Thunderstorm, Walking in the Rain ASMR, Nature Sounds for Sleep&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
@@ -378,38 +410,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzdV9BVDlTa1VwOGYwWGlGOU5Vb183Sl93b0h2S2ZFVFdXQWtZNmdlWlZJSl9ISjRiU0ZTOU93dnlPNDZ5XzNCcjlzUC1xUnU4dm9KNTRR?oc=5",
           "metric": "Mon, 30 Sep 2024 13:45:47 GMT",
           "snippet": "Misty Forest Mountain River Rapids | 4K White Noise Nature Sounds for Sleep and Relaxation&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Cozy Window Rain & Thunder | Be Asleep in 10 min | Heavy Rain for Sleep, Study and Relaxation - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85a2FlNGNkUUFTOGJxdGJzYThBT2dFcXRJTXVMTFVmUmRkZUF6T3ZsaC1KLTROQ1M5QzlnNGtpS3RwS2hpZWZ1bWYyYTJZYXJjWVNYdGJ3?oc=5",
-          "metric": "Tue, 28 Sep 2021 18:26:39 GMT",
-          "snippet": "Cozy Window Rain & Thunder | Be Asleep in 10 min | Heavy Rain for Sleep, Study and Relaxation&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Best Rain Sounds for Sleeping 🌧️ | Peaceful Forest Bedroom Ambience - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kUWZvdWhJREdfbi0xR0dPMGhTYXlELVA0cEJHeFJmN3lUQlgwZTlkck50REQ1LUlUYXM0Vkh0OHdhdzVmeUJSbEg2SWt2LU5lQzZSY1JR?oc=5",
-          "metric": "Mon, 14 Dec 2026 01:04:11 GMT",
-          "snippet": "Best Rain Sounds for Sleeping 🌧️ | Peaceful Forest Bedroom Ambience&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQmtpeFpBQXEyMWpVbWNjYW1EWl9aYXpHaW1lTG1PZVZWdUxnR3ZDUTN6RHF1WGwwOXpxZ1FBOXJ4UVRST3hIamZhMDJXZUozZnZZbVh3?oc=5",
-          "metric": "Sun, 23 Oct 2022 18:00:04 GMT",
-          "snippet": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Reddit (Search) r/CozyPlaces",
-          "platform": "Reddit",
-          "title": "Our library; growing collection of books and records - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVDBZbzNoOEVJYnNkSUxCOXBBaWs4VnJYSTljRkszaDl1MWFSbTZtZURXZlNRbGowbGdOdzVUYjVQMWlJUjNSZ1pFUGpaS285S2VpRW5JQk1rbmNSRWRFc3J1MHctc2N2YzBMUWVjd2U4QTh2dDR2Szhjc3B4NDZxclBhTWNSU1VpVFFIYm5hM2ZNWlRLY1l5RlBGTEtKUQ?oc=5",
-          "metric": "Mon, 14 Dec 2026 02:28:56 GMT",
-          "snippet": "Our library; growing collection of books and records&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/CozyPlaces",
@@ -422,6 +422,14 @@
         {
           "source": "Reddit (Search) r/CozyPlaces",
           "platform": "Reddit",
+          "title": "Snowy morning in Wrigleyville - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaEl3UmhZREtCcXZxMVI1NU80YzBhc2xEcnJEb2pmeDlxS1Y0YTl0ZHl6VUZ6LTlZSjF1RERTRXpSNF9jTlFyMXFtQlJTazYxbWRvbG5lY3FYSE8wR0xRYjZfb2hidExtbm9PYUlFRVBwV3QtcXBPUUtibk1pLVgzbVZGdWJ1TTRyVWVJ?oc=5",
+          "metric": "Mon, 14 Dec 2026 23:00:00 GMT",
+          "snippet": "Snowy morning in Wrigleyville&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/CozyPlaces",
+          "platform": "Reddit",
           "title": "My one bedroom dojo on the Southern California coastline. - Reddit",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRFFxenVNRmJWdzZKUmlmU0NTWjVSQ2RMajY0TEdxRnhPVnl0c2xpNWgwNjczdWxNQzN5VmlOQnBrQUY3dGt2QW5HdkpINTktQ2kyM2N4T3JUaTByTVUxcDFHOUw4RFBCbl9hdV9rTjMzNTU5MEtVYWExc1Jzb2RlVm5ONjRZVzBRb1Z0VEN1bHp0TEdsS2hJZHJIYlZadnI3MVE?oc=5",
           "metric": "Mon, 14 Dec 2026 04:27:01 GMT",
@@ -430,10 +438,10 @@
         {
           "source": "Reddit (Search) r/CozyPlaces",
           "platform": "Reddit",
-          "title": "I finally got the canopy bed of my dreams! - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlA3NW8xakFsY0RpUW9qaG1JRmlhV3h0TV9FWHd3VkF3c0ZUU3B4dFk3XzA0ZWRnSmdwZ1hLMHYyR2pHbnd0cC1vNm9pcHRydG53dFgzOFF2SmNCcTBtZ0txT2tPb3FBOHNxQS1tS3lJSEJ6N3p6RGxsVXBSSzFaRFZVbFNmVUVRSHlSMVpHRkRQbkJUNWw3MkJkdw?oc=5",
-          "metric": "Mon, 10 Feb 2025 08:00:00 GMT",
-          "snippet": "I finally got the canopy bed of my dreams!&nbsp;&nbsp;Reddit"
+          "title": "650sqft studio. New furniture - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWt0ZnIzWVRLN3hLaXVtbGxCdS1uODJldHg4R0pmcWF5VkI0LTZEd296T2NXM2FoZDJPeloxMmZVSFBxd0lmYlZzc2g1NGZDcElzc1RiMEZoYnhNVk1qVG1lRmcxVU4tWFQ0d3U0YzNVb21pLWtZUzhjR0dlNHRyNEw4Rjd2d2xjcnc?oc=5",
+          "metric": "Fri, 11 Dec 2026 23:08:13 GMT",
+          "snippet": "650sqft studio. New furniture&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/CozyPlaces",
@@ -444,28 +452,20 @@
           "snippet": "Chicago Athletic Association’s lobby area&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Reddit (Search) r/EarthPorn",
-          "platform": "Reddit",
-          "title": "Beautiful sunrise on the Washington Coast [OC][1797x1322] - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZllJaFYxRnowVTRtSnktX1VpNUJ5X09WSEJ4RlhLb3g4bHdhcVlwM3lNZEFlaE43NXZDb2hXVWJSNW0xMy1PbmdKS3FnY2RNQUxxSms1ZGhPSk40YXpvcEFPTGt3RHZ2akdtNzg1QmZNejZBeXdRNzh4a1BuVmN6X1pkcDZhMUN3c08xZnAycDZzbDdtMTl3SXln?oc=5",
-          "metric": "Mon, 14 Dec 2026 19:41:08 GMT",
-          "snippet": "Beautiful sunrise on the Washington Coast [OC][1797x1322]&nbsp;&nbsp;Reddit"
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Night Train Ambience on a Rainy Night | Train & Rain Sounds 8 Hours - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0TTY0TlYwNnZnZGJmMmU4cGtvSmo3VnRwRUV3UEpIcFZENk4xUUc5XzR2T3ZTV1JFNTdiREIyRU9XQTA3WUEycjFvVnBQN0RkM0xPYllB?oc=5",
+          "metric": "Tue, 08 Nov 2022 19:00:12 GMT",
+          "snippet": "Night Train Ambience on a Rainy Night | Train & Rain Sounds 8 Hours&nbsp;&nbsp;YouTube"
         },
         {
-          "source": "Reddit (Search) r/EarthPorn",
-          "platform": "Reddit",
-          "title": "Diablo Lake, Washington (3620x4828)(OC) - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNDdzcWx2RGU3SDVLbU9xWlFVc2IwbkdNbmRoajl0QTNVZG5HZWsxbnpObEw0NkVkeEcwamcxcnpGMUJoZHhXeXZxeDRjUnU3MzNCem5vamllTE00b0FXNjZ5T0xnNUpWWEk3bnFtb2FkcUNfaGdaNGN0cXQ5S0dud29nZjJiNTZKb0l3cnNIalQ?oc=5",
-          "metric": "Mon, 14 Dec 2026 17:56:00 GMT",
-          "snippet": "Diablo Lake, Washington (3620x4828)(OC)&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/EarthPorn",
-          "platform": "Reddit",
-          "title": "Taughannock Falls in NY [6336x9504] [OC] - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNk9kLWtab0hTcG14VXYzYXZpaDBfTzVqZXRyUTNucHllQk9la0tvclZibklhRnlOUTBkODJGNGs1WmRBdnhDaklmYkpnUndZdGczcVAyekZ5d2R2SFpNQUhhdDh4WkJvQVdkM3BZSEMwTU1qRTMyMDdObWdyc052TWRSRlVMQlFrMHZUcDQ4RXlOenc?oc=5",
-          "metric": "Sun, 13 Dec 2026 22:31:40 GMT",
-          "snippet": "Taughannock Falls in NY [6336x9504] [OC]&nbsp;&nbsp;Reddit"
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQmtpeFpBQXEyMWpVbWNjYW1EWl9aYXpHaW1lTG1PZVZWdUxnR3ZDUTN6RHF1WGwwOXpxZ1FBOXJ4UVRST3hIamZhMDJXZUozZnZZbVh3?oc=5",
+          "metric": "Sun, 23 Oct 2022 18:00:04 GMT",
+          "snippet": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace&nbsp;&nbsp;YouTube"
         }
       ],
       "cozy-cooking-demo": [
@@ -488,26 +488,18 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5",
-          "metric": "Wed, 21 Jan 2026 08:00:00 GMT",
-          "snippet": "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food&nbsp;&nbsp;Woman's World"
+          "title": "Only the Best For Grandma! 35 Thoughtful Gifts She’ll Love - TODAY.com",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GZHBINlg3UmdTY0FWQjNhWHd3OW1mVmVMZjN4SzhpTWtST1p4VTR3Vng5S2Fjbno3LWI3SGdfek9OUWRiaTk3cHhSU1lQUHJTM24yOWx6LVRCQ19GbGlZVWZDRjk3R0xO?oc=5",
+          "metric": "Mon, 02 Nov 2026 08:00:00 GMT",
+          "snippet": "Only the Best For Grandma! 35 Thoughtful Gifts She’ll Love&nbsp;&nbsp;TODAY.com"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "This Viral Butternut-Squash-Mac-and-Cheese Recipe Is \"Fall and Cozy\" on a Fork - Popsugar",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCd2NLOVdaaDVNbDk5Wm94a1VndG93cWd4cW1IWmJXX2kyYlV6THpnNVg2VWwtNW5pRjBkTXZlcFBEXzQ0alV2Y0dseTMwbTlleENGeDNZeDdfUkdIcnhCNmlNWS10U19oQ0ZhTWhnTHNQSHItd3YtOHRLYw?oc=5",
-          "metric": "Tue, 17 Oct 2023 07:00:00 GMT",
-          "snippet": "This Viral Butternut-Squash-Mac-and-Cheese Recipe Is \"Fall and Cozy\" on a Fork&nbsp;&nbsp;Popsugar"
-        },
-        {
-          "source": "Reddit (Search) r/FoodPorn",
-          "platform": "Reddit",
-          "title": "Kung Pao Tofu - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5SFlDT0x4R1hPOUJfVVpfOFNvT2hHVWNkTVNHemtjTGpJUExsdHV0ZWhkeFQyQVN1NDF2dXVwcUwtZ2dQRHlsU29zd3NWVWZ6R3Z3Q2JoY1JEckRmVTVaYkZrM0RjRVVSM3NwQ2hRby0tT0U?oc=5",
-          "metric": "Sat, 12 Dec 2026 11:47:47 GMT",
-          "snippet": "Kung Pao Tofu&nbsp;&nbsp;Reddit"
+          "title": "These Chefs Are Revealing Their Slow-Cooker Secrets For Making Dinner Fuss-Free (And Still Delicious) - BuzzFeed",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12TDNIalUteHlxaHpkdW5lR0RBbG1CenlvOUluazBuQ0lYVUpnRmlPODhNU0JBd0I3UmwteFplaVZfdFoyeDQyVHhOUkswb0h3eFhtemlxU0dsMmE1blo3aTlvYWl6c3J0ekw2VjQwai1YX3BN?oc=5",
+          "metric": "Wed, 31 Dec 2025 08:00:00 GMT",
+          "snippet": "These Chefs Are Revealing Their Slow-Cooker Secrets For Making Dinner Fuss-Free (And Still Delicious)&nbsp;&nbsp;BuzzFeed"
         },
         {
           "source": "Reddit (Search) r/FoodPorn",
@@ -540,6 +532,14 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYnZaN2dDUWpRUngwZWR4SmNkczl5R095REZlS2FyWDhmeFBnaG91Q3JzeE1jNUQtT1FoVkRlOE1IR0QtRkM2MnNEai05LVNaNnJ6d01qODFiMHd2VjlGQnVleG9IN1BxbzNhTk9JNjhSU3VDbVRLdmduWkpoQzM3eUh5VWthaFpPeHBiancwUUczUQ?oc=5",
           "metric": "Wed, 24 Feb 2021 08:00:00 GMT",
           "snippet": "Nobu style miso black cod...minus a bite&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/FoodPorn",
+          "platform": "Reddit",
+          "title": "Learned to marinate salmon, I’m never not doing it again - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT1RrdmRtTXA4SUpwRXgzdERXRVhvSkRtN1A0Q284SVo0Unhkd3FUVjJrblBhNmdqQmdaczNiSHBjWnNTVDIyMy1yNjZ4TWNDXzlMUzR6b2R4OUtOSG9uRHpsT3doWTUtNUM1bXBkOWVNWm42VnhiUWM0VVM2ZXc2N1hUeEUzMVQ5Q09xcV8yTEk4WWpTWkxTTDB6SlRrUmlC?oc=5",
+          "metric": "Thu, 17 Mar 2022 07:00:00 GMT",
+          "snippet": "Learned to marinate salmon, I’m never not doing it again&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/Cozy",
@@ -584,52 +584,44 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Viral Lasagna Soup 🥣 - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONE85NnpJOWhQbVphMnByXy1aLWVOaFl1RzY3bzJWX3gxSEkza2tVdWVlZE5zS3pqY0RRUlRZZGh2aUlXWmg4WUs0UnRQYm1Fb04zekNiR28tc05TV1JMWTRLR3RwS0tmSWRzYVo1RFlnVjFvdFduS0RZczFFZUlpaUZhT1lDVlBzUkhTWg?oc=5",
-          "metric": "Sun, 22 Nov 2026 08:00:00 GMT",
-          "snippet": "Viral Lasagna Soup 🥣&nbsp;&nbsp;Facebook"
+          "title": "Anaya chocolate 🍫# #asmr #ytshorts #contentcreator #satisfying - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Ma1NRdUFvUS1YeWJLMFptdzJDUXFKbUxQblRvdkJXNC0yMUhvcVhFd0VOX1JMM2pPMlpHRUZaamE0UQ?oc=5",
+          "metric": "Sun, 13 Sep 2026 07:00:00 GMT",
+          "snippet": "Anaya chocolate 🍫# #asmr #ytshorts #contentcreator #satisfying&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Soft toast soaked in creamy strawberry milk, topped with fresh strawberries and pure comfort 🤍 This strawberry milk toast is the kind of simple, cozy food that feels like a warm hug. Perfect for slow mornings, aesthetic breakfasts, easy desserts, and those days w - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2Nmw2czMydXVCcEZjTU5qcUYtVUVYNFRTQ0g1d0N5cm9WTWFPSGpnS1BjbFJYaWFvMGFXVWktMFlaUVh0dVFlX19QbEUzeW9LSERobE5n?oc=5",
-          "metric": "Thu, 25 Dec 2025 08:00:00 GMT",
-          "snippet": "Soft toast soaked in creamy strawberry milk, topped with fresh strawberries and pure comfort 🤍 This strawberry milk toast is the kind of simple, cozy food that feels like a warm hug. Perfect for slow mornings, aesthetic "
+          "title": "This rich, chocolate confection, with its fudgy Nutella sauce and crunchy chocolate topping, has an A.S.M.R.-worthy crunch that makes each bite more satisfying than the last. https://nyti.ms/4gx7ubs - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLXVwRDdnSENQMWlTc3lXNXZ0RmxGaDBkSERDV3FwQ3JmRDRzWDZsWmFGSUJNYnZYQ0drd2JMbU44TERvdTF2NVZsY3k0TklwUWVTbnotc3I0QlpwVWROdlo2RnpiakNaMGhYUmxOcEloUlZjSjlNN2RrbVNSeVZ2aUZMb01SQ0thaEJZVlJhMDNVNlVQSnFtVXczUm1lWmNtSW1obXdrWWE2NUFWTWhNdGo4MXViaXZTLU1QWjZKMmhPTlc0T0RUWDcyM19kdkthZHRV?oc=5",
+          "metric": "Thu, 03 Sep 2026 07:00:00 GMT",
+          "snippet": "This rich, chocolate confection, with its fudgy Nutella sauce and crunchy chocolate topping, has an A.S.M.R.-worthy crunch that makes each bite more satisfying than the last. https://nyti.ms/4gx7ubs&nbsp;&nbsp;Facebook"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "For the love of pasta, quiet evenings, and recipes that feel like a warm hug 🍝💌 This marinara spaghetti with bocconcini is honestly the easiest thing ever, but tastes like effort. And maybe that’s the best kind of food: simple, beautiful, and comforting. Should I ma - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54SjJiTGtzcFJsUEhSVWlLWVFmV25sOWRhYVpSbFhSUldoQS1uRlIxdU9GUEFyczlVS1VRbFNEUFVyNUZpa1NoZ1FwTFFtWjloSTdkUDBB?oc=5",
-          "metric": "Tue, 25 Nov 2025 08:00:00 GMT",
-          "snippet": "For the love of pasta, quiet evenings, and recipes that feel like a warm hug 🍝💌 This marinara spaghetti with bocconcini is honestly the easiest thing ever, but tastes like effort. And maybe that’s the best kind of food: "
+          "title": "I learned this trick with a friend from Italy, now I only make this classic Italian chicken created by That Recipe US with That Recipe US’s original sound - That Recipe US - NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNdENuSl9Vd1NVQUsya2RMSmZPYzNfMjFhZGJqYXpPUFlTY2h2LTU0RzZ0M21hV0N4bEFNWWQ1S09fS1ktX0w5ZU4zQlF3Q3EzTUNCZURhZlZSYUJYTjNkZl9kbEd4NTZvNlpybHI1aW5BNGtxOXVkZ1V2LXFpMkUyQjdQZ29IejNLYjNKRlJZQjhpM2F6VWVHTktBeXM2OWc3ODJDcFNlMnVDYjlKOGMtVld1d3h5OHlPRjBlMUVQWmxEU1JteFF1Tzh5czVRd1pHQXpWM0FNYVdLN085N0ljeXhGeGJ3eW1kTnNhQS1haEdnYjVwVjdGdm5EZkJWVlItVWI3ZEdJZTFxNkx3cDVneHJ1UmNyc0xOYmg5U1dpMHdvZ211SVBGamN5NEI3YklycDcxaG4xTGtuMHdMejNGM3EzSXlmN0JoNW1SMUtmUXQ?oc=5",
+          "metric": "Tue, 21 Jan 2025 08:00:00 GMT",
+          "snippet": "I learned this trick with a friend from Italy, now I only make this classic Italian chicken created by That Recipe US with That Recipe US’s original sound - That Recipe US&nbsp;&nbsp;NewsBreak: Local News & Alerts"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Banana Ada Recipe | Traditional Homemade Sweet | Cooking ASMR | Travstin Machan #shorts - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pYnpRN1A5ZmVZNnNZZV9rdnQ2aDJzTjVnSFdsSldGdlQ3VzNPVGdRQ1RLdHYzVTRtTjVRTWNXZXFHOWlsMHRpSzhvdldXZ2ExM011ZA?oc=5",
-          "metric": "Mon, 14 Dec 2026 14:30:20 GMT",
-          "snippet": "Banana Ada Recipe | Traditional Homemade Sweet | Cooking ASMR | Travstin Machan #shorts&nbsp;&nbsp;YouTube"
+          "title": "These are the best creators on food TikTok you need to follow for mouth-watering content - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3d4QzZkMm1wR2lSdkdOOGc3R2s5bUVVblVaOEZNREtNT1JQT1cyQ2t3ZVlWdnNkYVlvdzZBbVNzbk01bTBMZWlRcGhEZGh3TTZfRlBjVVZnY1c2ZzlINmx4X0FNeEZuQUVpcmtrS1d1WV9BTzhVTkxUVGVULXFYTmdGVQ?oc=5",
+          "metric": "Thu, 26 Oct 2023 07:00:00 GMT",
+          "snippet": "These are the best creators on food TikTok you need to follow for mouth-watering content&nbsp;&nbsp;Business Insider"
         }
       ],
       "history-stories-demo": [
         {
           "source": "Reddit (Search) r/history",
           "platform": "Reddit",
-          "title": "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5",
-          "metric": "Sat, 12 Dec 2026 22:38:10 GMT",
-          "snippet": "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/history",
-          "platform": "Reddit",
-          "title": "Why we duel: how duels in many societies regulated violence instead of just glorifying it - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjJwSm5jS1p2S1NVVUNmdnVLeUptRWEySHRoTDV5ajYzMW93U1pMaG1wdkpQMk56Q0wyeGR1QmtUa2M4U1lqUVhLajBFNDF3RGt4aC1SZGM3ZUgwRmxsR1JqVDdTTzdhTldSRVJWcmNxaDFVMDdhdXBhVFBkUWlTOGV5TmxfRWJlTS04ejFybnRQaV93Q0ZJZ2ItZ1JHRkFOOXc?oc=5",
-          "metric": "Fri, 11 Dec 2026 18:35:12 GMT",
-          "snippet": "Why we duel: how duels in many societies regulated violence instead of just glorifying it&nbsp;&nbsp;Reddit"
+          "title": "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5",
+          "metric": "Thu, 31 May 2018 07:00:00 GMT",
+          "snippet": "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon?&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/history",
@@ -656,36 +648,12 @@
           "snippet": "What did Hitler do in his free time?&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5",
-          "metric": "Wed, 22 Jul 2026 07:00:00 GMT",
-          "snippet": "The Bizarre True Story Behind 'A Toxic Love Story'&nbsp;&nbsp;Time Magazine"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "What’s the True Story That Inspired Monster: The Lizzie Borden Story? - Netflix",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaFNPQlBUcEdmUGNmbXJyUjhXVktkLVcyaVZFSlk2dlpITldGN2d6MlZvWHI1WUFCa25VRnRjVm9kNVJjdXR4QWF6Q2pPWkhJZWo0MGg5Y01DdUQ2MEo0UnlfYWN2cVlaeW1pZDlxWEd3S09hN09NQkNOeWpjVk40UUQtRHJjRDgy?oc=5",
-          "metric": "Thu, 17 Sep 2026 07:00:00 GMT",
-          "snippet": "What’s the True Story That Inspired Monster: The Lizzie Borden Story?&nbsp;&nbsp;Netflix"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The strange story of casu marzu, Sardinia’s famous maggot cheese - National Geographic",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVVhqTG5kZHJOTnFDMWVZMG9CemFsWjI3SE1VUi1SZDNHWkh1MndKRTlDc1FfRVJhSE11bGZGQkx5d1I2aEVfZ08xZTRrcVZSaDlrbjJKWUc5T3JUY0NKTWZnMnlXbzk0eWJvWVYxTjl6Q3NWeVE5QmoteUJfR0RXRVlUc2ZralNFbEE5YjZCVHlPOWJP?oc=5",
-          "metric": "Mon, 04 May 2026 07:00:00 GMT",
-          "snippet": "The strange story of casu marzu, Sardinia’s famous maggot cheese&nbsp;&nbsp;National Geographic"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5",
-          "metric": "Fri, 09 Oct 2026 07:00:00 GMT",
-          "snippet": "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’&nbsp;&nbsp;Taste of Country"
+          "source": "Reddit (Search) r/history",
+          "platform": "Reddit",
+          "title": "What is the Holy Roman Empire? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaHR3b1Nwb0ZKN1VvQjJvQTNfaVc5OE1ZdTJ1VGRTSWMzOXRpaG5vemVZRF84YklHODNkbnNLSTY5dXUzTEtYUnhWa3NGWjZMQTlySXpCYkc3eU9ORzRRZk9mSF9QOHZORGN0SFhuei14Nlk4SllqSWJCRnJza1kyamZRSS1uZw?oc=5",
+          "metric": "Mon, 11 Mar 2019 07:00:00 GMT",
+          "snippet": "What is the Holy Roman Empire?&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Google News",
@@ -698,26 +666,66 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "King Von - Crazy Story, Pt. 3 (Official Video) - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XWUdkbUpfSmFHTlZLbDA2N09raWw2YTlPaTlVRi1lTFNOd21hZXFYUk1ZSjRoVURteFEtR09yelI5ekZNaDByVmRWSnllbXdJZFdhNHdR?oc=5",
-          "metric": "Thu, 30 Jan 2020 20:00:09 GMT",
-          "snippet": "King Von - Crazy Story, Pt. 3 (Official Video)&nbsp;&nbsp;YouTube"
+          "title": "Female Quotient - TikTok",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBdGRGQm5yVXZXMnA3ZllKYzYtaEV5XzBQeUZyT2NKZW42MEJhQkNId0Jsa3ZRN0M4OVR6YUE1c3RmYUFFanVWSWZaeEhiZlY4aU1JUHI4NlZORmZYWFUzVEZDNHBYdVRfQ2VqM21yS3JlQQ?oc=5",
+          "metric": "Tue, 15 Dec 2026 14:00:00 GMT",
+          "snippet": "Female Quotient&nbsp;&nbsp;TikTok"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "What The Neighbors Saw | Full Episode - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15Z1BtMGtCb25vZUxjUUoyZzBKYzdWT3dzNWhCYWpsdVlTQ0MxeWdNd28zY0pNVi12bWxHRVd6VEFER21EVm1ueFVXajhYQnltSlRvR01n?oc=5",
-          "metric": "Fri, 27 Mar 2026 11:01:30 GMT",
-          "snippet": "What The Neighbors Saw | Full Episode&nbsp;&nbsp;YouTube"
+          "title": "🚨 𝑹𝑬𝑽𝑬𝑨𝑳𝑬𝑫: 𝐑𝐄𝐀𝐋 𝐌𝐀𝐃𝐑𝐈𝐃 𝐅𝐋𝐘 𝐓𝐎 𝐂𝐇𝐈𝐍𝐀 𝐓𝐎 𝐂𝐋𝐀𝐑𝐈𝐅𝐘 𝐌𝐁𝐀𝐏𝐏𝐄 𝐂𝐀𝐒𝐄 — 𝐀𝐅𝐓𝐄𝐑 𝐌𝐄𝐌𝐄 𝐒𝐓𝐎𝐑𝐘 ✈️🇨🇳 Marca announce Real Madrid consider diplomatic crisis now 𝗦𝗢𝗥𝗧𝗘𝗗 with China after controversy due to Kylian Mbappe’s comments in - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YMVBsNnpCVUVOU3F6NEJNOVoyQnJnd2pzSE8td2xreUVqazZ0QUhOSng2X3RzWGFxX3VONEF6QmJ3VFp0aEd0V1ROR0lOT0tkNkE?oc=5",
+          "metric": "Wed, 16 Dec 2026 12:23:40 GMT",
+          "snippet": "🚨 𝑹𝑬𝑽𝑬𝑨𝑳𝑬𝑫: 𝐑𝐄𝐀𝐋 𝐌𝐀𝐃𝐑𝐈𝐃 𝐅𝐋𝐘 𝐓𝐎 𝐂𝐇𝐈𝐍𝐀 𝐓𝐎 𝐂𝐋𝐀𝐑𝐈𝐅𝐘 𝐌𝐁𝐀𝐏𝐏𝐄 𝐂𝐀𝐒𝐄 — 𝐀𝐅𝐓𝐄𝐑 𝐌𝐄𝐌𝐄 𝐒𝐓𝐎𝐑𝐘 ✈️🇨🇳 Marca announce Real Madrid consider diplomatic crisis now 𝗦𝗢𝗥𝗧𝗘𝗗 with China after controversy due to Kylian Mbappe’s comments in&nbsp;&n"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Knights of the Old Republic Story Explained - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ORUFzZ2hHTGNqTElRakpOckVyMzdYbnNqa0FNc2NMWE93RVptWFNrYjJEN3JaNDBva2NQSFV2OW81Mm1NWi1ONlBaSVpfXzlTbU12OWl3?oc=5",
-          "metric": "Wed, 04 Jun 2025 09:40:22 GMT",
-          "snippet": "Knights of the Old Republic Story Explained&nbsp;&nbsp;YouTube"
+          "title": "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5",
+          "metric": "Wed, 22 Jul 2026 07:00:00 GMT",
+          "snippet": "The Bizarre True Story Behind 'A Toxic Love Story'&nbsp;&nbsp;Time Magazine"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5",
+          "metric": "Fri, 09 Oct 2026 07:00:00 GMT",
+          "snippet": "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’&nbsp;&nbsp;Taste of Country"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The Bizarre True Story of the Beach Boys’ Connection to Charles Manson - Mental Floss",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDJmR3NraHNoZWdoVXE1QXJfTm83SDM2T1U3azJMNzM3M0lpZGNPem54c3NJdG5TVHJQV3JLaFZfLWdkak95ZWJGenFhOThqREFhLTlTUzdTeXNmZlcyQTU0XzhENFJLUGdKYTVHNmJQbEI0N1RkV0o0eEdiT3QwYXVJaDNoT00?oc=5",
+          "metric": "Thu, 13 Aug 2026 07:00:00 GMT",
+          "snippet": "The Bizarre True Story of the Beach Boys’ Connection to Charles Manson&nbsp;&nbsp;Mental Floss"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "This Boy Has Baffled The Science Community. Did He Really Reincarnate To Solve His Own Murder? - All That's Interesting",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XampHNHZMVXZoc3RaNXd0YXVla2doOUYzR2RNZ2MweVhRSlpnb3hTV0JEQ1JuZGVnT214MjVETzluYmVlNG90eWZpSHFiMlBLZU1XV0Mxa0lpRUR5bklpMHpxX2tNNWs?oc=5",
+          "metric": "Fri, 24 Jul 2026 07:00:00 GMT",
+          "snippet": "This Boy Has Baffled The Science Community. Did He Really Reincarnate To Solve His Own Murder?&nbsp;&nbsp;All That's Interesting"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The myth of Icarus and Daedalus - Amy Adkins - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LR3VjRldhbVliWlJ6SUhBOXB0aThxN0oybzRzUjZfRXo4R0ZnNkE0NXZ3VTZRZXVMdzFvZ2plTm9HSmVzOGhUeFlJbW5BNWZzOFBEbU5n?oc=5",
+          "metric": "Mon, 13 Mar 2017 15:01:14 GMT",
+          "snippet": "The myth of Icarus and Daedalus - Amy Adkins&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Minor doesn’t mean boring! Read more about these little-known gods on the blog. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTHFKWW5fckN0bC1nbS1hVUhMbXZYaXFjYTlZajBvTU9MTU5MSGc5OWpMVGhvUGdFbUxnLUN0QUtEczBUajVhd1V0bXRhMnhBNm9BakNZaGF3Q1FFS1lldmYxTV9Hci1pV1MyNWppcGR4UEoyaUtfOXVSWTUtTE1QVW5EaEhtQVdQTGlpdkVma2FyYkUyZWhPa3JKTUhQWmJxbmNEYTZKVFJadm5CWXF1UFRjSUNQdVRTLVBJQ042N2J3UHJXWFNoWjJVU2lza2YxUnNN?oc=5",
+          "metric": "Fri, 07 Apr 2023 07:00:00 GMT",
+          "snippet": "Minor doesn’t mean boring! Read more about these little-known gods on the blog.&nbsp;&nbsp;Facebook"
         },
         {
           "source": "Google News",
@@ -726,14 +734,6 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPREZsMDU4WHlQV2piYjlWUVVXWFB1TFZOYmVWRkpwSDh1YnpDSG8xOTRYbWRDbGFYU1VtQ3ZqcnV6UGNYQkRpU2JkdTRZeE14aFNCY09YZkFaNW1HckRkWUp6aG5neDNfN09WZEs5TEo2NWpwLWJpbi0wN3BHUHVPSg?oc=5",
           "metric": "Fri, 30 Aug 2024 07:00:00 GMT",
           "snippet": "National Geographic Books. . 🎶The greatest stories in history were told in Greek mythology…🎶\n\nBeyond illuminating mysteries of the unknown, Greek myths serve as moral guides, teaching kids the power of making good choice"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Mythology: Timeless Tales of Gods and Heroes is a book written by Edith Hamilton, first published in 1942 by Little, Brown and Company. It has been reissued since then by several publishers, including its 75th-anniversary illustrated edition. The book retells stories of Greek, Roman, and Norse mythology drawn from a variety of sources, including lesser-known stories from Greek and Roman mythology and tales from Norse myths involving deities such as Odin, Thor, and Loki. Most editions include drawings by American illustrator Steele Savage.\n\nEdith Hamilton's \"Mythology\" is widely acclaimed for its ability to bring to life the Greek, Roman, and Norse myths that are the keystone of Western culture. The book has been praised for its role in inspiring human creativity from antiquity to the present and for providing readers with both entertainment and knowledge without an academically esoteric approach or literary pompousness. It is considered a touchstone for books on mythology and is a clas - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81b3hoZXMwY29jVTYxUzdXVWxkSnE0MGhiTU5JMmVtSVkwWmZ5TW1VcWdqYy03dzUxN3JKc09ONlVjT1VseGx3RFQ1T0hidDR1ZWV4SE5KbmhVLVJaZkVDb2UxeWRnMjNNSkpJUEdFZjZISUkzZ3hNWkZSTjI?oc=5",
-          "metric": "Fri, 23 May 2025 07:00:00 GMT",
-          "snippet": "Mythology: Timeless Tales of Gods and Heroes is a book written by Edith Hamilton, first published in 1942 by Little, Brown and Company. It has been reissued since then by several publishers, including its 75th-anniversar"
         },
         {
           "source": "Google News",
@@ -773,12 +773,16 @@
       ],
       "cozy-cooking-demo": [
         "aesthetic dinner ideas",
-        "aesthetic dinner recipes"
+        "aesthetic dinner recipes",
+        "cozy cooking tiktok",
+        "satisfying cake eating asmr",
+        "satisfying asmr cake",
+        "satisfying food videos desserts"
       ],
       "history-stories-demo": [
         "nobody knows real story",
-        "nobody knows the truth",
         "nobody know my story",
+        "nobody knows the truth",
         "ancient myths and legends"
       ]
     }
@@ -1317,7 +1321,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1332,8 +1336,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
+            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
           ]
         },
         {
@@ -1341,7 +1345,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1356,8 +1360,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
+            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
           ]
         },
         {
@@ -1365,7 +1369,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1380,8 +1384,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
+            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
           ]
         },
         {
@@ -1389,7 +1393,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1404,8 +1408,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
+            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
           ]
         },
         {
@@ -1413,7 +1417,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1428,8 +1432,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
+            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
           ]
         },
         {
@@ -1437,7 +1441,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1452,8 +1456,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
+            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
           ]
         },
         {
@@ -1461,7 +1465,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1476,8 +1480,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
+            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
           ]
         },
         {
@@ -1485,7 +1489,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1500,8 +1504,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
+            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
           ]
         },
         {
@@ -1509,7 +1513,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1524,8 +1528,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
+            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
           ]
         },
         {
@@ -1533,7 +1537,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
+          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1548,8 +1552,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions - Reddit",
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTdJYVo0TnhKX2doUjJxd016Zkl1WmpnY1JFWGF6Zk05RXdTUHdGbHVnYjRUZFhrRlgtN2FSNVJ3RFBaSWI3emljZGZTa2h4dHZUdi1ycVZ1NXFaMWhTVTctUlJRR29Zd2ZUeTlaX2E5cDVKczhqOEtGVEdqX1E1ZVJlM2t0MzJxTVZkRlhSZ1NSZkFIbUV2Zl91ZXA?oc=5"
+            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
           ]
         }
       ]
