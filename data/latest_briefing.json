@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T12:56:29.745158+00:00",
+  "generated_at": "2026-12-17T07:51:40.527170+00:00",
   "engine": "Offline Demo (Add free Gemini/Meta/Groq key in Settings for fresh AI ideas)",
   "research": {
-    "researched_at": "2026-12-16T12:56:29.741923+00:00",
+    "researched_at": "2026-12-17T07:51:40.525120+00:00",
     "sources_active": {
       "google_trends": true,
       "google_news": true,
@@ -16,309 +16,309 @@
     },
     "global_signals": [
       {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "spectrum outage",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "prince",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "2000+",
+        "snippet": "Breakout search trend (2000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "black panther",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "criminal minds",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "sa vs eng",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "2000+",
+        "snippet": "Breakout search trend (2000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "simu liu",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "gifts for dad",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "abc7",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "ms marvel",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "spacex",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
+      },
+      {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Avengers: Doomsday",
         "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-        "metric": "595,017 views/day",
-        "score_num": 595017,
-        "snippet": "Avengers: Doomsday is a 2026 American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers"
+        "metric": "1,499,071 views/day",
+        "score_num": 1499071,
+        "snippet": "Avengers: Doomsday is a 2026 American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel t"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Ah Meng",
+        "url": "https://en.wikipedia.org/wiki/Ah_Meng",
+        "metric": "383,741 views/day",
+        "score_num": 383741,
+        "snippet": "Ah Meng was a female Sumatran orangutan and a tourism icon of Singapore. Ah Meng was originally from Indonesia and was kept illegally in Singapore as a domestic pet before being recovered by a veterinarian in 1971. She w"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Killing of JonBenét Ramsey",
         "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-        "metric": "238,596 views/day",
-        "score_num": 238596,
+        "metric": "210,496 views/day",
+        "score_num": 210496,
         "snippet": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported m"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Deaths in 2026",
-        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-        "metric": "144,993 views/day",
-        "score_num": 144993,
-        "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "The Lord of the Rings: The Hunt for Gollum",
-        "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum",
-        "metric": "140,450 views/day",
-        "score_num": 140450,
-        "snippet": "The Lord of the Rings: The Hunt for Gollum is an upcoming fantasy film directed by Andy Serkis, written by Fran Walsh, Philippa Boyens, Phoebe Gittins, and Arty Papageorgiou, and based on characters created by J. R. R. T"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Killing of Jacky Jie Cai Liang",
-        "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-        "metric": "133,012 views/day",
-        "score_num": 133012,
-        "snippet": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen who worked as a chef in New York City, was fatally attacked while riding the the subway. Two boys, ages 12 and 17, were accused of beating Liang"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Jeff Bezos",
-        "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
-        "metric": "124,754 views/day",
-        "score_num": 124754,
-        "snippet": "Jeffrey Preston Bezos is an American businessman, and the founder, executive chairman, and former president and CEO of Amazon, the world's largest e-commerce and cloud computing company. According to the Bloomberg Billio"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Lee Majors",
-        "url": "https://en.wikipedia.org/wiki/Lee_Majors",
-        "metric": "121,015 views/day",
-        "score_num": 121015,
-        "snippet": "Harvey Lee Yeary, known professionally as Lee Majors, was an American actor. He portrayed the characters of Heath Barkley on the American television Western series The Big Valley (1965–1969), Colonel Steve Austin on the"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "G20",
-        "url": "https://en.wikipedia.org/wiki/G20",
-        "metric": "114,516 views/day",
-        "score_num": 114516,
-        "snippet": "The Group of 20 (G20) is an intergovernmental forum comprising 19 sovereign countries, the European Union (EU), and the African Union (AU). It works to address major issues related to the global economy, such as internat"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "King (2026 film)",
-        "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-        "metric": "108,216 views/day",
-        "score_num": 108216,
-        "snippet": "King is an upcoming Indian Hindi-language action thriller film directed by Siddharth Anand, who co-wrote the screenplay with Sujoy Ghosh and Suresh Nair. Produced by Gauri Khan and Mamta Anand under Red Chillies Entertai"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Dune: Part Three",
         "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-        "metric": "106,709 views/day",
-        "score_num": 106709,
+        "metric": "188,172 views/day",
+        "score_num": 188172,
         "snippet": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (202"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Raoni Metuktire",
-        "url": "https://en.wikipedia.org/wiki/Raoni_Metuktire",
-        "metric": "85,061 views/day",
-        "score_num": 85061,
-        "snippet": "Raoni Metuktire, also known as Chief Ropni, was an Indigenous Brazilian leader and an environmentalist. He was a chief of the Kayapó people, a Brazilian Indigenous group from the plain lands of the states of Mato Grosso"
+        "title": "Anna's Archive",
+        "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
+        "metric": "174,912 views/day",
+        "score_num": 174912,
+        "snippet": "Anna's Archive was a search engine for shadow libraries launched in 2022 by the pseudonymous Anna. It indexed records from Z-Library, Sci-Hub, and Library Genesis, and linked users to third-party sources. The site had fa"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Avengers: Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
+        "metric": "163,040 views/day",
+        "score_num": 163040,
+        "snippet": "Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Bucky Irving",
+        "url": "https://en.wikipedia.org/wiki/Bucky_Irving",
+        "metric": "160,013 views/day",
+        "score_num": 160013,
+        "snippet": "Mar'Keise \"Bucky\" Irving is an American professional football running back for the Tampa Bay Buccaneers of the National Football League (NFL). He played college football for the Minnesota Golden Gophers and Oregon Ducks,"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Deaths in 2026",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+        "metric": "140,260 views/day",
+        "score_num": 140260,
+        "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Jeff Bezos",
+        "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+        "metric": "97,143 views/day",
+        "score_num": 97143,
+        "snippet": "Jeffrey Preston Bezos is an American businessman, and the founder, executive chairman, and former president and CEO of Amazon, the world's largest e-commerce and cloud computing company. According to the Bloomberg Billio"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": ".xyz",
         "url": "https://en.wikipedia.org/wiki/.xyz",
-        "metric": "82,752 views/day",
-        "score_num": 82752,
+        "metric": "89,637 views/day",
+        "score_num": 89637,
         "snippet": ".xyz is a top-level domain name introduced through ICANN's new generic top-level domain (gTLD) Program. Its name consists of the last three letters of the Latin-script alphabet. XYZ.com and CentralNic are the registries"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Warren Buffett",
-        "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
-        "metric": "81,524 views/day",
-        "score_num": 81524,
-        "snippet": "Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. Buffett was dubbed one of the greatest investors of all time. Accordi"
+        "title": "List of Marvel Cinematic Universe films",
+        "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+        "metric": "85,027 views/day",
+        "score_num": 85027,
+        "snippet": "The Marvel Cinematic Universe (MCU) centers on American superhero films produced by Marvel Studios, based on characters from Marvel Comics publications. The MCU is the shared universe in which all of the films are set. M"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Patsy Ramsey",
-        "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
-        "metric": "74,624 views/day",
-        "score_num": 74624,
-        "snippet": "Patricia Ann Ramsey was an American beauty pageant winner and the mother of JonBenét Ramsey, a six-year-old child beauty pageant contestant who was found murdered in the Ramsey family home in Boulder, Colorado, on Decemb"
+        "title": "Robert Downey Jr.",
+        "url": "https://en.wikipedia.org/wiki/Robert_Downey_Jr.",
+        "metric": "83,047 views/day",
+        "score_num": 83047,
+        "snippet": "Robert John Downey Jr. is an American actor, producer and singer. His films as a leading actor have grossed over $14.3 billion worldwide, making him one of the highest-grossing actors of all time. Downey was the highest-"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Ramayana (2026 film)",
         "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-        "metric": "73,536 views/day",
-        "score_num": 73536,
+        "metric": "76,048 views/day",
+        "score_num": 76048,
         "snippet": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu"
       },
       {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "sydney sweeney",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "200+",
-        "snippet": "Breakout search trend (200+)"
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "2027 PDC World Darts Championship",
+        "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+        "metric": "71,720 views/day",
+        "score_num": 71720,
+        "snippet": "The 2027 PDC World Darts Championship is an ongoing professional darts tournament that is taking place from 11 December 2026 to 3 January 2027 at Alexandra Palace in London, England. The 34th World Darts Championship org"
       },
       {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "stellantis stock",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "200+",
-        "snippet": "Breakout search trend (200+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "ea",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "511",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "tesla autopilot",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "weather miami",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "200+",
-        "snippet": "Breakout search trend (200+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "weather this week",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "new covid variant symptoms",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "500+",
-        "snippet": "Breakout search trend (500+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "who won love island australia season 8",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "200+",
-        "snippet": "Breakout search trend (200+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "weather",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100000+",
-        "snippet": "Breakout search trend (100000+)"
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Killing of Jacky Liang",
+        "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Liang",
+        "metric": "71,228 views/day",
+        "score_num": 71228,
+        "snippet": "On November 25, 2026, Jacky Liang, a 42-year-old Chinese citizen who worked as a chef in New York City, was fatally attacked while riding the New York City Subway. Two boys, ages 12 and 17, were accused of beating Liang"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-        "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-        "metric": "271 pts",
-        "score_num": 271,
-        "snippet": "HN discussion (156 comments)"
+        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+        "url": "https://news.ycombinator.com/item?id=50927980",
+        "metric": "1265 pts",
+        "score_num": 1265,
+        "snippet": "HN discussion (507 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-        "url": "https://cloud-lab-lovis.vercel.app",
-        "metric": "128 pts",
-        "score_num": 128,
-        "snippet": "HN discussion (18 comments)"
+        "title": "The end of Anna's Archive",
+        "url": "https://annas-archive.gl/",
+        "metric": "2948 pts",
+        "score_num": 2948,
+        "snippet": "HN discussion (722 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-        "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-        "metric": "785 pts",
-        "score_num": 785,
-        "snippet": "HN discussion (219 comments)"
+        "title": "Own Your Phone",
+        "url": "https://www.ownyourphone.org/",
+        "metric": "1066 pts",
+        "score_num": 1066,
+        "snippet": "HN discussion (284 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Researcher releases iOS zero-day after no response from Apple",
-        "url": "https://github.com/lostfnm/hotd0g",
-        "metric": "2298 pts",
-        "score_num": 2298,
-        "snippet": "HN discussion (1150 comments)"
+        "title": "Linux privilege escalation on every kernel from v4.20",
+        "url": "https://seclists.org/oss-sec/2026/q4/1214",
+        "metric": "334 pts",
+        "score_num": 334,
+        "snippet": "HN discussion (123 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-        "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-        "metric": "47 pts",
-        "score_num": 47,
-        "snippet": "HN discussion (9 comments)"
+        "title": "Windscribe Is Leaving Canada",
+        "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+        "metric": "351 pts",
+        "score_num": 351,
+        "snippet": "HN discussion (56 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "AI attack tools are making margin calls on tech debt",
-        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-        "metric": "285 pts",
-        "score_num": 285,
-        "snippet": "HN discussion (197 comments)"
+        "title": "FreeBSD 15.2",
+        "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+        "metric": "52 pts",
+        "score_num": 52,
+        "snippet": "HN discussion (8 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Pwned Rewind: Your Data Breach History in Review",
-        "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-        "metric": "27 pts",
-        "score_num": 27,
-        "snippet": "HN discussion (7 comments)"
+        "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+        "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+        "metric": "147 pts",
+        "score_num": 147,
+        "snippet": "HN discussion (26 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
-        "url": "https://www.ycombinator.com/companies/truevault",
-        "metric": "1 pts",
-        "score_num": 1,
-        "snippet": "HN discussion (0 comments)"
+        "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+        "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+        "metric": "430 pts",
+        "score_num": 430,
+        "snippet": "HN discussion (122 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Myths of Maths: The Golden Ratio",
-        "url": "https://plus.maths.org/myths-maths-golden-ratio",
-        "metric": "72 pts",
-        "score_num": 72,
-        "snippet": "HN discussion (17 comments)"
+        "title": "Upcoming Critical PHP Security Release",
+        "url": "https://www.php.net/archive/2026.php",
+        "metric": "234 pts",
+        "score_num": 234,
+        "snippet": "HN discussion (138 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "OpenPilot 1.0",
-        "url": "https://blog.comma.ai/openpilot1.0/",
-        "metric": "945 pts",
-        "score_num": 945,
-        "snippet": "HN discussion (326 comments)"
+        "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+        "url": "https://wisdomtable.ai/",
+        "metric": "259 pts",
+        "score_num": 259,
+        "snippet": "HN discussion (58 comments)"
       }
     ],
     "page_signals": {
@@ -366,18 +366,18 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos - TechGraph",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUpuY0xTOTUxRWFQVEpLRE0td1VNakd0RFBmNkFVMVJkU0RTSnU2a2JINjdOQWVDdGJRRUhyNE9OaXg4Q2pneEIyU1dPaDJZZGt1YnZZN0F6bVVnZXVSRlZnR1JUa3VLWUhiaVE0WlVDY29MOG0zYW12cWxjeW1CNzVuaFVKZlliUXRGTjNJLUN5QQ?oc=5",
-          "metric": "Wed, 21 Oct 2026 07:00:00 GMT",
-          "snippet": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos&nbsp;&nbsp;TechGraph"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
           "title": "No view or cozy nook? An ambiance video can zhuzh up your reading time. - The Washington Post",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnh6ZFpGdS1UaFZtYk9WVW9aUmRYNUxYYndlWDV5MXJHNHBiUEFZbV81SmR3N3dManNVTng2V01CbzRFM0NkdUhWWVNDM0NvcWdiTXBfSVRiUVpvMTUzZXRtcnM2RG5vbUE2b05WMExuUGFjTHJHQy1rTFdYU3pZdklTODlyQ3hCYWVHTGtIWQ?oc=5",
           "metric": "Sat, 10 Jan 2026 08:00:00 GMT",
           "snippet": "No view or cozy nook? An ambiance video can zhuzh up your reading time.&nbsp;&nbsp;The Washington Post"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos - TechGraph",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUpuY0xTOTUxRWFQVEpLRE0td1VNakd0RFBmNkFVMVJkU0RTSnU2a2JINjdOQWVDdGJRRUhyNE9OaXg4Q2pneEIyU1dPaDJZZGt1YnZZN0F6bVVnZXVSRlZnR1JUa3VLWUhiaVE0WlVDY29MOG0zYW12cWxjeW1CNzVuaFVKZlliUXRGTjNJLUN5QQ?oc=5",
+          "metric": "Wed, 21 Oct 2026 07:00:00 GMT",
+          "snippet": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos&nbsp;&nbsp;TechGraph"
         },
         {
           "source": "Google News",
@@ -398,6 +398,14 @@
         {
           "source": "Google News",
           "platform": "Web/News",
+          "title": "Hoh Rainforest | 4K Forest Walk, Not AI | Moss Forest | nature sounds | Study & Stress Relief - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52MjFfcmNlZ0JWWDRNOU12RlNhN1kxXzV2dHFtQzA5c00wRGI1dkhHVDFHYUk2QXNWSHh1NU9heUVRbUsxajgwVUdPM1hzR1U2QXZxbDJR?oc=5",
+          "metric": "Wed, 01 Dec 2021 01:00:03 GMT",
+          "snippet": "Hoh Rainforest | 4K Forest Walk, Not AI | Moss Forest | nature sounds | Study & Stress Relief&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
           "title": "Relaxing Lush Forest Thunderstorm, Walking in the Rain ASMR, Nature Sounds for Sleep - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PcTU1UkM5Vi1FaTh2X2lhcVhKSzVHbmE3OWxWRHNDalRJS1pNX2EtWTM5Nkx4dzd4SzNSd3otb1ItQ3M2WC1lbnNSRnhDWEcwaWhsZ1Nn?oc=5",
           "metric": "Mon, 14 Aug 2023 16:00:04 GMT",
@@ -406,50 +414,18 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Misty Forest Mountain River Rapids | 4K White Noise Nature Sounds for Sleep and Relaxation - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzdV9BVDlTa1VwOGYwWGlGOU5Vb183Sl93b0h2S2ZFVFdXQWtZNmdlWlZJSl9ISjRiU0ZTOU93dnlPNDZ5XzNCcjlzUC1xUnU4dm9KNTRR?oc=5",
-          "metric": "Mon, 30 Sep 2024 13:45:47 GMT",
-          "snippet": "Misty Forest Mountain River Rapids | 4K White Noise Nature Sounds for Sleep and Relaxation&nbsp;&nbsp;YouTube"
+          "title": "Cozy Hut Ambience - Gentle Night Rain & Fireplace - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01RmR3S21oMmVoRjFtVFNVTTlMMUZ0bjN5Si1IRGZwT2N4Sjg5UnliSTJJN0E1c0d1bG83V0pNMEhfdUZHbnBJdjZfY0N5UmduQ2tsQjdR?oc=5",
+          "metric": "Sun, 04 Dec 2022 19:00:17 GMT",
+          "snippet": "Cozy Hut Ambience - Gentle Night Rain & Fireplace&nbsp;&nbsp;YouTube"
         },
         {
-          "source": "Reddit (Search) r/CozyPlaces",
-          "platform": "Reddit",
-          "title": "My friend is getting into woodworking, and just made us these honeycomb shelves - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRE01eHdkRm5pbDlUd2VUYVljR2tGamhpYzlTVjJOMmE5cEdDVzQ2ckY2TEhsWW43aE1OQllqWGFkdmxOQ0MtVkwtdktWdm9pVXdvaGxZX2hZczN1OGlSUGNXVzZBTnRYNmtMTVdCR294VW91NkxMc1hoUGh2eFNnOVNaMU9tZFJHRUlUN3U1d1U2TENNTVZsMTQyT2E1U1V2elE?oc=5",
-          "metric": "Sun, 13 Dec 2026 15:00:17 GMT",
-          "snippet": "My friend is getting into woodworking, and just made us these honeycomb shelves&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/CozyPlaces",
-          "platform": "Reddit",
-          "title": "Snowy morning in Wrigleyville - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaEl3UmhZREtCcXZxMVI1NU80YzBhc2xEcnJEb2pmeDlxS1Y0YTl0ZHl6VUZ6LTlZSjF1RERTRXpSNF9jTlFyMXFtQlJTazYxbWRvbG5lY3FYSE8wR0xRYjZfb2hidExtbm9PYUlFRVBwV3QtcXBPUUtibk1pLVgzbVZGdWJ1TTRyVWVJ?oc=5",
-          "metric": "Mon, 14 Dec 2026 23:00:00 GMT",
-          "snippet": "Snowy morning in Wrigleyville&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/CozyPlaces",
-          "platform": "Reddit",
-          "title": "My one bedroom dojo on the Southern California coastline. - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRFFxenVNRmJWdzZKUmlmU0NTWjVSQ2RMajY0TEdxRnhPVnl0c2xpNWgwNjczdWxNQzN5VmlOQnBrQUY3dGt2QW5HdkpINTktQ2kyM2N4T3JUaTByTVUxcDFHOUw4RFBCbl9hdV9rTjMzNTU5MEtVYWExc1Jzb2RlVm5ONjRZVzBRb1Z0VEN1bHp0TEdsS2hJZHJIYlZadnI3MVE?oc=5",
-          "metric": "Mon, 14 Dec 2026 04:27:01 GMT",
-          "snippet": "My one bedroom dojo on the Southern California coastline.&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/CozyPlaces",
-          "platform": "Reddit",
-          "title": "650sqft studio. New furniture - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWt0ZnIzWVRLN3hLaXVtbGxCdS1uODJldHg4R0pmcWF5VkI0LTZEd296T2NXM2FoZDJPeloxMmZVSFBxd0lmYlZzc2g1NGZDcElzc1RiMEZoYnhNVk1qVG1lRmcxVU4tWFQ0d3U0YzNVb21pLWtZUzhjR0dlNHRyNEw4Rjd2d2xjcnc?oc=5",
-          "metric": "Fri, 11 Dec 2026 23:08:13 GMT",
-          "snippet": "650sqft studio. New furniture&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/CozyPlaces",
-          "platform": "Reddit",
-          "title": "Chicago Athletic Association’s lobby area - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaU1ZVjgtNTk4TGxLX3RHMFp1SUZlNkZycGxHSUtCeEhsb1NKTTlKY0c5bFhzNnBvdWlzRnBzbHFGLWlheDBCbHF1UENmRndiNEJJMjA5c3pXbFRFcFNwbmdwNGVLWUVmaEM5LXNFa3gzTEhpTWhiVnE0Tkh1amZ4eEZoajZsZk5WaXhYNWhQOG55bXFBSmd0Mmln?oc=5",
-          "metric": "Mon, 23 Dec 2024 08:00:00 GMT",
-          "snippet": "Chicago Athletic Association’s lobby area&nbsp;&nbsp;Reddit"
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Rain On Window & Thunder Sounds - Rainy Afternoon Forest - 8 Hours Relaxation & Sleep | rain sounds - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HeDlSVGdPaHhkY0xMcWtxbDVMR3ZaZ2d1eEVTSG1udEI4VnIwUWZhWXZJWGFEM0FKOGtOOEpqbkY3aXhWUGVtSEpHVUtScVpsY2JpUmt3?oc=5",
+          "metric": "Tue, 21 Mar 2023 01:30:32 GMT",
+          "snippet": "Rain On Window & Thunder Sounds - Rainy Afternoon Forest - 8 Hours Relaxation & Sleep | rain sounds&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
@@ -460,23 +436,39 @@
           "snippet": "Night Train Ambience on a Rainy Night | Train & Rain Sounds 8 Hours&nbsp;&nbsp;YouTube"
         },
         {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQmtpeFpBQXEyMWpVbWNjYW1EWl9aYXpHaW1lTG1PZVZWdUxnR3ZDUTN6RHF1WGwwOXpxZ1FBOXJ4UVRST3hIamZhMDJXZUozZnZZbVh3?oc=5",
-          "metric": "Sun, 23 Oct 2022 18:00:04 GMT",
-          "snippet": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace&nbsp;&nbsp;YouTube"
+          "source": "Reddit (Search) r/CozyPlaces",
+          "platform": "Reddit",
+          "title": "Fire. Tree. Deluxe-looking Beagle. - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMEFReEFkc09UTi00T2ZFSG9XOEhOR0FTMnBONTQ3WHJFSXg1c2NxUGt3VnRaQ0todlJZRjF2ZlROa1NsNkpLTFlNaDUzc0tGVmJmV01kZ25YRDdXNDkwTnYyc0hQd2wwSmZCczlhcXdqY2Zzb3pKU2lDdmtzaFBZY0JjaWlYQkU5N1dnVg?oc=5",
+          "metric": "Sat, 12 Dec 2026 02:55:24 GMT",
+          "snippet": "Fire. Tree. Deluxe-looking Beagle.&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/CozyPlaces",
+          "platform": "Reddit",
+          "title": "Chicago Athletic Association’s lobby area - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaU1ZVjgtNTk4TGxLX3RHMFp1SUZlNkZycGxHSUtCeEhsb1NKTTlKY0c5bFhzNnBvdWlzRnBzbHFGLWlheDBCbHF1UENmRndiNEJJMjA5c3pXbFRFcFNwbmdwNGVLWUVmaEM5LXNFa3gzTEhpTWhiVnE0Tkh1amZ4eEZoajZsZk5WaXhYNWhQOG55bXFBSmd0Mmln?oc=5",
+          "metric": "Mon, 23 Dec 2024 08:00:00 GMT",
+          "snippet": "Chicago Athletic Association’s lobby area&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/CozyPlaces",
+          "platform": "Reddit",
+          "title": "The cabin I stayed in this weekend - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNFVLc1VrVUgxVlRuNnhRYjh5SDZOVlhmem5GNk1qRU9qb2g2MXczWFozbWR4Nzc3U0YzcGdjVTl4eWNiZHlwMEhaY0M5SEtRd2k5RjhTaFN1YXVFNTltSkF2QWNEY3pGaFRvLVh1OGdjbnVfd1RRX3ZObXIzR0FaNlZ0SHFMcHhLY2k1S1ZfWFhwdw?oc=5",
+          "metric": "Sun, 13 Apr 2025 07:00:00 GMT",
+          "snippet": "The cabin I stayed in this weekend&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/CozyPlaces",
+          "platform": "Reddit",
+          "title": "Odette, a Parisian Pattiserie in the Latin Quarter. Saw this place originally on reddit, totally exceeded cozy vibes irl! - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMXBDRzNNRUVLQVdkZ3JKRjZqWS1SVzd2YW1LM1pXZDhhOTEwaTRmV0hyRno3MWlHMEFOaXgtTzRabFJzT0dDaHl6THNld0l1U3VsQWJxZF9QV0tLQWtkTE9XZGV6NmtDX0hfaUdjZ1FjaFRyZWk5Wm8tU2FEbUYwdXhndlEtOGlJWi16TXplR0Q0WDhNS2gzdWJMRWxYYnR5dVI1ag?oc=5",
+          "metric": "Mon, 15 Jul 2019 07:00:00 GMT",
+          "snippet": "Odette, a Parisian Pattiserie in the Latin Quarter. Saw this place originally on reddit, totally exceeded cozy vibes irl!&nbsp;&nbsp;Reddit"
         }
       ],
       "cozy-cooking-demo": [
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5",
-          "metric": "Thu, 10 Sep 2026 07:00:00 GMT",
-          "snippet": "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead&nbsp;&nbsp;The Pioneer Woman"
-        },
         {
           "source": "Google News",
           "platform": "Web/News",
@@ -500,6 +492,14 @@
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12TDNIalUteHlxaHpkdW5lR0RBbG1CenlvOUluazBuQ0lYVUpnRmlPODhNU0JBd0I3UmwteFplaVZfdFoyeDQyVHhOUkswb0h3eFhtemlxU0dsMmE1blo3aTlvYWl6c3J0ekw2VjQwai1YX3BN?oc=5",
           "metric": "Wed, 31 Dec 2025 08:00:00 GMT",
           "snippet": "These Chefs Are Revealing Their Slow-Cooker Secrets For Making Dinner Fuss-Free (And Still Delicious)&nbsp;&nbsp;BuzzFeed"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5",
+          "metric": "Wed, 21 Jan 2026 08:00:00 GMT",
+          "snippet": "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food&nbsp;&nbsp;Woman's World"
         },
         {
           "source": "Reddit (Search) r/FoodPorn",
@@ -552,14 +552,6 @@
         {
           "source": "Reddit (Search) r/Cozy",
           "platform": "Reddit",
-          "title": "Cozy girlfriend core - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mVXFuY0FhbHJ1RUVNOTlkcXEwcFFtSjFROTRTNTVIUmtuRENyS2hfVnVnTzNPSE92N2hGXzNkdXhyM2Y2VXUtYjdZNjB5UUsxcElacDFsWl9ZQlBidDg4TXJJanZWRGdpYzNqYklvUlpydjI0aEdr?oc=5",
-          "metric": "Sat, 04 Nov 2023 07:00:00 GMT",
-          "snippet": "Cozy girlfriend core&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/Cozy",
-          "platform": "Reddit",
           "title": "Name the top 3 things you have done to make your home extra cozy - Reddit",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWlBsMHhMc1ItRE03V0pDNnJodUc3eGYwWUo4Qmp0M0k4WHBpTDNZTDlvQnl4T2pGTnJhc2ZQQ2thUm4xTWkyMTNuR0xfb200cXVWTHlrME5IZ3ZwOE9JdWVNd3hOaWM4d2RtTnpyLS1tMmN4dVFOU1ZyQ0F0TDlUd25iMUt2Tk1EZEpCRDR2NVVDU2NzUkhvVC1XSnc?oc=5",
           "metric": "Fri, 22 Aug 2025 07:00:00 GMT",
@@ -582,12 +574,12 @@
           "snippet": "Has anyone found any cozy, affordable cardigans on Amazon?&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Anaya chocolate 🍫# #asmr #ytshorts #contentcreator #satisfying - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Ma1NRdUFvUS1YeWJLMFptdzJDUXFKbUxQblRvdkJXNC0yMUhvcVhFd0VOX1JMM2pPMlpHRUZaamE0UQ?oc=5",
-          "metric": "Sun, 13 Sep 2026 07:00:00 GMT",
-          "snippet": "Anaya chocolate 🍫# #asmr #ytshorts #contentcreator #satisfying&nbsp;&nbsp;YouTube"
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
+          "title": "cozy ikea recommendations? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53NXlGZXF2V0tKUGktT0dXZ2IyRFd4R2FKSVpkUWlzaHJpd2EwWXpxbUU5VG9vb1diVzhDNDVhWS02TEp4QkhJTHRMMGRiSlZkQWhmck9ET0xxMy1KR2xhWnN1MmtVUmtRQkFfQmhhZXNsVVNuSUZfYTFSMU5RQQ?oc=5",
+          "metric": "Fri, 29 Aug 2025 07:00:00 GMT",
+          "snippet": "cozy ikea recommendations?&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Google News",
@@ -612,9 +604,73 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3d4QzZkMm1wR2lSdkdOOGc3R2s5bUVVblVaOEZNREtNT1JQT1cyQ2t3ZVlWdnNkYVlvdzZBbVNzbk01bTBMZWlRcGhEZGh3TTZfRlBjVVZnY1c2ZzlINmx4X0FNeEZuQUVpcmtrS1d1WV9BTzhVTkxUVGVULXFYTmdGVQ?oc=5",
           "metric": "Thu, 26 Oct 2023 07:00:00 GMT",
           "snippet": "These are the best creators on food TikTok you need to follow for mouth-watering content&nbsp;&nbsp;Business Insider"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "NBC 6. . A warning from doctors! \n\nTanghulu, a traditional Chinese snack, can be a challenge to find. But doctors say making it at home — something demonstrated in viral TikTok videos — can be dangerous.\n\nIt's a colorful, crunchy, and sweet treat, with skewers of fresh fruit usually coated in crystalized sugar, but what makes tanghulu stunning can also make it hazardous to tackle as a do-it-yourself project.\n\n#tiktok #viral #trend #tanghulu - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR2tzVFV4WWhnYUs1cFBwcEtBb0VXQ0dRTkFxRnRXTVlDeG9RdHNkaGFmeHNvM0Y1Nm9nMGNUTXJZaHBaNDdJZ0RUU3hBc19yV3UtVEVTVkdwWmZLbEpkTWljWlo2ODljc1pBUkN0VW1PYWR5QVd6clJWaDNkRFd0cVdFMHcwRVg4bDFVeGctcmlNUEFEcUdxa2ZZWGFjSXl4T296TlppQTBicmhaY0dRUzVlWENhYUJJbFgyVG9B?oc=5",
+          "metric": "Thu, 15 Aug 2024 07:00:00 GMT",
+          "snippet": "NBC 6. . A warning from doctors! \n\nTanghulu, a traditional Chinese snack, can be a challenge to find. But doctors say making it at home — something demonstrated in viral TikTok videos — can be dangerous.\n\nIt's a colorful"
         }
       ],
       "history-stories-demo": [
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "71 of the most stupid things Donald Trump has ever said - Indy100",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjNWY1otUjdiLTByRWk4Q0dYcTBIYU9QQjBDTlI1dmFNUUFWOVk3NDBNbEhKTXd1NVB3UVA0cF9fZGhoOTh0QTd0RTl6b3dXbGl4SHFuTU50ZC1WbHpNRk1YUU1iQ0swQUkyWGNvQUhUaS1zTmM4OW1LM09iNlA4Zko1Njd2Tlc2QWhiWk9yZ3g?oc=5",
+          "metric": "Tue, 15 Dec 2026 08:00:00 GMT",
+          "snippet": "71 of the most stupid things Donald Trump has ever said&nbsp;&nbsp;Indy100"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5",
+          "metric": "Wed, 22 Jul 2026 07:00:00 GMT",
+          "snippet": "The Bizarre True Story Behind 'A Toxic Love Story'&nbsp;&nbsp;Time Magazine"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "78 Bizarre And Fascinating History Facts That Might Change Your Perspective Of The Past (New Pics) - Bored Panda",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11bkRrV1hEeUI3T1BhX1VPd3NFUmF1S2g1MUhVVlVzWnJTR0FmX1Y0MzRzYWdVZ1dXYTVOY3VXcUF4MTl3b1B5bXNyTmVqcV9XYkdkalp5NV9aOE1QVVB3cUl0ZlBvV29QYUpkWHdIMA?oc=5",
+          "metric": "Sun, 18 Oct 2026 07:00:00 GMT",
+          "snippet": "78 Bizarre And Fascinating History Facts That Might Change Your Perspective Of The Past (New Pics)&nbsp;&nbsp;Bored Panda"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The Bizarre True Story Behind Netflix’s ‘The Trials Of Karen Read’—Where Is She Now? - Forbes",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc19VVlN3ZW1ORi1PWjFfYkZGWEtIcGctU2tfdjVabVhJVjNlUmx1Z1dnT0ZLN1RoUmtDREdjWVFwYWVlV0UxR29ULUxWOFZMTmctWlIxeENveXhKZXI2ME5SU0puTnB2QXNjQXpnU28xVVdVU3VqUDl2WFNmNG5VNGN3TjBlY1c1R0xkMkt6X1liM1hvLS1NSzJGQWNCbXJ4NEN4bGxPVy1vWml5TFoxSHpzbURtcWo1SEV6WXo1NDI3eU1Dc1ZnMUx0SXZWOGZt?oc=5",
+          "metric": "Wed, 25 Nov 2026 08:00:00 GMT",
+          "snippet": "The Bizarre True Story Behind Netflix’s ‘The Trials Of Karen Read’—Where Is She Now?&nbsp;&nbsp;Forbes"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The leader of the cult I grew up in (Bill Gothard) has died. If you read mine and Derick’s book, “Counting the Cost,” or my sister’s @jingervuolo book, “Becoming Free Indeed,” you know how much his teachings were interwoven into the fabric of our upbringing. - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53c3R5b0Q3cUxPWjN4cW96cUQzSHk0TFBLN3JOc2tkbjh3Z3FObGY4aHNGcG5vU2ZidTRoTEw1Q3R1N3d2Qk80QkRnUWNrVUhVRS1rZzdB?oc=5",
+          "metric": "Thu, 17 Dec 2026 07:29:36 GMT",
+          "snippet": "The leader of the cult I grew up in (Bill Gothard) has died. If you read mine and Derick’s book, “Counting the Cost,” or my sister’s @jingervuolo book, “Becoming Free Indeed,” you know how much his teachings were interwo"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Boy Scouts went missing in this Utah canyon - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwZ2dUZTlUY0hEdjlYOTYzTE1FMXBUQjlsY2luNTlMVGx2OXRkMXMtSWY0WC1yckFIMjVwSFM2WUMydS1lNGhwa2tUVnJkTVhsdmhhM0FB?oc=5",
+          "metric": "Wed, 16 Dec 2026 19:00:23 GMT",
+          "snippet": "Boy Scouts went missing in this Utah canyon&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "A History of Chuck E. Cheese: Last Squeak Tonight with John Oliver (Web Exclusive) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ubjZkaGtlR21DSnJlLXczbFJYZU04RkNnUXg2bFNIZTlTVHdxRXVrQ2t4VncxNm5TaTZ3SXkyQUpXZXlrWWFEcEhsNUtqRWlVS0pHWkxn?oc=5",
+          "metric": "Mon, 05 Feb 2024 04:00:01 GMT",
+          "snippet": "A History of Chuck E. Cheese: Last Squeak Tonight with John Oliver (Web Exclusive)&nbsp;&nbsp;YouTube"
+        },
         {
           "source": "Reddit (Search) r/history",
           "platform": "Reddit",
@@ -658,86 +714,6 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Uncle Sam Won't Spill the UAP Secret. His Rivals Might. - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtOGh5MmhJQWhYcFpkNlozRDNJY1RUZ2lRR1ZncmNfeER2OEtpNmJZLXhZcDk1WDdYdC1YX0NSN25XVktILVphM2VoejhFNmREQUotaExn?oc=5",
-          "metric": "Fri, 04 Dec 2026 22:00:06 GMT",
-          "snippet": "Uncle Sam Won't Spill the UAP Secret. His Rivals Might.&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Female Quotient - TikTok",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBdGRGQm5yVXZXMnA3ZllKYzYtaEV5XzBQeUZyT2NKZW42MEJhQkNId0Jsa3ZRN0M4OVR6YUE1c3RmYUFFanVWSWZaeEhiZlY4aU1JUHI4NlZORmZYWFUzVEZDNHBYdVRfQ2VqM21yS3JlQQ?oc=5",
-          "metric": "Tue, 15 Dec 2026 14:00:00 GMT",
-          "snippet": "Female Quotient&nbsp;&nbsp;TikTok"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "🚨 𝑹𝑬𝑽𝑬𝑨𝑳𝑬𝑫: 𝐑𝐄𝐀𝐋 𝐌𝐀𝐃𝐑𝐈𝐃 𝐅𝐋𝐘 𝐓𝐎 𝐂𝐇𝐈𝐍𝐀 𝐓𝐎 𝐂𝐋𝐀𝐑𝐈𝐅𝐘 𝐌𝐁𝐀𝐏𝐏𝐄 𝐂𝐀𝐒𝐄 — 𝐀𝐅𝐓𝐄𝐑 𝐌𝐄𝐌𝐄 𝐒𝐓𝐎𝐑𝐘 ✈️🇨🇳 Marca announce Real Madrid consider diplomatic crisis now 𝗦𝗢𝗥𝗧𝗘𝗗 with China after controversy due to Kylian Mbappe’s comments in - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YMVBsNnpCVUVOU3F6NEJNOVoyQnJnd2pzSE8td2xreUVqazZ0QUhOSng2X3RzWGFxX3VONEF6QmJ3VFp0aEd0V1ROR0lOT0tkNkE?oc=5",
-          "metric": "Wed, 16 Dec 2026 12:23:40 GMT",
-          "snippet": "🚨 𝑹𝑬𝑽𝑬𝑨𝑳𝑬𝑫: 𝐑𝐄𝐀𝐋 𝐌𝐀𝐃𝐑𝐈𝐃 𝐅𝐋𝐘 𝐓𝐎 𝐂𝐇𝐈𝐍𝐀 𝐓𝐎 𝐂𝐋𝐀𝐑𝐈𝐅𝐘 𝐌𝐁𝐀𝐏𝐏𝐄 𝐂𝐀𝐒𝐄 — 𝐀𝐅𝐓𝐄𝐑 𝐌𝐄𝐌𝐄 𝐒𝐓𝐎𝐑𝐘 ✈️🇨🇳 Marca announce Real Madrid consider diplomatic crisis now 𝗦𝗢𝗥𝗧𝗘𝗗 with China after controversy due to Kylian Mbappe’s comments in&nbsp;&n"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5",
-          "metric": "Wed, 22 Jul 2026 07:00:00 GMT",
-          "snippet": "The Bizarre True Story Behind 'A Toxic Love Story'&nbsp;&nbsp;Time Magazine"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5",
-          "metric": "Fri, 09 Oct 2026 07:00:00 GMT",
-          "snippet": "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’&nbsp;&nbsp;Taste of Country"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Bizarre True Story of the Beach Boys’ Connection to Charles Manson - Mental Floss",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDJmR3NraHNoZWdoVXE1QXJfTm83SDM2T1U3azJMNzM3M0lpZGNPem54c3NJdG5TVHJQV3JLaFZfLWdkak95ZWJGenFhOThqREFhLTlTUzdTeXNmZlcyQTU0XzhENFJLUGdKYTVHNmJQbEI0N1RkV0o0eEdiT3QwYXVJaDNoT00?oc=5",
-          "metric": "Thu, 13 Aug 2026 07:00:00 GMT",
-          "snippet": "The Bizarre True Story of the Beach Boys’ Connection to Charles Manson&nbsp;&nbsp;Mental Floss"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "This Boy Has Baffled The Science Community. Did He Really Reincarnate To Solve His Own Murder? - All That's Interesting",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XampHNHZMVXZoc3RaNXd0YXVla2doOUYzR2RNZ2MweVhRSlpnb3hTV0JEQ1JuZGVnT214MjVETzluYmVlNG90eWZpSHFiMlBLZU1XV0Mxa0lpRUR5bklpMHpxX2tNNWs?oc=5",
-          "metric": "Fri, 24 Jul 2026 07:00:00 GMT",
-          "snippet": "This Boy Has Baffled The Science Community. Did He Really Reincarnate To Solve His Own Murder?&nbsp;&nbsp;All That's Interesting"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The myth of Icarus and Daedalus - Amy Adkins - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LR3VjRldhbVliWlJ6SUhBOXB0aThxN0oybzRzUjZfRXo4R0ZnNkE0NXZ3VTZRZXVMdzFvZ2plTm9HSmVzOGhUeFlJbW5BNWZzOFBEbU5n?oc=5",
-          "metric": "Mon, 13 Mar 2017 15:01:14 GMT",
-          "snippet": "The myth of Icarus and Daedalus - Amy Adkins&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Minor doesn’t mean boring! Read more about these little-known gods on the blog. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTHFKWW5fckN0bC1nbS1hVUhMbXZYaXFjYTlZajBvTU9MTU5MSGc5OWpMVGhvUGdFbUxnLUN0QUtEczBUajVhd1V0bXRhMnhBNm9BakNZaGF3Q1FFS1lldmYxTV9Hci1pV1MyNWppcGR4UEoyaUtfOXVSWTUtTE1QVW5EaEhtQVdQTGlpdkVma2FyYkUyZWhPa3JKTUhQWmJxbmNEYTZKVFJadm5CWXF1UFRjSUNQdVRTLVBJQ042N2J3UHJXWFNoWjJVU2lza2YxUnNN?oc=5",
-          "metric": "Fri, 07 Apr 2023 07:00:00 GMT",
-          "snippet": "Minor doesn’t mean boring! Read more about these little-known gods on the blog.&nbsp;&nbsp;Facebook"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "National Geographic Books. . 🎶The greatest stories in history were told in Greek mythology…🎶\n\nBeyond illuminating mysteries of the unknown, Greek myths serve as moral guides, teaching kids the power of making good choices.\n\nUncover the epic tales that have captivated audiences for over 3,000 years: https://amzn.to/4dvGMfd - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPREZsMDU4WHlQV2piYjlWUVVXWFB1TFZOYmVWRkpwSDh1YnpDSG8xOTRYbWRDbGFYU1VtQ3ZqcnV6UGNYQkRpU2JkdTRZeE14aFNCY09YZkFaNW1HckRkWUp6aG5neDNfN09WZEs5TEo2NWpwLWJpbi0wN3BHUHVPSg?oc=5",
-          "metric": "Fri, 30 Aug 2024 07:00:00 GMT",
-          "snippet": "National Geographic Books. . 🎶The greatest stories in history were told in Greek mythology…🎶\n\nBeyond illuminating mysteries of the unknown, Greek myths serve as moral guides, teaching kids the power of making good choice"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
           "title": "The Greek Myths and Heroes That Inspired All 5 'Percy Jackson and the Olympians' Books - Mental Floss",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVEVmWmgxSDlHN2ZrYlFVVGFPZzJDM2plLVJsVzc0YUluNEc0UmZxZEFzXzhXR0pDWnI3VUlKd3FVdXZ2Qi16MHNVWl9Rc1FoQUNUQ2NsQ1BMQ1pWN0kzV1RCVDJGRXpINkV5ck5oUXZyWmVBR29ad3JVV3gtc1NBSUNBNGN6MVd4ZFFxRm0xZG1VWXZWdmh1VlVuVXo?oc=5",
           "metric": "Thu, 19 Nov 2026 08:00:00 GMT",
@@ -754,10 +730,34 @@
         {
           "source": "Google News",
           "platform": "Web/News",
+          "title": "Finding gods and goddesses in Japan’s myth-filled Miyazaki Prefecture - National Geographic",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWmVVOGZMeGM3V0RIc3R4akNZQzh2Z1hhRWZiUTdZYlVfeGlCaWtTdHVrN19PSDN2Vi1uQngxclB0Tjk3MlBLREZRbnh4c2dWUEpPbFlUTkpkWlZqUnZlNHVrYWNQMmgxUTJOOTZJZUYzampXRlFBdHFMX2xkckhJRkRB?oc=5",
+          "metric": "Fri, 26 Jun 2026 07:00:00 GMT",
+          "snippet": "Finding gods and goddesses in Japan’s myth-filled Miyazaki Prefecture&nbsp;&nbsp;National Geographic"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
           "title": "The 10 Greatest Historical Books That You Haven't Read - Collider",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FVHkweTNYNlpFMTd1c0J5a0tvbTMxLTZhb1BCd3hYWHlNMzlCNHFHcW1QNHh2ZlFUZmQtMnFyYUxua1M0eDFxNVVRTlRVb3NYZ0ZRNlcyVDV0NGpGZkFiOFBrYjVMbFZJdHhta3NR?oc=5",
           "metric": "Sun, 04 Oct 2026 07:00:00 GMT",
           "snippet": "The 10 Greatest Historical Books That You Haven't Read&nbsp;&nbsp;Collider"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The myth of Pandora’s box - Iseult Gillespie - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tUDM1M0Ywd2N6V3ZsakE0OHJaRFhaSzVwSHhNamgxN1NRLWxhMk5WbE1yREVJc2hCWWZ5U3dnUjA4RlNLdUpGVkZOdTRrQktSRXNfLWZn?oc=5",
+          "metric": "Tue, 15 Jan 2019 15:59:37 GMT",
+          "snippet": "The myth of Pandora’s box - Iseult Gillespie&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Minor doesn’t mean boring! Read more about these little-known gods on the blog. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTHFKWW5fckN0bC1nbS1hVUhMbXZYaXFjYTlZajBvTU9MTU5MSGc5OWpMVGhvUGdFbUxnLUN0QUtEczBUajVhd1V0bXRhMnhBNm9BakNZaGF3Q1FFS1lldmYxTV9Hci1pV1MyNWppcGR4UEoyaUtfOXVSWTUtTE1QVW5EaEhtQVdQTGlpdkVma2FyYkUyZWhPa3JKTUhQWmJxbmNEYTZKVFJadm5CWXF1UFRjSUNQdVRTLVBJQ042N2J3UHJXWFNoWjJVU2lza2YxUnNN?oc=5",
+          "metric": "Fri, 07 Apr 2023 07:00:00 GMT",
+          "snippet": "Minor doesn’t mean boring! Read more about these little-known gods on the blog.&nbsp;&nbsp;Facebook"
         }
       ]
     },
@@ -776,13 +776,13 @@
         "aesthetic dinner recipes",
         "cozy cooking tiktok",
         "satisfying cake eating asmr",
-        "satisfying asmr cake",
-        "satisfying food videos desserts"
+        "satisfying dessert asmr",
+        "satisfying cake asmr"
       ],
       "history-stories-demo": [
         "nobody knows real story",
-        "nobody know my story",
         "nobody knows the truth",
+        "nobody know my story",
         "ancient myths and legends"
       ]
     }
@@ -1065,7 +1065,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+          "why_it_hits": "Inspired by Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1080,8 +1080,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
-            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
+            "Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
+            "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlBQRmVqblZheFh5V1dqaHRRQk5oQklnb0psT1d2WEdHNHZCTm9VUEx5YUZfSjZRZGliWTZ2WjRxRUxSMEJXRnF0MUdURmoxYzQwVTdhOHJVRFBieGhwMWpsUXRmbzR0ZjBZOTBGUnNNMmFfZTJ5TTZZOTJrUHhjUEc1eFVFN1ZVQ0liVU9wXy1RQQ?oc=5"
           ]
         },
         {
@@ -1089,7 +1089,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+          "why_it_hits": "Inspired by Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1104,8 +1104,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
-            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
+            "Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
+            "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlBQRmVqblZheFh5V1dqaHRRQk5oQklnb0psT1d2WEdHNHZCTm9VUEx5YUZfSjZRZGliWTZ2WjRxRUxSMEJXRnF0MUdURmoxYzQwVTdhOHJVRFBieGhwMWpsUXRmbzR0ZjBZOTBGUnNNMmFfZTJ5TTZZOTJrUHhjUEc1eFVFN1ZVQ0liVU9wXy1RQQ?oc=5"
           ]
         },
         {
@@ -1113,7 +1113,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+          "why_it_hits": "Inspired by Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1128,8 +1128,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
-            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
+            "Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
+            "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlBQRmVqblZheFh5V1dqaHRRQk5oQklnb0psT1d2WEdHNHZCTm9VUEx5YUZfSjZRZGliWTZ2WjRxRUxSMEJXRnF0MUdURmoxYzQwVTdhOHJVRFBieGhwMWpsUXRmbzR0ZjBZOTBGUnNNMmFfZTJ5TTZZOTJrUHhjUEc1eFVFN1ZVQ0liVU9wXy1RQQ?oc=5"
           ]
         },
         {
@@ -1137,7 +1137,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+          "why_it_hits": "Inspired by Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1152,8 +1152,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
-            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
+            "Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
+            "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlBQRmVqblZheFh5V1dqaHRRQk5oQklnb0psT1d2WEdHNHZCTm9VUEx5YUZfSjZRZGliWTZ2WjRxRUxSMEJXRnF0MUdURmoxYzQwVTdhOHJVRFBieGhwMWpsUXRmbzR0ZjBZOTBGUnNNMmFfZTJ5TTZZOTJrUHhjUEc1eFVFN1ZVQ0liVU9wXy1RQQ?oc=5"
           ]
         },
         {
@@ -1161,7 +1161,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+          "why_it_hits": "Inspired by Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1176,8 +1176,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
-            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
+            "Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
+            "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlBQRmVqblZheFh5V1dqaHRRQk5oQklnb0psT1d2WEdHNHZCTm9VUEx5YUZfSjZRZGliWTZ2WjRxRUxSMEJXRnF0MUdURmoxYzQwVTdhOHJVRFBieGhwMWpsUXRmbzR0ZjBZOTBGUnNNMmFfZTJ5TTZZOTJrUHhjUEc1eFVFN1ZVQ0liVU9wXy1RQQ?oc=5"
           ]
         },
         {
@@ -1185,7 +1185,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+          "why_it_hits": "Inspired by Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1200,8 +1200,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
-            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
+            "Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
+            "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlBQRmVqblZheFh5V1dqaHRRQk5oQklnb0psT1d2WEdHNHZCTm9VUEx5YUZfSjZRZGliWTZ2WjRxRUxSMEJXRnF0MUdURmoxYzQwVTdhOHJVRFBieGhwMWpsUXRmbzR0ZjBZOTBGUnNNMmFfZTJ5TTZZOTJrUHhjUEc1eFVFN1ZVQ0liVU9wXy1RQQ?oc=5"
           ]
         },
         {
@@ -1209,7 +1209,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+          "why_it_hits": "Inspired by Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1224,8 +1224,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
-            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
+            "Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
+            "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlBQRmVqblZheFh5V1dqaHRRQk5oQklnb0psT1d2WEdHNHZCTm9VUEx5YUZfSjZRZGliWTZ2WjRxRUxSMEJXRnF0MUdURmoxYzQwVTdhOHJVRFBieGhwMWpsUXRmbzR0ZjBZOTBGUnNNMmFfZTJ5TTZZOTJrUHhjUEc1eFVFN1ZVQ0liVU9wXy1RQQ?oc=5"
           ]
         },
         {
@@ -1233,7 +1233,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+          "why_it_hits": "Inspired by Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1248,8 +1248,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
-            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
+            "Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
+            "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlBQRmVqblZheFh5V1dqaHRRQk5oQklnb0psT1d2WEdHNHZCTm9VUEx5YUZfSjZRZGliWTZ2WjRxRUxSMEJXRnF0MUdURmoxYzQwVTdhOHJVRFBieGhwMWpsUXRmbzR0ZjBZOTBGUnNNMmFfZTJ5TTZZOTJrUHhjUEc1eFVFN1ZVQ0liVU9wXy1RQQ?oc=5"
           ]
         },
         {
@@ -1257,7 +1257,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+          "why_it_hits": "Inspired by Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1272,8 +1272,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
-            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
+            "Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
+            "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlBQRmVqblZheFh5V1dqaHRRQk5oQklnb0psT1d2WEdHNHZCTm9VUEx5YUZfSjZRZGliWTZ2WjRxRUxSMEJXRnF0MUdURmoxYzQwVTdhOHJVRFBieGhwMWpsUXRmbzR0ZjBZOTBGUnNNMmFfZTJ5TTZZOTJrUHhjUEc1eFVFN1ZVQ0liVU9wXy1RQQ?oc=5"
           ]
         },
         {
@@ -1281,7 +1281,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
+          "why_it_hits": "Inspired by Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1296,8 +1296,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Ultimate List of Best Fall Recipes for the Cozy Days Ahead - The Pioneer Woman",
-            "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTY0Z21WN2tVd2RYOFhHQjFoNXVoSUlMbG9zM0p5WlZjYm1fMTEyTGJTN1U3SVNLbW5WZTM0Mng5dWtfaXpZXzJ1UkFSV2YybkdmRnc4emtpdkdXM3R5NmNtNTR1QUs5N1pPOUdpa2tSeUJ4d1pBLW9ua2FCYU1PS204MmcxRERSM2FPOTdB?oc=5"
+            "Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
+            "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlBQRmVqblZheFh5V1dqaHRRQk5oQklnb0psT1d2WEdHNHZCTm9VUEx5YUZfSjZRZGliWTZ2WjRxRUxSMEJXRnF0MUdURmoxYzQwVTdhOHJVRFBieGhwMWpsUXRmbzR0ZjBZOTBGUnNNMmFfZTJ5TTZZOTJrUHhjUEc1eFVFN1ZVQ0liVU9wXy1RQQ?oc=5"
           ]
         }
       ]
@@ -1321,7 +1321,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+          "why_it_hits": "Inspired by 71 of the most stupid things Donald Trump has ever said - Indy100",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1336,8 +1336,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
+            "71 of the most stupid things Donald Trump has ever said - Indy100",
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjNWY1otUjdiLTByRWk4Q0dYcTBIYU9QQjBDTlI1dmFNUUFWOVk3NDBNbEhKTXd1NVB3UVA0cF9fZGhoOTh0QTd0RTl6b3dXbGl4SHFuTU50ZC1WbHpNRk1YUU1iQ0swQUkyWGNvQUhUaS1zTmM4OW1LM09iNlA4Zko1Njd2Tlc2QWhiWk9yZ3g?oc=5"
           ]
         },
         {
@@ -1345,7 +1345,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+          "why_it_hits": "Inspired by 71 of the most stupid things Donald Trump has ever said - Indy100",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1360,8 +1360,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
+            "71 of the most stupid things Donald Trump has ever said - Indy100",
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjNWY1otUjdiLTByRWk4Q0dYcTBIYU9QQjBDTlI1dmFNUUFWOVk3NDBNbEhKTXd1NVB3UVA0cF9fZGhoOTh0QTd0RTl6b3dXbGl4SHFuTU50ZC1WbHpNRk1YUU1iQ0swQUkyWGNvQUhUaS1zTmM4OW1LM09iNlA4Zko1Njd2Tlc2QWhiWk9yZ3g?oc=5"
           ]
         },
         {
@@ -1369,7 +1369,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+          "why_it_hits": "Inspired by 71 of the most stupid things Donald Trump has ever said - Indy100",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1384,8 +1384,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
+            "71 of the most stupid things Donald Trump has ever said - Indy100",
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjNWY1otUjdiLTByRWk4Q0dYcTBIYU9QQjBDTlI1dmFNUUFWOVk3NDBNbEhKTXd1NVB3UVA0cF9fZGhoOTh0QTd0RTl6b3dXbGl4SHFuTU50ZC1WbHpNRk1YUU1iQ0swQUkyWGNvQUhUaS1zTmM4OW1LM09iNlA4Zko1Njd2Tlc2QWhiWk9yZ3g?oc=5"
           ]
         },
         {
@@ -1393,7 +1393,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+          "why_it_hits": "Inspired by 71 of the most stupid things Donald Trump has ever said - Indy100",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1408,8 +1408,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
+            "71 of the most stupid things Donald Trump has ever said - Indy100",
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjNWY1otUjdiLTByRWk4Q0dYcTBIYU9QQjBDTlI1dmFNUUFWOVk3NDBNbEhKTXd1NVB3UVA0cF9fZGhoOTh0QTd0RTl6b3dXbGl4SHFuTU50ZC1WbHpNRk1YUU1iQ0swQUkyWGNvQUhUaS1zTmM4OW1LM09iNlA4Zko1Njd2Tlc2QWhiWk9yZ3g?oc=5"
           ]
         },
         {
@@ -1417,7 +1417,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+          "why_it_hits": "Inspired by 71 of the most stupid things Donald Trump has ever said - Indy100",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1432,8 +1432,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
+            "71 of the most stupid things Donald Trump has ever said - Indy100",
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjNWY1otUjdiLTByRWk4Q0dYcTBIYU9QQjBDTlI1dmFNUUFWOVk3NDBNbEhKTXd1NVB3UVA0cF9fZGhoOTh0QTd0RTl6b3dXbGl4SHFuTU50ZC1WbHpNRk1YUU1iQ0swQUkyWGNvQUhUaS1zTmM4OW1LM09iNlA4Zko1Njd2Tlc2QWhiWk9yZ3g?oc=5"
           ]
         },
         {
@@ -1441,7 +1441,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+          "why_it_hits": "Inspired by 71 of the most stupid things Donald Trump has ever said - Indy100",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1456,8 +1456,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
+            "71 of the most stupid things Donald Trump has ever said - Indy100",
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjNWY1otUjdiLTByRWk4Q0dYcTBIYU9QQjBDTlI1dmFNUUFWOVk3NDBNbEhKTXd1NVB3UVA0cF9fZGhoOTh0QTd0RTl6b3dXbGl4SHFuTU50ZC1WbHpNRk1YUU1iQ0swQUkyWGNvQUhUaS1zTmM4OW1LM09iNlA4Zko1Njd2Tlc2QWhiWk9yZ3g?oc=5"
           ]
         },
         {
@@ -1465,7 +1465,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+          "why_it_hits": "Inspired by 71 of the most stupid things Donald Trump has ever said - Indy100",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1480,8 +1480,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
+            "71 of the most stupid things Donald Trump has ever said - Indy100",
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjNWY1otUjdiLTByRWk4Q0dYcTBIYU9QQjBDTlI1dmFNUUFWOVk3NDBNbEhKTXd1NVB3UVA0cF9fZGhoOTh0QTd0RTl6b3dXbGl4SHFuTU50ZC1WbHpNRk1YUU1iQ0swQUkyWGNvQUhUaS1zTmM4OW1LM09iNlA4Zko1Njd2Tlc2QWhiWk9yZ3g?oc=5"
           ]
         },
         {
@@ -1489,7 +1489,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+          "why_it_hits": "Inspired by 71 of the most stupid things Donald Trump has ever said - Indy100",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1504,8 +1504,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
+            "71 of the most stupid things Donald Trump has ever said - Indy100",
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjNWY1otUjdiLTByRWk4Q0dYcTBIYU9QQjBDTlI1dmFNUUFWOVk3NDBNbEhKTXd1NVB3UVA0cF9fZGhoOTh0QTd0RTl6b3dXbGl4SHFuTU50ZC1WbHpNRk1YUU1iQ0swQUkyWGNvQUhUaS1zTmM4OW1LM09iNlA4Zko1Njd2Tlc2QWhiWk9yZ3g?oc=5"
           ]
         },
         {
@@ -1513,7 +1513,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+          "why_it_hits": "Inspired by 71 of the most stupid things Donald Trump has ever said - Indy100",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1528,8 +1528,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
+            "71 of the most stupid things Donald Trump has ever said - Indy100",
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjNWY1otUjdiLTByRWk4Q0dYcTBIYU9QQjBDTlI1dmFNUUFWOVk3NDBNbEhKTXd1NVB3UVA0cF9fZGhoOTh0QTd0RTl6b3dXbGl4SHFuTU50ZC1WbHpNRk1YUU1iQ0swQUkyWGNvQUhUaS1zTmM4OW1LM09iNlA4Zko1Njd2Tlc2QWhiWk9yZ3g?oc=5"
           ]
         },
         {
@@ -1537,7 +1537,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
+          "why_it_hits": "Inspired by 71 of the most stupid things Donald Trump has ever said - Indy100",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1552,8 +1552,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5"
+            "71 of the most stupid things Donald Trump has ever said - Indy100",
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjNWY1otUjdiLTByRWk4Q0dYcTBIYU9QQjBDTlI1dmFNUUFWOVk3NDBNbEhKTXd1NVB3UVA0cF9fZGhoOTh0QTd0RTl6b3dXbGl4SHFuTU50ZC1WbHpNRk1YUU1iQ0swQUkyWGNvQUhUaS1zTmM4OW1LM09iNlA4Zko1Njd2Tlc2QWhiWk9yZ3g?oc=5"
           ]
         }
       ]
