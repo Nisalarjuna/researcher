@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T07:26:15.969515+00:00",
+  "generated_at": "2026-12-19T07:08:00.609573+00:00",
   "engine": "Offline Demo (Add free Gemini/Meta/Groq key in Settings for fresh AI ideas)",
   "research": {
-    "researched_at": "2026-12-18T07:26:15.967457+00:00",
+    "researched_at": "2026-12-19T07:08:00.605437+00:00",
     "sources_active": {
       "google_trends": true,
       "google_news": true,
@@ -16,17 +16,144 @@
     },
     "global_signals": [
       {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "chris hemsworth",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "500+",
-        "snippet": "Breakout search trend (500+)"
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Avengers: Doomsday",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+        "metric": "1,372,452 views/day",
+        "score_num": 1372452,
+        "snippet": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is th"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Dune: Part Three",
+        "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+        "metric": "294,002 views/day",
+        "score_num": 294002,
+        "snippet": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (202"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Avengers: Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
+        "metric": "262,411 views/day",
+        "score_num": 262411,
+        "snippet": "Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is inte"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Killing of JonBenét Ramsey",
+        "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+        "metric": "182,134 views/day",
+        "score_num": 182134,
+        "snippet": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported m"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Deaths in 2026",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+        "metric": "137,205 views/day",
+        "score_num": 137205,
+        "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Harvest now, decrypt later",
+        "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later",
+        "metric": "126,206 views/day",
+        "score_num": 126206,
+        "snippet": "In cryptography, harvest now, decrypt later (HNDL) is a surveillance strategy that relies on the acquisition and long-term storage of currently unreadable encrypted data awaiting possible breakthroughs in decryption tech"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Jeff Bezos",
+        "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+        "metric": "118,402 views/day",
+        "score_num": 118402,
+        "snippet": "Jeffrey Preston Bezos is an American businessman, and the founder, executive chairman, and former president and CEO of Amazon, the world's largest e-commerce and cloud computing company. According to the Bloomberg Billio"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Luigi Mangione",
+        "url": "https://en.wikipedia.org/wiki/Luigi_Mangione",
+        "metric": "115,920 views/day",
+        "score_num": 115920,
+        "snippet": "Luigi Nicholas Mangione is an American convicted murderer who shot and killed Brian Thompson, the CEO of UnitedHealthcare, in 2024."
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "List of Marvel Cinematic Universe films",
+        "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+        "metric": "108,447 views/day",
+        "score_num": 108447,
+        "snippet": "The Marvel Cinematic Universe (MCU) centers on American superhero films produced by Marvel Studios, based on characters from Marvel Comics publications. The MCU is the shared universe in which all of the films are set. M"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Anna's Archive",
+        "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
+        "metric": "106,505 views/day",
+        "score_num": 106505,
+        "snippet": "Anna's Archive was an open-source search engine for shadow libraries that was launched by the pseudonymous Anna, shortly after law enforcement efforts to shut down Z-Library in 2022. The site aggregated records from Z-Li"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "TamilRockers",
+        "url": "https://en.wikipedia.org/wiki/TamilRockers",
+        "metric": "98,131 views/day",
+        "score_num": 98131,
+        "snippet": "TamilRockers is a torrent website based in India which facilitates unauthorized distribution of copyrighted material, including television shows, movies, music and videos. The site allows visitors to search for and downl"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Ah Meng",
+        "url": "https://en.wikipedia.org/wiki/Ah_Meng",
+        "metric": "97,362 views/day",
+        "score_num": 97362,
+        "snippet": "Ah Meng was a female Sumatran orangutan and a tourism icon of Singapore. Ah Meng was originally from Indonesia and was kept illegally in Singapore as a domestic pet before being recovered by a veterinarian in 1971. She w"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Howard Lutnick",
+        "url": "https://en.wikipedia.org/wiki/Howard_Lutnick",
+        "metric": "86,841 views/day",
+        "score_num": 86841,
+        "snippet": "Howard William Lutnick is an American businessman and government official who has, since 2025, served as the 41st United States secretary of commerce."
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Ramayana (2026 film)",
+        "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+        "metric": "82,770 views/day",
+        "score_num": 82770,
+        "snippet": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "2027 PDC World Darts Championship",
+        "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+        "metric": "82,442 views/day",
+        "score_num": 82442,
+        "snippet": "The 2027 PDC World Darts Championship is an ongoing professional darts tournament that is taking place from 11 December 2026 to 3 January 2027 at Alexandra Palace in London, England. The 34th World Darts Championship org"
       },
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "michael b jordan",
+        "title": "kit connor",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "200+",
         "snippet": "Breakout search trend (200+)"
@@ -34,15 +161,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "rivals",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "trump approval rating",
+        "title": "stark solutions doomsday",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "500+",
         "snippet": "Breakout search trend (500+)"
@@ -50,7 +169,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "peter thiel",
+        "title": "jump festa 2027",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "100+",
         "snippet": "Breakout search trend (100+)"
@@ -58,7 +177,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "荣梓杉",
+        "title": "patrick stewart",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "1000+",
         "snippet": "Breakout search trend (1000+)"
@@ -66,26 +185,10 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "skydive chatgpt price",
+        "title": "avengers secret wars release date",
         "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "200+",
-        "snippet": "Breakout search trend (200+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "why does doom look like tony stark",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "200+",
-        "snippet": "Breakout search trend (200+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "azerbaijan",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
+        "metric": "1000+",
+        "snippet": "Breakout search trend (1000+)"
       },
       {
         "source": "Google Trends",
@@ -96,229 +199,126 @@
         "snippet": "Breakout search trend (100+)"
       },
       {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Avengers: Doomsday",
-        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-        "metric": "1,370,914 views/day",
-        "score_num": 1370914,
-        "snippet": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is th"
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "jake gyllenhaal",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
       },
       {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Avengers: Secret Wars",
-        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
-        "metric": "231,356 views/day",
-        "score_num": 231356,
-        "snippet": "Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is inte"
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "cillian murphy",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
       },
       {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Anna's Archive",
-        "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
-        "metric": "229,018 views/day",
-        "score_num": 229018,
-        "snippet": "Anna's Archive was an open-source search engine for shadow libraries that was launched by the pseudonymous Anna, shortly after law enforcement efforts to shut down Z-Library in 2022. The site aggregated records from Z-Li"
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "upcoming marvel movies",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "500+",
+        "snippet": "Breakout search trend (500+)"
       },
       {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Killing of JonBenét Ramsey",
-        "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-        "metric": "199,747 views/day",
-        "score_num": 199747,
-        "snippet": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported m"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Dune: Part Three",
-        "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-        "metric": "199,139 views/day",
-        "score_num": 199139,
-        "snippet": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (202"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Ah Meng",
-        "url": "https://en.wikipedia.org/wiki/Ah_Meng",
-        "metric": "171,958 views/day",
-        "score_num": 171958,
-        "snippet": "Ah Meng was a female Sumatran orangutan and a tourism icon of Singapore. Ah Meng was originally from Indonesia and was kept illegally in Singapore as a domestic pet before being recovered by a veterinarian in 1971. She w"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Howard Lutnick",
-        "url": "https://en.wikipedia.org/wiki/Howard_Lutnick",
-        "metric": "153,606 views/day",
-        "score_num": 153606,
-        "snippet": "Howard William Lutnick is an American businessman and government official who has, since 2025, served as the 41st United States secretary of commerce."
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Deaths in 2026",
-        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-        "metric": "138,255 views/day",
-        "score_num": 138255,
-        "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Library Genesis",
-        "url": "https://en.wikipedia.org/wiki/Library_Genesis",
-        "metric": "116,417 views/day",
-        "score_num": 116417,
-        "snippet": "Library Genesis is a shadow library project for file-sharing access to scholarly journal articles, academic and general-interest books, images, comics, audiobooks, and magazines. The site enables free access to works tha"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Harvest now, decrypt later",
-        "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later",
-        "metric": "110,187 views/day",
-        "score_num": 110187,
-        "snippet": "In cryptography, harvest now, decrypt later (HNDL) is a surveillance strategy that relies on the acquisition and long-term storage of currently unreadable encrypted data awaiting possible breakthroughs in decryption tech"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "List of Marvel Cinematic Universe films",
-        "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-        "metric": "101,834 views/day",
-        "score_num": 101834,
-        "snippet": "The Marvel Cinematic Universe (MCU) centers on American superhero films produced by Marvel Studios, based on characters from Marvel Comics publications. The MCU is the shared universe in which all of the films are set. M"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Ramayana (2026 film)",
-        "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-        "metric": "99,511 views/day",
-        "score_num": 99511,
-        "snippet": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Jeff Bezos",
-        "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
-        "metric": "94,883 views/day",
-        "score_num": 94883,
-        "snippet": "Jeffrey Preston Bezos is an American businessman, and the founder, executive chairman, and former president and CEO of Amazon, the world's largest e-commerce and cloud computing company. According to the Bloomberg Billio"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Survivor 51",
-        "url": "https://en.wikipedia.org/wiki/Survivor_51",
-        "metric": "92,633 views/day",
-        "score_num": 92633,
-        "snippet": "Survivor 51 is the 51st season of the American competitive reality television series Survivor. It premiered on September 23, 2026 on CBS in the United States. It was the 19th consecutive season to be filmed in the Mamanu"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Sara Duterte",
-        "url": "https://en.wikipedia.org/wiki/Sara_Duterte",
-        "metric": "86,664 views/day",
-        "score_num": 86664,
-        "snippet": "Sara Zimmerman Duterte-Carpio, commonly known as Inday Sara, is a Filipino lawyer and former politician who served as the 15th vice president of the Philippines from 2022 until her removal from office in 2026. The daught"
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "christian bale",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "The Hacker News community in your city",
-        "url": "https://meet.hn",
-        "metric": "182 pts",
-        "score_num": 182,
-        "snippet": "HN discussion (47 comments)"
+        "title": "Expanding our safeguards on AI research",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "metric": "411 pts",
+        "score_num": 411,
+        "snippet": "HN discussion (393 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Mistral 5 Nano and Flash",
-        "url": "https://mistral.ai/news/mistral-5/",
-        "metric": "1241 pts",
-        "score_num": 1241,
-        "snippet": "HN discussion (329 comments)"
+        "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+        "url": "https://opendingo.com/research/2026-11-popular-websites",
+        "metric": "45 pts",
+        "score_num": 45,
+        "snippet": "HN discussion (10 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-        "url": "https://github.com/jonathanmuller/NoModem",
-        "metric": "59 pts",
-        "score_num": 59,
-        "snippet": "HN discussion (12 comments)"
+        "title": "Anna's Archive Torrent Swarm Triage",
+        "url": "https://project-elyx.github.io/ATor/",
+        "metric": "1037 pts",
+        "score_num": 1037,
+        "snippet": "HN discussion (301 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Bill C-22's passage is a generational mistake",
-        "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-        "metric": "1439 pts",
-        "score_num": 1439,
-        "snippet": "HN discussion (397 comments)"
+        "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+        "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+        "metric": "166 pts",
+        "score_num": 166,
+        "snippet": "HN discussion (89 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-        "url": "https://github.com/web-casa/divemakeup",
-        "metric": "41 pts",
-        "score_num": 41,
+        "title": "Muse Glimmer 1.5",
+        "url": "https://dev.meta.ai/models/muse-glimmer",
+        "metric": "467 pts",
+        "score_num": 467,
+        "snippet": "HN discussion (146 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Ask HN: How can one help improve open models?",
+        "url": "https://news.ycombinator.com/item?id=50960937",
+        "metric": "151 pts",
+        "score_num": 151,
+        "snippet": "HN discussion (43 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+        "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+        "metric": "239 pts",
+        "score_num": 239,
+        "snippet": "HN discussion (94 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "New versions of CockroachDB are going to be closed source",
+        "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+        "metric": "314 pts",
+        "score_num": 314,
+        "snippet": "HN discussion (196 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "1970s Houseplants",
+        "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+        "metric": "54 pts",
+        "score_num": 54,
         "snippet": "HN discussion (15 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Gmail \"Send as\" for third-party accounts is staying",
-        "url": "https://support.google.com/mail/answer/17101213?hl=en",
-        "metric": "240 pts",
-        "score_num": 240,
-        "snippet": "HN discussion (99 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Goodbye Electron: Native desktop and web on Rune",
-        "url": "https://opencode.ai/changelog/v2.6.0",
-        "metric": "899 pts",
-        "score_num": 899,
-        "snippet": "HN discussion (520 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Internet Friends",
-        "url": "https://xkcd.com/3338/",
-        "metric": "2526 pts",
-        "score_num": 2526,
-        "snippet": "HN discussion (525 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Keycloak authentication bypass/account takeover vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-        "metric": "345 pts",
-        "score_num": 345,
-        "snippet": "HN discussion (101 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "The Hacker News Field Sabotage Manual",
-        "url": "https://ajaychavda.com/blog/hacker-news-field-sabotage-manual",
-        "metric": "12 pts",
-        "score_num": 12,
-        "snippet": "HN discussion (2 comments)"
+        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+        "url": "https://github.com/V3sr/chonk.cpp",
+        "metric": "273 pts",
+        "score_num": 273,
+        "snippet": "HN discussion (86 comments)"
       }
     ],
     "page_signals": {
@@ -390,10 +390,10 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "James Quinn. James Quinn · A Gentle Sunlight (Orchestral). If you’re seeing this video, you’re probably a rare kind of person, because in 2026 not many people still listen to classical music. Thank you for staying 🙏🏻 my name is James Quinn and I’m a pianist and composer. \n.\nMusic: A Gentle Sunlight (Orchestral) by James Quinn\n.\n#classicalmusic #composer - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYnJKR2hrTnFPdnFWb3lfT2RoWHpZT0lpanhuaTZLU042SV9GOUJjSnZrRlViN19CV001OE1MMi1rX0JBak5qWFI1cW52UWdDTW5MSVdDU00xOWFVSWt2LW5vS1VLcEhWTUFPcXpZYXd4ellaXzJfNWFqRXBTeDkyclFYa1ZMaXk0ZkxNMzF5OWFfSEVPeTlldnVjLVZ2RHdvaGZnaVRNczFiTjNVMUptWVFxUGJqUHN5UHM0M1FfNHpEVHZBZXR4RzQ4X0FSZGNEZnZsdGNZUGdMS1ljUEE?oc=5",
-          "metric": "Wed, 16 Dec 2026 17:47:35 GMT",
-          "snippet": "James Quinn. James Quinn · A Gentle Sunlight (Orchestral). If you’re seeing this video, you’re probably a rare kind of person, because in 2026 not many people still listen to classical music. Thank you for staying 🙏🏻 my "
+          "title": "Gentle Stream Sounds | Relaxing Stream Sounds use for Relaxation, Sleep, insomnia - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBudWQ5d0pwMFdUX0hEcjVfOGdfY1VxU1RMRTFxdnl3RWlTMG45dEhDYUZDMkhfcDBOQldydkhfTWFBcEJrYVhzN292QXlyMWFWa2tESHZR?oc=5",
+          "metric": "Tue, 03 Oct 2017 02:30:01 GMT",
+          "snippet": "Gentle Stream Sounds | Relaxing Stream Sounds use for Relaxation, Sleep, insomnia&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
@@ -406,69 +406,77 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Misty Forest Mountain River Rapids | 4K White Noise Nature Sounds for Sleep and Relaxation - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzdV9BVDlTa1VwOGYwWGlGOU5Vb183Sl93b0h2S2ZFVFdXQWtZNmdlWlZJSl9ISjRiU0ZTOU93dnlPNDZ5XzNCcjlzUC1xUnU4dm9KNTRR?oc=5",
-          "metric": "Mon, 30 Sep 2024 13:45:47 GMT",
-          "snippet": "Misty Forest Mountain River Rapids | 4K White Noise Nature Sounds for Sleep and Relaxation&nbsp;&nbsp;YouTube"
+          "title": "2 Days Alone in a Snowstorm at -12°C | Extreme Winter Survival Camping – Only Fire! - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uTmhFYzRVT3hPUFZ6amtaQVZjdU9hMk1NUl9rODNOZkFfbF9kTGZOQ1VyY1p3aDBnRWgzNmlUR2t1N3ppVE5HbHVhbjg2STdCLVIwNEN3?oc=5",
+          "metric": "Thu, 17 Dec 2026 13:00:26 GMT",
+          "snippet": "2 Days Alone in a Snowstorm at -12°C | Extreme Winter Survival Camping – Only Fire!&nbsp;&nbsp;YouTube"
         },
         {
-          "source": "Reddit (Search) r/CozyPlaces",
+          "source": "Reddit (Search) r/EarthPorn",
           "platform": "Reddit",
-          "title": "Christmas disco, winter sun! - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOEI3RXZ5cTM2QVBTU2tLX0drcC1BdDI1OVdBWUNyTFZXVlo3aW9qOElZLTYwR3FtWVhEVjFNclV6MFE4VkxjNnJ1VS1YU1YtZnlaTG1rQ0xJX2NINEFoYlE0andiRVpGSFB3ZUNxVUtiR05PdWl4SFhPRVhnMGg0WU1tQi1kNk0?oc=5",
-          "metric": "Thu, 17 Dec 2026 00:21:08 GMT",
-          "snippet": "Christmas disco, winter sun!&nbsp;&nbsp;Reddit"
+          "title": "Liberty Bell mountain, Washington (3860x5137)(OC) - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNck40aWFRTlBPNjZaWUJLcUREQ1pjTE9DNmtUb2lLQkk0cnRYUUktbVJmNlJyS3NUVHJrM1VrSmxETWpzZGl1SjdKbGlyZ3Z1dDhBcUFQLTlrU0dTRnJvTF91S0xId24teHBJd0FadnJiSEdkZnJZSjN0dXNzU1RyYUJkaGJ1UkhpSXVFRm5DbHZDeWFsY3A4bkUtQkQ0Zw?oc=5",
+          "metric": "Wed, 16 Dec 2026 19:34:31 GMT",
+          "snippet": "Liberty Bell mountain, Washington (3860x5137)(OC)&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Reddit (Search) r/CozyPlaces",
+          "source": "Reddit (Search) r/EarthPorn",
           "platform": "Reddit",
-          "title": "650sqft studio. New furniture - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWt0ZnIzWVRLN3hLaXVtbGxCdS1uODJldHg4R0pmcWF5VkI0LTZEd296T2NXM2FoZDJPeloxMmZVSFBxd0lmYlZzc2g1NGZDcElzc1RiMEZoYnhNVk1qVG1lRmcxVU4tWFQ0d3U0YzNVb21pLWtZUzhjR0dlNHRyNEw4Rjd2d2xjcnc?oc=5",
-          "metric": "Fri, 11 Dec 2026 23:08:13 GMT",
-          "snippet": "650sqft studio. New furniture&nbsp;&nbsp;Reddit"
+          "title": "Burntside Lake, Ely, MN [OC] [3992x2242] - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYnBHNEE4OXdyU3ZBN28wdmhvamlQODFSd3YxWDNHVWRheW1kSUN0M0o1TWFSeHdTRWdzQVNTQTJoR0w2OHEweGVRQm50MWZzRmtKT3NzS2hkUENWWkhvNGdwZFM4Nmc4Zm4xdWFBT2lLZzA5ajlLMzN2YmJ3dmJZc3NHX2ZpV2xRQjZwRllDcw?oc=5",
+          "metric": "Tue, 26 Jun 2018 07:00:00 GMT",
+          "snippet": "Burntside Lake, Ely, MN [OC] [3992x2242]&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Reddit (Search) r/CozyPlaces",
+          "source": "Reddit (Search) r/EarthPorn",
           "platform": "Reddit",
-          "title": "Chicago Athletic Association’s lobby area - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaU1ZVjgtNTk4TGxLX3RHMFp1SUZlNkZycGxHSUtCeEhsb1NKTTlKY0c5bFhzNnBvdWlzRnBzbHFGLWlheDBCbHF1UENmRndiNEJJMjA5c3pXbFRFcFNwbmdwNGVLWUVmaEM5LXNFa3gzTEhpTWhiVnE0Tkh1amZ4eEZoajZsZk5WaXhYNWhQOG55bXFBSmd0Mmln?oc=5",
-          "metric": "Mon, 23 Dec 2024 08:00:00 GMT",
-          "snippet": "Chicago Athletic Association’s lobby area&nbsp;&nbsp;Reddit"
+          "title": "What a beautiful fall we had that one day earlier this month. Taken on the Lower Mountain Fork River in Broken Bow, OK. (6864x4105) OC - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObnE5ZDhHcjRZX05vM3BPQ0VqMXZnUHdEZC1TblBDUFFUTlRKYTVfeEFtdkpGTGczSWtzeExsTzJRYnozVkU2bUdWUjRvdlV5eEhHSlJNTWNMZTR3M1VXd2YyVEpIMjVEb3Bvak5ZS29MSHVKbE9UN0NYM2lPY3d1MWNwTVhYNDM3NE9mWTVPd3lsQ01VY2U3RmowOF8tVXdJeEdF?oc=5",
+          "metric": "Tue, 20 Nov 2018 08:00:00 GMT",
+          "snippet": "What a beautiful fall we had that one day earlier this month. Taken on the Lower Mountain Fork River in Broken Bow, OK. (6864x4105) OC&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Reddit (Search) r/CozyPlaces",
+          "source": "Reddit (Search) r/EarthPorn",
           "platform": "Reddit",
-          "title": "The cabin I stayed in this weekend - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNFVLc1VrVUgxVlRuNnhRYjh5SDZOVlhmem5GNk1qRU9qb2g2MXczWFozbWR4Nzc3U0YzcGdjVTl4eWNiZHlwMEhaY0M5SEtRd2k5RjhTaFN1YXVFNTltSkF2QWNEY3pGaFRvLVh1OGdjbnVfd1RRX3ZObXIzR0FaNlZ0SHFMcHhLY2k1S1ZfWFhwdw?oc=5",
-          "metric": "Sun, 13 Apr 2025 07:00:00 GMT",
-          "snippet": "The cabin I stayed in this weekend&nbsp;&nbsp;Reddit"
+          "title": "I feel like the Great Plains often get overlooked in lieu of more imposing scenery - Scenic, South Dakota [OC][4032x3024] - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObV9uR29Cd2M1cFFvTmVYSGxIMEJiYkVIeTRGWmRyNWxSQUJyNTdfWkxLYlZlSW1TNmNPNWIxZWFWRzUxVk1HUjJGa3RyX0Itc0FjWm5zMUtQY2tnZk9KcXRseFlmcjhUWWxLVW85YUtTcmFMMktLZGhXYVVZVVdpdjVqTzYzaWhLaW1jZVRWT2Jvb0VtMGFSV2g0cmYzRzRPWkdr?oc=5",
+          "metric": "Fri, 15 Mar 2019 07:00:00 GMT",
+          "snippet": "I feel like the Great Plains often get overlooked in lieu of more imposing scenery - Scenic, South Dakota [OC][4032x3024]&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Reddit (Search) r/CozyPlaces",
+          "source": "Reddit (Search) r/EarthPorn",
           "platform": "Reddit",
-          "title": "A tiny house stay, Victoria, Australia - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR3c1SWhENG9saDMzWXpfUU50UGdoOHBEdTUxSkFLNlBVNVlCR1Nla25EZXcxampGOUhpelh3a2dhQTg1d1V3UHl2VDNFQ0xHWWNXZnBSM2pZQ0dnMm1pU2pGLWRWbHhCcXNWY21xWEpaQkFZd3lSa2FkTmJSRzVKSnBwbHAyRVpsYjV4QTFaMjl6MTA?oc=5",
-          "metric": "Thu, 05 Sep 2019 07:00:00 GMT",
-          "snippet": "A tiny house stay, Victoria, Australia&nbsp;&nbsp;Reddit"
+          "title": "EarthPorn: Amazing images of light and landscape - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHckxJeWtNb1pyMmRiZXMzazczMlljODV1X0ZmbVExbkF0ODA0LVFKcG9xc1ROVmdyWGRyaVBobF9jUFpRanAxa1l4QQ?oc=5",
+          "metric": "Fri, 29 Nov 2013 03:05:02 GMT",
+          "snippet": "EarthPorn: Amazing images of light and landscape&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Reddit (Search) r/raining",
-          "platform": "Reddit",
-          "title": "Stuck in the car during heavy rain and strong winds. - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3dGNWFfeVhNTkprbFRQS25MXzJXMHUweWczWHM3WjVVblRFbEdaQ1lyS1Fra1J2MHJNS3hXblBBdkVMX0JYNmtLcmtZOVNuVUVzdFpzTHVrWDdMRDhnd3BZTzA3Tk9nem1Wa25DalZkT2p0X3pOMDRpUHJVdVJaWjFYc29vQV9hMkU3aGJsU1Ytd1RFd3JaTE9EUQ?oc=5",
-          "metric": "Sun, 19 Mar 2017 07:00:00 GMT",
-          "snippet": "Stuck in the car during heavy rain and strong winds.&nbsp;&nbsp;Reddit"
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "作業用BGM｜冬の街角から、土曜コーヒージャズ ☕ Cozy Coffee Shop Jazz Music LIVE - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zclYwZUNldmN5YjlRM3N4bGx0TmFrb1dqOXZCZF9uYVZnN1kzMzZHdlBVM0l0d3Vra0dJUmQ2b0lwRkdXanFkMjYta09kMkVIMEtPNVN3?oc=5",
+          "metric": "Fri, 18 Dec 2026 16:00:11 GMT",
+          "snippet": "作業用BGM｜冬の街角から、土曜コーヒージャズ ☕ Cozy Coffee Shop Jazz Music LIVE&nbsp;&nbsp;YouTube"
         },
         {
-          "source": "Reddit (Search) r/raining",
-          "platform": "Reddit",
-          "title": "Favorite rain sounds to sleep too. - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUGdRWU1ObVVvUV94TVpvRXdkc0lWZzN5TmRiMDg2emZ0bFNMRUVlVzFtdlRUQ0IyeHp4RmhFRHJ2blhnTUhhQVY5eTNUMHQtQlgyLXdJd0hnczJncG1SYmVUQ1BDNGpiRXZsNEJMaHBwdWs2ZDRjMDhGV1dWRXVaUFdHWDlLcGd5SndR?oc=5",
-          "metric": "Thu, 29 Jun 2017 07:00:00 GMT",
-          "snippet": "Favorite rain sounds to sleep too.&nbsp;&nbsp;Reddit"
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Harry Potter | ⛈️ Hogwarts Peaceful Music & Ambience, Rain and Thunderstorm, No Mid-roll Ads - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zOUVfVmlYTkZfNE9QRU1qZ080dHQxSkQ0SlZ5SmhvbG50Um1IVTVjUjZPX3d0dFVjSXVaaFhaSFhDZkN3akRVdUFSR1lDRHRNWXNZUDJn?oc=5",
+          "metric": "Sat, 28 Jun 2025 14:40:52 GMT",
+          "snippet": "Harry Potter | ⛈️ Hogwarts Peaceful Music & Ambience, Rain and Thunderstorm, No Mid-roll Ads&nbsp;&nbsp;YouTube"
         }
       ],
       "cozy-cooking-demo": [
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IaDA0bDdlb0FhT1FkSm1aaHFUb1RaZHdic2dBMFlXdU1mYmNfNnA4UTNabmJzVllfUmZEdzVRd2lCanVuZHVfbFEtUVBFZ3ppS0NlejNCM2d6Y1ZVVVdKdFdyUzJFQmhPYWllNVJudEs?oc=5",
+          "metric": "Fri, 18 Dec 2026 00:13:41 GMT",
+          "snippet": "Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts&nbsp;&nbsp;BuzzFeed"
+        },
         {
           "source": "Google News",
           "platform": "Web/News",
@@ -476,14 +484,6 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5",
           "metric": "Wed, 21 Jan 2026 08:00:00 GMT",
           "snippet": "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food&nbsp;&nbsp;Woman's World"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "These Chefs Are Revealing Their Slow-Cooker Secrets For Making Dinner Fuss-Free (And Still Delicious) - BuzzFeed",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12TDNIalUteHlxaHpkdW5lR0RBbG1CenlvOUluazBuQ0lYVUpnRmlPODhNU0JBd0I3UmwteFplaVZfdFoyeDQyVHhOUkswb0h3eFhtemlxU0dsMmE1blo3aTlvYWl6c3J0ekw2VjQwai1YX3BN?oc=5",
-          "metric": "Wed, 31 Dec 2025 08:00:00 GMT",
-          "snippet": "These Chefs Are Revealing Their Slow-Cooker Secrets For Making Dinner Fuss-Free (And Still Delicious)&nbsp;&nbsp;BuzzFeed"
         },
         {
           "source": "Google News",
@@ -500,6 +500,78 @@
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TM3VNS2xOR3VlcjdWeEhCRDFTNnhNZVdUblNLaXRRUGtwbzUwbllENDFuT2lPY3hzZlJ3c0VNbE9xUVloVVdHVmptNVR4WU5fWFBzTml5Q3Fvd2RUb2RCMlM1eG14WnRJUTZuUHZHQlRuSXNLVDFueC1DZjM?oc=5",
           "metric": "Sun, 09 Nov 2025 08:00:00 GMT",
           "snippet": "15 Hidden Gem Italian Restaurants In NYC&nbsp;&nbsp;Tasting Table"
+        },
+        {
+          "source": "Reddit (Search) r/FoodPorn",
+          "platform": "Reddit",
+          "title": "Kung Pao Tofu - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5SFlDT0x4R1hPOUJfVVpfOFNvT2hHVWNkTVNHemtjTGpJUExsdHV0ZWhkeFQyQVN1NDF2dXVwcUwtZ2dQRHlsU29zd3NWVWZ6R3Z3Q2JoY1JEckRmVTVaYkZrM0RjRVVSM3NwQ2hRby0tT0U?oc=5",
+          "metric": "Sat, 12 Dec 2026 11:47:47 GMT",
+          "snippet": "Kung Pao Tofu&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/FoodPorn",
+          "platform": "Reddit",
+          "title": "My porkchop from Perry's Steakhouse - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMlFWVkZDSTFURGlmMmlMM1Q2cUlHem5SejFEdzVNX1pLcVhnMEcycGtzUHhGOTdqLUpPalktLTlMSm1wN2xXczhBdE5FMXdaSG96NnlvSWtVMGF6NUo0SVEyUGNLOXVvZ0FHbXpTZnJLbUhWQy0yUWtLX1o4ZmJEdW9LbUVCSzNXTlhucg?oc=5",
+          "metric": "Sun, 22 Jan 2012 08:00:00 GMT",
+          "snippet": "My porkchop from Perry's Steakhouse&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/FoodPorn",
+          "platform": "Reddit",
+          "title": "Seafood platter. Rock lobster and scallops with garlic butter. Oysters caviar and oyster sanbaizu. Tiger prawns with seafood cocktail sauce. Hot smoked lemon pepper salmon and octopus. Paired with a bottle of Langmeils Riesling. - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd0JXZlRQbzI5NkZvLXFuRUFXaTlsTDhVTkJaWElNSmR1VUZaODUtcFd0LTVPc0kycldVTWhieTR1Z2VmckVTcGU4aGZ1M3ZQeXNyTkV2QlRReTJhZk92UkpXaDRjVmRoQWJ2Q1dYNnJ0WHduN0VHY2JvZGlqMnVyMHBwQkR4VDlVV3h6YTJQMmRTVFF4NUdGcU5jZVlIdw?oc=5",
+          "metric": "Mon, 10 Jan 2022 08:00:00 GMT",
+          "snippet": "Seafood platter. Rock lobster and scallops with garlic butter. Oysters caviar and oyster sanbaizu. Tiger prawns with seafood cocktail sauce. Hot smoked lemon pepper salmon and octopus. Paired with a bottle of Langmeils R"
+        },
+        {
+          "source": "Reddit (Search) r/FoodPorn",
+          "platform": "Reddit",
+          "title": "[Homemade] Slow braised Chuck roast, topped with red wine reduction sauce, gremolata, & creamy white-cheddar & black pepper polenta - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHNpdEJadTFxZXdtSFEwWldEWG8tTEN2Q0laMzJ5YUVST0VUNlIyeDlpSkpTNS1xaHVPNHUxVGptalB2U1M5dXdoQXp5NHRNaG9HS0UzZGFhb3lNbjlQNXZQcmhLcTdoNnA5c2dkZmg1bmp1TW9iX000cUxpcXI5YnhEWDV0U0lTWmVEWnEtdmJIMVFHTGJuX1JOZmhYbi1mZFNj?oc=5",
+          "metric": "Wed, 09 Oct 2024 07:00:00 GMT",
+          "snippet": "[Homemade] Slow braised Chuck roast, topped with red wine reduction sauce, gremolata, & creamy white-cheddar & black pepper polenta&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/FoodPorn",
+          "platform": "Reddit",
+          "title": "Kyushu Jangara Ramen in Harajuku, Tokyo. [392x589] [OC] - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTExVYTZXcUlyMzVHU05ZVHhVeTRENG5LcGJjaTNmZkxRaU5xeGRrWlZ3aWFWU0I2TmtfNGU1MS1ERFREakFvRm9MSTlDT0JKYzQ5LXY3SzFRN1lLdHdYSzZhSHJIT3VTY2pweENZb1RjU203cjJKU3M1bjV4WGtRMGl0RkdqR0kzNXk4RTk0Rzl0NGEtTTBkY0hJcTRMV3hfVUE?oc=5",
+          "metric": "Sun, 20 Jan 2013 08:00:00 GMT",
+          "snippet": "Kyushu Jangara Ramen in Harajuku, Tokyo. [392x589] [OC]&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Anaya chocolate 🍫# #asmr #ytshorts #contentcreator #satisfying - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Ma1NRdUFvUS1YeWJLMFptdzJDUXFKbUxQblRvdkJXNC0yMUhvcVhFd0VOX1JMM2pPMlpHRUZaamE0UQ?oc=5",
+          "metric": "Sun, 13 Sep 2026 07:00:00 GMT",
+          "snippet": "Anaya chocolate 🍫# #asmr #ytshorts #contentcreator #satisfying&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "This rich, chocolate confection, with its fudgy Nutella sauce and crunchy chocolate topping, has an A.S.M.R.-worthy crunch that makes each bite more satisfying than the last. https://nyti.ms/4gx7ubs - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLXVwRDdnSENQMWlTc3lXNXZ0RmxGaDBkSERDV3FwQ3JmRDRzWDZsWmFGSUJNYnZYQ0drd2JMbU44TERvdTF2NVZsY3k0TklwUWVTbnotc3I0QlpwVWROdlo2RnpiakNaMGhYUmxOcEloUlZjSjlNN2RrbVNSeVZ2aUZMb01SQ0thaEJZVlJhMDNVNlVQSnFtVXczUm1lWmNtSW1obXdrWWE2NUFWTWhNdGo4MXViaXZTLU1QWjZKMmhPTlc0T0RUWDcyM19kdkthZHRV?oc=5",
+          "metric": "Thu, 03 Sep 2026 07:00:00 GMT",
+          "snippet": "This rich, chocolate confection, with its fudgy Nutella sauce and crunchy chocolate topping, has an A.S.M.R.-worthy crunch that makes each bite more satisfying than the last. https://nyti.ms/4gx7ubs&nbsp;&nbsp;Facebook"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "These are the best creators on food TikTok you need to follow for mouth-watering content - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3d4QzZkMm1wR2lSdkdOOGc3R2s5bUVVblVaOEZNREtNT1JQT1cyQ2t3ZVlWdnNkYVlvdzZBbVNzbk01bTBMZWlRcGhEZGh3TTZfRlBjVVZnY1c2ZzlINmx4X0FNeEZuQUVpcmtrS1d1WV9BTzhVTkxUVGVULXFYTmdGVQ?oc=5",
+          "metric": "Thu, 26 Oct 2023 07:00:00 GMT",
+          "snippet": "These are the best creators on food TikTok you need to follow for mouth-watering content&nbsp;&nbsp;Business Insider"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "ASMR Most Popular Candys / some lots of colorful rainbow lollipop candy / unpacking chocolate eat - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55VWlKLUNmY3ZVai16OXpVNlhPbHBIQlpYcUc5ZHVnS3kzdlB6ZW43VnJqWFh0RmM5YXl0aXMzVDNibHN3YmdLNnJvbUh1TFFfOWhHSjRtOTNGZFRK?oc=5",
+          "metric": "Fri, 13 Jun 2025 07:00:00 GMT",
+          "snippet": "ASMR Most Popular Candys / some lots of colorful rainbow lollipop candy / unpacking chocolate eat&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Reddit (Search) r/Cozy",
@@ -540,88 +612,16 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53NXlGZXF2V0tKUGktT0dXZ2IyRFd4R2FKSVpkUWlzaHJpd2EwWXpxbUU5VG9vb1diVzhDNDVhWS02TEp4QkhJTHRMMGRiSlZkQWhmck9ET0xxMy1KR2xhWnN1MmtVUmtRQkFfQmhhZXNsVVNuSUZfYTFSMU5RQQ?oc=5",
           "metric": "Fri, 29 Aug 2025 07:00:00 GMT",
           "snippet": "cozy ikea recommendations?&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Anaya chocolate 🍫# #asmr #ytshorts #contentcreator #satisfying - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Ma1NRdUFvUS1YeWJLMFptdzJDUXFKbUxQblRvdkJXNC0yMUhvcVhFd0VOX1JMM2pPMlpHRUZaamE0UQ?oc=5",
-          "metric": "Sun, 13 Sep 2026 07:00:00 GMT",
-          "snippet": "Anaya chocolate 🍫# #asmr #ytshorts #contentcreator #satisfying&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "This rich, chocolate confection, with its fudgy Nutella sauce and crunchy chocolate topping, has an A.S.M.R.-worthy crunch that makes each bite more satisfying than the last. https://nyti.ms/4gx7ubs - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLXVwRDdnSENQMWlTc3lXNXZ0RmxGaDBkSERDV3FwQ3JmRDRzWDZsWmFGSUJNYnZYQ0drd2JMbU44TERvdTF2NVZsY3k0TklwUWVTbnotc3I0QlpwVWROdlo2RnpiakNaMGhYUmxOcEloUlZjSjlNN2RrbVNSeVZ2aUZMb01SQ0thaEJZVlJhMDNVNlVQSnFtVXczUm1lWmNtSW1obXdrWWE2NUFWTWhNdGo4MXViaXZTLU1QWjZKMmhPTlc0T0RUWDcyM19kdkthZHRV?oc=5",
-          "metric": "Thu, 03 Sep 2026 07:00:00 GMT",
-          "snippet": "This rich, chocolate confection, with its fudgy Nutella sauce and crunchy chocolate topping, has an A.S.M.R.-worthy crunch that makes each bite more satisfying than the last. https://nyti.ms/4gx7ubs&nbsp;&nbsp;Facebook"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "These are the best creators on food TikTok you need to follow for mouth-watering content - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3d4QzZkMm1wR2lSdkdOOGc3R2s5bUVVblVaOEZNREtNT1JQT1cyQ2t3ZVlWdnNkYVlvdzZBbVNzbk01bTBMZWlRcGhEZGh3TTZfRlBjVVZnY1c2ZzlINmx4X0FNeEZuQUVpcmtrS1d1WV9BTzhVTkxUVGVULXFYTmdGVQ?oc=5",
-          "metric": "Thu, 26 Oct 2023 07:00:00 GMT",
-          "snippet": "These are the best creators on food TikTok you need to follow for mouth-watering content&nbsp;&nbsp;Business Insider"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Yummy Tasty Food | Cheese Burger Recipe | Oddly Satisfying Video | Cooking Video Street Food #shorts - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9QbnNsaEV4M3dLSlBQWm14SDdDcFh6ampUZjVDQ0Nza3VwTE1yMXZZRFJMQmtYQlZyellTdDBxYjM3UQ?oc=5",
-          "metric": "Fri, 22 Jan 2021 08:00:00 GMT",
-          "snippet": "Yummy Tasty Food | Cheese Burger Recipe | Oddly Satisfying Video | Cooking Video Street Food #shorts&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Reddit (Search) r/FoodPorn",
-          "platform": "Reddit",
-          "title": "My porkchop from Perry's Steakhouse - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMlFWVkZDSTFURGlmMmlMM1Q2cUlHem5SejFEdzVNX1pLcVhnMEcycGtzUHhGOTdqLUpPalktLTlMSm1wN2xXczhBdE5FMXdaSG96NnlvSWtVMGF6NUo0SVEyUGNLOXVvZ0FHbXpTZnJLbUhWQy0yUWtLX1o4ZmJEdW9LbUVCSzNXTlhucg?oc=5",
-          "metric": "Sun, 22 Jan 2012 08:00:00 GMT",
-          "snippet": "My porkchop from Perry's Steakhouse&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/FoodPorn",
-          "platform": "Reddit",
-          "title": "[Homemade] Slow braised Chuck roast, topped with red wine reduction sauce, gremolata, & creamy white-cheddar & black pepper polenta - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHNpdEJadTFxZXdtSFEwWldEWG8tTEN2Q0laMzJ5YUVST0VUNlIyeDlpSkpTNS1xaHVPNHUxVGptalB2U1M5dXdoQXp5NHRNaG9HS0UzZGFhb3lNbjlQNXZQcmhLcTdoNnA5c2dkZmg1bmp1TW9iX000cUxpcXI5YnhEWDV0U0lTWmVEWnEtdmJIMVFHTGJuX1JOZmhYbi1mZFNj?oc=5",
-          "metric": "Wed, 09 Oct 2024 07:00:00 GMT",
-          "snippet": "[Homemade] Slow braised Chuck roast, topped with red wine reduction sauce, gremolata, & creamy white-cheddar & black pepper polenta&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/FoodPorn",
-          "platform": "Reddit",
-          "title": "Kyushu Jangara Ramen in Harajuku, Tokyo. [392x589] [OC] - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTExVYTZXcUlyMzVHU05ZVHhVeTRENG5LcGJjaTNmZkxRaU5xeGRrWlZ3aWFWU0I2TmtfNGU1MS1ERFREakFvRm9MSTlDT0JKYzQ5LXY3SzFRN1lLdHdYSzZhSHJIT3VTY2pweENZb1RjU203cjJKU3M1bjV4WGtRMGl0RkdqR0kzNXk4RTk0Rzl0NGEtTTBkY0hJcTRMV3hfVUE?oc=5",
-          "metric": "Sun, 20 Jan 2013 08:00:00 GMT",
-          "snippet": "Kyushu Jangara Ramen in Harajuku, Tokyo. [392x589] [OC]&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/FoodPorn",
-          "platform": "Reddit",
-          "title": "Nobu style miso black cod...minus a bite - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYnZaN2dDUWpRUngwZWR4SmNkczl5R095REZlS2FyWDhmeFBnaG91Q3JzeE1jNUQtT1FoVkRlOE1IR0QtRkM2MnNEai05LVNaNnJ6d01qODFiMHd2VjlGQnVleG9IN1BxbzNhTk9JNjhSU3VDbVRLdmduWkpoQzM3eUh5VWthaFpPeHBiancwUUczUQ?oc=5",
-          "metric": "Wed, 24 Feb 2021 08:00:00 GMT",
-          "snippet": "Nobu style miso black cod...minus a bite&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/FoodPorn",
-          "platform": "Reddit",
-          "title": "Learned to marinate salmon, I’m never not doing it again - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT1RrdmRtTXA4SUpwRXgzdERXRVhvSkRtN1A0Q284SVo0Unhkd3FUVjJrblBhNmdqQmdaczNiSHBjWnNTVDIyMy1yNjZ4TWNDXzlMUzR6b2R4OUtOSG9uRHpsT3doWTUtNUM1bXBkOWVNWm42VnhiUWM0VVM2ZXc2N1hUeEUzMVQ5Q09xcV8yTEk4WWpTWkxTTDB6SlRrUmlC?oc=5",
-          "metric": "Thu, 17 Mar 2022 07:00:00 GMT",
-          "snippet": "Learned to marinate salmon, I’m never not doing it again&nbsp;&nbsp;Reddit"
         }
       ],
       "history-stories-demo": [
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+          "title": "The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5",
           "metric": "Wed, 16 Dec 2026 14:45:04 GMT",
-          "snippet": "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’&nbsp;&nbsp;Taste of Country"
+          "snippet": "The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler'&nbsp;&nbsp;Taste of Country"
         },
         {
           "source": "Google News",
@@ -642,50 +642,10 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "77 Historical Facts And Stories That Sound Too Strange To Be Real - Bored Panda",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lV2NYZVc2QjU5eDVFSHJCdjRLMDNGUzR4ckhvOXpETERpdWxESTY5SVN3djBuelktZWRjNzhIbDJaUWVmWFZzbFl5Z3FKNENvSC1HZ1dqMV96R2pqVWJHMU9TYTBwZw?oc=5",
-          "metric": "Sat, 06 Jun 2026 07:00:00 GMT",
-          "snippet": "77 Historical Facts And Stories That Sound Too Strange To Be Real&nbsp;&nbsp;Bored Panda"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Indian Genius Nobody Understands - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RLTl0VjlWMWNHbE1lLXF5eU5BVno1aUg0VUlLQmU1ZVd2VW85a0EyM2R5RVVTY1FOUG9xX1liNHhtOWpZZmNzS0I2NEhDSnRoZVlZNVBB?oc=5",
-          "metric": "Sun, 10 Aug 2025 14:01:06 GMT",
-          "snippet": "The Indian Genius Nobody Understands&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Simplest Math Problem No One Can Solve - Collatz Conjecture - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NRmJhTnpyam03bTZQcHA1cHVOX3EtVGNkUUIwYVFfRXluSkswRDdGX1RsR2I0YlQ4cF8tbVVkUGotdVRQaGxPMDlmZ0lJRzNfUkdJaVZR?oc=5",
-          "metric": "Fri, 30 Jul 2021 14:16:19 GMT",
-          "snippet": "The Simplest Math Problem No One Can Solve - Collatz Conjecture&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Justin Timberlake discusses the controversy surrounding “Cry Me a River,” his relationship with Britney Spears at the time and his feelings toward her today. Watch the full conversation on Baby, this is Keke Palmer. #BabyThisIsKekePalmer #KekePalmer #Just - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoWnJWVWpCMTNkWktJcnNXMGxNMFVobWgweDRSWlpFLVJubVFDcU1OMVYyb2kyOVlOeHBDNFZnam01Q2t1ZlQ4a09xSDVTam11dzJtaXJ3?oc=5",
-          "metric": "Fri, 18 Dec 2026 04:31:48 GMT",
-          "snippet": "Justin Timberlake discusses the controversy surrounding “Cry Me a River,” his relationship with Britney Spears at the time and his feelings toward her today. Watch the full conversation on Baby, this is Keke Palmer. #Bab"
-        },
-        {
-          "source": "Reddit (Search) r/history",
-          "platform": "Reddit",
-          "title": "How jet hunters solved a 150-year-old shipwreck mystery by accident - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUNKUjRCZmJyS0hKa2ZTR05zSUVHZ3JINmlGRUhLbTBjRWxEdm1lWkpMRWNGaTlnTVphSWN4cXp6ckJvcktBWnFWSko3SUV3d24yVFdWQkU5Nks0ZTlWdUVaMGE2eTI2N1Jvd2pvU0E0ZWZZX0FLQl85QktOSWVnMjc0SU5yU3lZWXd5RGtIMmF4RzlmNXhBQkZYQmM?oc=5",
-          "metric": "Thu, 17 Dec 2026 19:50:37 GMT",
-          "snippet": "How jet hunters solved a 150-year-old shipwreck mystery by accident&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/history",
-          "platform": "Reddit",
-          "title": "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzcweTJIQmQwZ0N5VUVqQTNDdDFRZG9qYWVBZi1ac0lkcC04Nmdhb0UyVk5zNm5sVWV0Z09WNmthUGhaVDVId1doZHEydGhMd0NvQTlPWmxiUTRfc1RRSFJXeV91NTVmTFE1M0F3dkxRaWxDdGdyQXVzRi1qb1hnVmxJcHI5X2JDcDFLV2xPMG81WUFSMWtfMUMzbVBoMDJIRENuZGwtZVZlblU?oc=5",
-          "metric": "Thu, 31 May 2018 07:00:00 GMT",
-          "snippet": "Reddit पर r/history : Reddit ke logon, tumhari pasandida history story kaun si hai aur kyon?&nbsp;&nbsp;Reddit"
+          "title": "78 Bizarre And Fascinating History Facts That Might Change Your Perspective Of The Past (New Pics) - Bored Panda",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11bkRrV1hEeUI3T1BhX1VPd3NFUmF1S2g1MUhVVlVzWnJTR0FmX1Y0MzRzYWdVZ1dXYTVOY3VXcUF4MTl3b1B5bXNyTmVqcV9XYkdkalp5NV9aOE1QVVB3cUl0ZlBvV29QYUpkWHdIMA?oc=5",
+          "metric": "Sun, 18 Oct 2026 07:00:00 GMT",
+          "snippet": "78 Bizarre And Fascinating History Facts That Might Change Your Perspective Of The Past (New Pics)&nbsp;&nbsp;Bored Panda"
         },
         {
           "source": "Reddit (Search) r/history",
@@ -710,6 +670,46 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSUpTZldiQ1lhZThCMEt0VzJSY2xlV2c4b041UDJ1bW1ObElQTkFJX3c4RnlXenVfZmRZTVdDdnJWUFM0bmdWRkhpRkZ1cjBTMGVBQ3BNYWpkWGV2c3RPMjNGWkttNUtYSGxtNURmT19Ja2dEQkNhT3RnM1FkUDVBRTRvOTE3dnozMk1nQ2R3?oc=5",
           "metric": "Wed, 12 Dec 2018 08:00:00 GMT",
           "snippet": "What did Hitler do in his free time?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/history",
+          "platform": "Reddit",
+          "title": "What is the Holy Roman Empire? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaHR3b1Nwb0ZKN1VvQjJvQTNfaVc5OE1ZdTJ1VGRTSWMzOXRpaG5vemVZRF84YklHODNkbnNLSTY5dXUzTEtYUnhWa3NGWjZMQTlySXpCYkc3eU9ORzRRZk9mSF9QOHZORGN0SFhuei14Nlk4SllqSWJCRnJza1kyamZRSS1uZw?oc=5",
+          "metric": "Mon, 11 Mar 2019 07:00:00 GMT",
+          "snippet": "What is the Holy Roman Empire?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/history",
+          "platform": "Reddit",
+          "title": "Why is Hitler often depicted as the most evil dictator of all time? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzZzTnUzWmd0YlRfZkpTS0lzWmFndHRnNWxnd2tSN1E5UDVReEFBdXZnZDhKMTFTVkZKN0hkM1hWZG9oeTNiQUExUXdKOGpIMFVfWkZzYlZKNm1WcjRCcUotUXFwdFBkZktTT1d1RExiWHFoUE44R2phZkZ0MHJ0bnhnbFhlaGRON0M2VExzc1B3UVYtU1Z1MHBvYw?oc=5",
+          "metric": "Fri, 09 Sep 2016 07:00:00 GMT",
+          "snippet": "Why is Hitler often depicted as the most evil dictator of all time?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The Simplest Math Problem No One Can Solve - Collatz Conjecture - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NRmJhTnpyam03bTZQcHA1cHVOX3EtVGNkUUIwYVFfRXluSkswRDdGX1RsR2I0YlQ4cF8tbVVkUGotdVRQaGxPMDlmZ0lJRzNfUkdJaVZR?oc=5",
+          "metric": "Fri, 30 Jul 2021 14:16:19 GMT",
+          "snippet": "The Simplest Math Problem No One Can Solve - Collatz Conjecture&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The Part of the Christmas Story No One Talks About - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fSmpvZC1jRkU1VHBoNHBYYmFGYzZIaF9ST0JmalVfZFp4T0V6UEVQTWxhaHh0dVc4T3Q0QTB6NmphNzhlSlloUWdrcU13ckxCX09qcjB3?oc=5",
+          "metric": "Fri, 18 Dec 2026 21:00:04 GMT",
+          "snippet": "The Part of the Christmas Story No One Talks About&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "A gentleman is not defined by his age. He is defined by how he treats people. 🥹❤️ When 7-year-old Curtis Rogers learned that his babysitter Rachel Chapman’s senior prom had been cancelled during the pandemic, he decided to throw one for her himself. W - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zWXdvYnNJdy1kV05CSmQ2OTJBNHBYcEc3ZTA0N3lPak83RkpkMW9HTVBwQjd4a09TNWRRbjRvNURyVHc0UUstb2FkSnNLSFQxTGc?oc=5",
+          "metric": "Sat, 19 Dec 2026 04:23:03 GMT",
+          "snippet": "A gentleman is not defined by his age. He is defined by how he treats people. 🥹❤️ When 7-year-old Curtis Rogers learned that his babysitter Rachel Chapman’s senior prom had been cancelled during the pandemic, he decided "
         },
         {
           "source": "Google News",
@@ -746,25 +746,25 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Minor doesn’t mean boring! Read more about these little-known gods on the blog. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTHFKWW5fckN0bC1nbS1hVUhMbXZYaXFjYTlZajBvTU9MTU5MSGc5OWpMVGhvUGdFbUxnLUN0QUtEczBUajVhd1V0bXRhMnhBNm9BakNZaGF3Q1FFS1lldmYxTV9Hci1pV1MyNWppcGR4UEoyaUtfOXVSWTUtTE1QVW5EaEhtQVdQTGlpdkVma2FyYkUyZWhPa3JKTUhQWmJxbmNEYTZKVFJadm5CWXF1UFRjSUNQdVRTLVBJQ042N2J3UHJXWFNoWjJVU2lza2YxUnNN?oc=5",
-          "metric": "Fri, 07 Apr 2023 07:00:00 GMT",
-          "snippet": "Minor doesn’t mean boring! Read more about these little-known gods on the blog.&nbsp;&nbsp;Facebook"
+          "title": "Every Single God In Warhammer 40K Explained - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBELVdJamRacWxHVzVDTzdpN2dTYTdCMzNvYXA3RFBOSmFSYTZuQWtVRXFxeGpLdE1MWXVPMUtwV29rNERSYmxDc3VlWlNnLUxmV0R0Rndn?oc=5",
+          "metric": "Wed, 16 Dec 2026 04:04:56 GMT",
+          "snippet": "Every Single God In Warhammer 40K Explained&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Mahagatha: 100 Tales from the Puranas – A Journey Through Time and Myth Satyarth Nayak’s Mahagatha: 100 Tales from the Puranas is not just a retelling of Hindu mythology—it is a masterfully woven tapestry of interconnected tales, revealing the deeper m - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TUnhCbFlWSVozT1JNY0dUM1BPTGRYaDBZNXhXU3QwaWdNNV9NYlA4WVlmMmY0WHU3UTVtUHpPODhvSnF2MHZ4MDF3RjBieWx0eUE?oc=5",
-          "metric": "Sun, 27 Apr 2025 07:00:00 GMT",
-          "snippet": "Mahagatha: 100 Tales from the Puranas – A Journey Through Time and Myth Satyarth Nayak’s Mahagatha: 100 Tales from the Puranas is not just a retelling of Hindu mythology—it is a masterfully woven tapestry of interconnect"
+          "title": "Every Greeking Out: Minute Myths ⏱️🏺 | Compilation | Nat Geo Kids - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15STZrcVBZSDNUY09GMDhJaDVuOVVTZ0JlUG9RTWdJRTZyM25UQ0ZONmNPNHg2NjFMUUVkMzl6dEFIQkszVXhIU05RbjdIeW5jSTVpMzVn?oc=5",
+          "metric": "Fri, 05 Dec 2025 14:00:03 GMT",
+          "snippet": "Every Greeking Out: Minute Myths ⏱️🏺 | Compilation | Nat Geo Kids&nbsp;&nbsp;YouTube"
         }
       ]
     },
     "seo_keywords": {
       "nature-ambience-demo": [
-        "cozy raining background",
         "cozy room ambience asmr rain on window",
+        "cozy raining background",
         "cozy room ambience rain",
         "misty forest sounds",
         "misty forest background",
@@ -772,8 +772,8 @@
         "misty woods ambience"
       ],
       "cozy-cooking-demo": [
-        "aesthetic dinner recipes",
         "aesthetic dinner ideas",
+        "aesthetic dinner recipes",
         "cozy cooking tiktok",
         "satisfying cake eating asmr",
         "satisfying dessert asmr",
@@ -1065,7 +1065,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
+          "why_it_hits": "Inspired by Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1080,8 +1080,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
-            "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5"
+            "Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IaDA0bDdlb0FhT1FkSm1aaHFUb1RaZHdic2dBMFlXdU1mYmNfNnA4UTNabmJzVllfUmZEdzVRd2lCanVuZHVfbFEtUVBFZ3ppS0NlejNCM2d6Y1ZVVVdKdFdyUzJFQmhPYWllNVJudEs?oc=5"
           ]
         },
         {
@@ -1089,7 +1089,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
+          "why_it_hits": "Inspired by Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1104,8 +1104,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
-            "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5"
+            "Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IaDA0bDdlb0FhT1FkSm1aaHFUb1RaZHdic2dBMFlXdU1mYmNfNnA4UTNabmJzVllfUmZEdzVRd2lCanVuZHVfbFEtUVBFZ3ppS0NlejNCM2d6Y1ZVVVdKdFdyUzJFQmhPYWllNVJudEs?oc=5"
           ]
         },
         {
@@ -1113,7 +1113,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
+          "why_it_hits": "Inspired by Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1128,8 +1128,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
-            "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5"
+            "Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IaDA0bDdlb0FhT1FkSm1aaHFUb1RaZHdic2dBMFlXdU1mYmNfNnA4UTNabmJzVllfUmZEdzVRd2lCanVuZHVfbFEtUVBFZ3ppS0NlejNCM2d6Y1ZVVVdKdFdyUzJFQmhPYWllNVJudEs?oc=5"
           ]
         },
         {
@@ -1137,7 +1137,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
+          "why_it_hits": "Inspired by Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1152,8 +1152,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
-            "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5"
+            "Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IaDA0bDdlb0FhT1FkSm1aaHFUb1RaZHdic2dBMFlXdU1mYmNfNnA4UTNabmJzVllfUmZEdzVRd2lCanVuZHVfbFEtUVBFZ3ppS0NlejNCM2d6Y1ZVVVdKdFdyUzJFQmhPYWllNVJudEs?oc=5"
           ]
         },
         {
@@ -1161,7 +1161,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
+          "why_it_hits": "Inspired by Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1176,8 +1176,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
-            "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5"
+            "Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IaDA0bDdlb0FhT1FkSm1aaHFUb1RaZHdic2dBMFlXdU1mYmNfNnA4UTNabmJzVllfUmZEdzVRd2lCanVuZHVfbFEtUVBFZ3ppS0NlejNCM2d6Y1ZVVVdKdFdyUzJFQmhPYWllNVJudEs?oc=5"
           ]
         },
         {
@@ -1185,7 +1185,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
+          "why_it_hits": "Inspired by Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1200,8 +1200,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
-            "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5"
+            "Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IaDA0bDdlb0FhT1FkSm1aaHFUb1RaZHdic2dBMFlXdU1mYmNfNnA4UTNabmJzVllfUmZEdzVRd2lCanVuZHVfbFEtUVBFZ3ppS0NlejNCM2d6Y1ZVVVdKdFdyUzJFQmhPYWllNVJudEs?oc=5"
           ]
         },
         {
@@ -1209,7 +1209,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
+          "why_it_hits": "Inspired by Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1224,8 +1224,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
-            "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5"
+            "Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IaDA0bDdlb0FhT1FkSm1aaHFUb1RaZHdic2dBMFlXdU1mYmNfNnA4UTNabmJzVllfUmZEdzVRd2lCanVuZHVfbFEtUVBFZ3ppS0NlejNCM2d6Y1ZVVVdKdFdyUzJFQmhPYWllNVJudEs?oc=5"
           ]
         },
         {
@@ -1233,7 +1233,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
+          "why_it_hits": "Inspired by Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1248,8 +1248,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
-            "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5"
+            "Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IaDA0bDdlb0FhT1FkSm1aaHFUb1RaZHdic2dBMFlXdU1mYmNfNnA4UTNabmJzVllfUmZEdzVRd2lCanVuZHVfbFEtUVBFZ3ppS0NlejNCM2d6Y1ZVVVdKdFdyUzJFQmhPYWllNVJudEs?oc=5"
           ]
         },
         {
@@ -1257,7 +1257,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
+          "why_it_hits": "Inspired by Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1272,8 +1272,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
-            "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5"
+            "Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IaDA0bDdlb0FhT1FkSm1aaHFUb1RaZHdic2dBMFlXdU1mYmNfNnA4UTNabmJzVllfUmZEdzVRd2lCanVuZHVfbFEtUVBFZ3ppS0NlejNCM2d6Y1ZVVVdKdFdyUzJFQmhPYWllNVJudEs?oc=5"
           ]
         },
         {
@@ -1281,7 +1281,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
+          "why_it_hits": "Inspired by Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1296,8 +1296,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
-            "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5"
+            "Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IaDA0bDdlb0FhT1FkSm1aaHFUb1RaZHdic2dBMFlXdU1mYmNfNnA4UTNabmJzVllfUmZEdzVRd2lCanVuZHVfbFEtUVBFZ3ppS0NlejNCM2d6Y1ZVVVdKdFdyUzJFQmhPYWllNVJudEs?oc=5"
           ]
         }
       ]
@@ -1321,7 +1321,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+          "why_it_hits": "Inspired by The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1336,7 +1336,7 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+            "The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
             "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5"
           ]
         },
@@ -1345,7 +1345,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+          "why_it_hits": "Inspired by The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1360,7 +1360,7 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+            "The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
             "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5"
           ]
         },
@@ -1369,7 +1369,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+          "why_it_hits": "Inspired by The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1384,7 +1384,7 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+            "The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
             "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5"
           ]
         },
@@ -1393,7 +1393,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+          "why_it_hits": "Inspired by The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1408,7 +1408,7 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+            "The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
             "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5"
           ]
         },
@@ -1417,7 +1417,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+          "why_it_hits": "Inspired by The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1432,7 +1432,7 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+            "The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
             "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5"
           ]
         },
@@ -1441,7 +1441,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+          "why_it_hits": "Inspired by The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1456,7 +1456,7 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+            "The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
             "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5"
           ]
         },
@@ -1465,7 +1465,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+          "why_it_hits": "Inspired by The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1480,7 +1480,7 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+            "The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
             "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5"
           ]
         },
@@ -1489,7 +1489,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+          "why_it_hits": "Inspired by The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1504,7 +1504,7 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+            "The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
             "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5"
           ]
         },
@@ -1513,7 +1513,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+          "why_it_hits": "Inspired by The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1528,7 +1528,7 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+            "The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
             "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5"
           ]
         },
@@ -1537,7 +1537,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+          "why_it_hits": "Inspired by The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1552,7 +1552,7 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
+            "The Crazy Story Behind Kenny Rogers' Signature Hit, 'The Gambler' - Taste of Country",
             "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5"
           ]
         }
