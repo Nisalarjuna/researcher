@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T08:06:31.851564+00:00",
+  "generated_at": "2026-12-23T07:58:27.378465+00:00",
   "engine": "Offline Demo (Add free Gemini/Meta/Groq key in Settings for fresh AI ideas)",
   "research": {
-    "researched_at": "2026-12-22T08:06:31.849134+00:00",
+    "researched_at": "2026-12-23T07:58:27.375169+00:00",
     "sources_active": {
       "google_trends": true,
       "google_news": true,
@@ -20,53 +20,80 @@
         "platform": "Encyclopedia/Facts",
         "title": "Avengers: Doomsday",
         "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-        "metric": "879,746 views/day",
-        "score_num": 879746,
+        "metric": "723,906 views/day",
+        "score_num": 723906,
         "snippet": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is th"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Frankie Valli",
-        "url": "https://en.wikipedia.org/wiki/Frankie_Valli",
-        "metric": "633,832 views/day",
-        "score_num": 633832,
-        "snippet": "Francesco Stephen Castelluccio, better known by his stage name Frankie Valli, was an American singer who was the lead vocalist of the Four Seasons as well as a successful solo artist. He was known for his countertenor vo"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Lance Henriksen",
-        "url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
-        "metric": "323,468 views/day",
-        "score_num": 323468,
-        "snippet": "Lance James Henriksen was an American actor. He was known for his roles in various science fiction, action and horror genre productions, including Bishop in the Alien film franchise and Frank Black in the television seri"
+        "title": "Tommy DeVito (American football)",
+        "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
+        "metric": "241,253 views/day",
+        "score_num": 241253,
+        "snippet": "Thomas Nicholas DeVito Jr. is an American professional football quarterback for the New England Patriots of the National Football League (NFL). He played his first five seasons of college football with the Syracuse Orang"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Dune: Part Three",
         "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-        "metric": "299,921 views/day",
-        "score_num": 299921,
+        "metric": "230,553 views/day",
+        "score_num": 230553,
         "snippet": "Dune: Part Three is a 2026 epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and th"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Frankie Valli",
+        "url": "https://en.wikipedia.org/wiki/Frankie_Valli",
+        "metric": "186,284 views/day",
+        "score_num": 186284,
+        "snippet": "Francesco Stephen Castelluccio, better known by his stage name Frankie Valli, was an American singer who was the lead vocalist of the Four Seasons as well as a successful solo artist. He was known for his countertenor vo"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "The Legend of Zelda (film)",
+        "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
+        "metric": "183,252 views/day",
+        "score_num": 183252,
+        "snippet": "The Legend of Zelda is an upcoming fantasy adventure film based on the video game series by Nintendo. It is directed by Wes Ball and written by T. S. Nowlin from a story by Derek Connolly. The film stars Bo Bragason, Ben"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Richard Portnow",
+        "url": "https://en.wikipedia.org/wiki/Richard_Portnow",
+        "metric": "158,334 views/day",
+        "score_num": 158334,
+        "snippet": "Richard Portnow was an American actor known for such films and television series as Good Morning, Vietnam, Barton Fink, Kindergarten Cop, Sister Act, Bogus, Law Abiding Citizen, Private Parts, The Sopranos, Trumbo, Find"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Deaths in 2026",
         "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-        "metric": "161,807 views/day",
-        "score_num": 161807,
+        "metric": "146,975 views/day",
+        "score_num": 146975,
         "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Rav Wilding",
+        "url": "https://en.wikipedia.org/wiki/Rav_Wilding",
+        "metric": "121,790 views/day",
+        "score_num": 121790,
+        "snippet": "Ravin Mika Wilding is a British television presenter and former police officer who served with the British Transport Police and Metropolitan Police Service."
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Avengers: Secret Wars",
         "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
-        "metric": "146,937 views/day",
-        "score_num": 146937,
+        "metric": "121,020 views/day",
+        "score_num": 121020,
         "snippet": "Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is inte"
       },
       {
@@ -74,8 +101,8 @@
         "platform": "Encyclopedia/Facts",
         "title": "Killing of JonBenét Ramsey",
         "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-        "metric": "132,081 views/day",
-        "score_num": 132081,
+        "metric": "108,367 views/day",
+        "score_num": 108367,
         "snippet": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported m"
       },
       {
@@ -83,85 +110,50 @@
         "platform": "Encyclopedia/Facts",
         "title": "Nick Cannon",
         "url": "https://en.wikipedia.org/wiki/Nick_Cannon",
-        "metric": "109,476 views/day",
-        "score_num": 109476,
+        "metric": "99,390 views/day",
+        "score_num": 99390,
         "snippet": "Nicholas Scott Cannon is an American comedian, actor, and rapper. He began his career on Nickelodeon's All That before going on to host Wild 'n Out, America's Got Talent, Lip Sync Battle Shorties, and The Masked Singer."
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "The Four Seasons (band)",
-        "url": "https://en.wikipedia.org/wiki/The_Four_Seasons_(band)",
-        "metric": "97,393 views/day",
-        "score_num": 97393,
-        "snippet": "The Four Seasons were an American pop and rock band formed in 1960 in Newark, New Jersey, by Frankie Valli, Bob Gaudio, Tommy DeVito, and Nick Massi. From 1970, they were also occasionally named Frankie Valli and the Fou"
+        "title": "PMSF",
+        "url": "https://en.wikipedia.org/wiki/PMSF",
+        "metric": "98,887 views/day",
+        "score_num": 98887,
+        "snippet": "In biochemistry, phenylmethylsulfonyl fluoride (PMSF) is a serine protease inhibitor commonly used in the preparation of cell lysates. PMSF does not inactivate all serine proteases. The effective concentration of PMSF is"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "2027 PDC World Darts Championship",
         "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
-        "metric": "97,065 views/day",
-        "score_num": 97065,
+        "metric": "96,379 views/day",
+        "score_num": 96379,
         "snippet": "The 2027 PDC World Darts Championship is an ongoing professional darts tournament that is taking place from 11 December 2026 to 3 January 2027 at Alexandra Palace in London, England. The 34th World Darts Championship org"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "List of Marvel Cinematic Universe films",
-        "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-        "metric": "85,995 views/day",
-        "score_num": 85995,
-        "snippet": "The Marvel Cinematic Universe (MCU) centers on American superhero films produced by Marvel Studios, based on characters from Marvel Comics publications. The MCU is the shared universe in which all of the films are set. M"
+        "title": "Bo Bragason",
+        "url": "https://en.wikipedia.org/wiki/Bo_Bragason",
+        "metric": "94,089 views/day",
+        "score_num": 94089,
+        "snippet": "Bo Bragason is an English actress. On television, she is known for her roles in the BBC One series Three Girls (2017), The Jetty (2024) and King & Conqueror (2025), the Disney+ series Renegade Nell (2024), and the Amazon"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Bob Gaudio",
-        "url": "https://en.wikipedia.org/wiki/Bob_Gaudio",
-        "metric": "84,558 views/day",
-        "score_num": 84558,
-        "snippet": "Robert John Gaudio is an American singer, songwriter, musician and record producer, best known as the keyboardist and backing vocalist of the 1960s pop rock band The Four Seasons. Gaudio wrote or co-wrote the vast majori"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Ray Gunn",
-        "url": "https://en.wikipedia.org/wiki/Ray_Gunn",
-        "metric": "82,501 views/day",
-        "score_num": 82501,
-        "snippet": "Ray Gunn is a 2026 American animated mystery science fiction film directed by Brad Bird and written by Bird and Matthew Robbins. It stars Sam Rockwell as Ray Gunn, the last human private detective, in a retro-futuristic"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Carlos Tevez",
-        "url": "https://en.wikipedia.org/wiki/Carlos_Tevez",
-        "metric": "80,721 views/day",
-        "score_num": 80721,
-        "snippet": "Carlos Alberto Tevez is an Argentine professional football manager and former player. A dynamic forward in his prime, Tevez was capable of playing as a striker, as a winger, as a supporting forward, or as an attacking mi"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Carol Kirkwood",
-        "url": "https://en.wikipedia.org/wiki/Carol_Kirkwood",
-        "metric": "80,269 views/day",
-        "score_num": 80269,
-        "snippet": "Carol Anne Kirkwood is a retired Scottish weather presenter. She was trained by the Met Office and worked for the BBC between 1998 and 2026. She is best known for being the main weather presenter for BBC Breakfast for ov"
+        "title": "Sam Neill",
+        "url": "https://en.wikipedia.org/wiki/Sam_Neill",
+        "metric": "84,979 views/day",
+        "score_num": 84979,
+        "snippet": "Sir Nigel John Dermot \"Sam\" Neill was a New Zealand actor. Known as a leading man in film and television, he received nominations for three Primetime Emmy Awards and three Golden Globe Awards. He was appointed an Officer"
       },
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "latveria",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "deadpool",
+        "title": "covid test",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "200+",
         "snippet": "Breakout search trend (200+)"
@@ -169,7 +161,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "justicia",
+        "title": "dallas cowboys waive super bowl wr",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "100+",
         "snippet": "Breakout search trend (100+)"
@@ -177,7 +169,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "casen carver",
+        "title": "mcu",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "100+",
         "snippet": "Breakout search trend (100+)"
@@ -185,15 +177,15 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "snap",
+        "title": "letitia wright",
         "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "5000+",
-        "snippet": "Breakout search trend (5000+)"
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
       },
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "stan lee",
+        "title": "hawkeye",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "200+",
         "snippet": "Breakout search trend (200+)"
@@ -201,15 +193,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "judge orders detainee freed seattle",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "hayley atwell",
+        "title": "truck accident lawyer",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "200+",
         "snippet": "Breakout search trend (200+)"
@@ -217,7 +201,23 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "salma hayek",
+        "title": "red",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "1000+",
+        "snippet": "Breakout search trend (1000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "jon bernthal",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "chiikawa",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "100+",
         "snippet": "Breakout search trend (100+)"
@@ -225,100 +225,100 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "sasha obama",
+        "title": "ps5 slim",
         "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "200+",
-        "snippet": "Breakout search trend (200+)"
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-        "metric": "308 pts",
-        "score_num": 308,
-        "snippet": "HN discussion (92 comments)"
+        "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+        "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "metric": "67 pts",
+        "score_num": 67,
+        "snippet": "HN discussion (20 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "\"I can't give you that tokenizer\"",
-        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-        "metric": "1814 pts",
-        "score_num": 1814,
-        "snippet": "HN discussion (531 comments)"
+        "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+        "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+        "metric": "136 pts",
+        "score_num": 136,
+        "snippet": "HN discussion (7 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-        "metric": "526 pts",
-        "score_num": 526,
-        "snippet": "HN discussion (200 comments)"
+        "title": "Starship Caught",
+        "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+        "metric": "1403 pts",
+        "score_num": 1403,
+        "snippet": "HN discussion (745 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Kimi K3.2 Flash",
-        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-        "metric": "500 pts",
-        "score_num": 500,
-        "snippet": "HN discussion (102 comments)"
+        "title": "Tell HN: Upvote interesting stories on /newest",
+        "url": "https://news.ycombinator.com/item?id=51008888",
+        "metric": "751 pts",
+        "score_num": 751,
+        "snippet": "HN discussion (82 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Ask HN: Where did you move to from Claude Code",
-        "url": "https://news.ycombinator.com/item?id=51002896",
-        "metric": "70 pts",
-        "score_num": 70,
-        "snippet": "HN discussion (30 comments)"
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "url": "https://mistral.ai/news/mistral-discovery/",
+        "metric": "1465 pts",
+        "score_num": 1465,
+        "snippet": "HN discussion (300 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Opus 5.6 and Sonnet 5.6",
-        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-        "metric": "1152 pts",
-        "score_num": 1152,
-        "snippet": "HN discussion (1261 comments)"
+        "title": "Moonshot Kimi 3.2 Flash",
+        "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "metric": "20 pts",
+        "score_num": 20,
+        "snippet": "HN discussion (2 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-        "metric": "371 pts",
-        "score_num": 371,
-        "snippet": "HN discussion (61 comments)"
+        "title": "Verified ZDR",
+        "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+        "metric": "456 pts",
+        "score_num": 456,
+        "snippet": "HN discussion (207 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Upload your agent logs to accelerate open-source LLM research",
-        "url": "https://commontraces.org/",
-        "metric": "677 pts",
-        "score_num": 677,
-        "snippet": "HN discussion (240 comments)"
+        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+        "url": "https://news.ycombinator.com/item?id=51016411",
+        "metric": "431 pts",
+        "score_num": 431,
+        "snippet": "HN discussion (48 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-        "url": "https://news.ycombinator.com/item?id=51000903",
-        "metric": "326 pts",
-        "score_num": 326,
-        "snippet": "HN discussion (54 comments)"
+        "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+        "url": "https://mistral.ai/pricing/",
+        "metric": "286 pts",
+        "score_num": 286,
+        "snippet": "HN discussion (62 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Pi Roam",
-        "url": "https://pi.dev/roam",
-        "metric": "801 pts",
-        "score_num": 801,
-        "snippet": "HN discussion (225 comments)"
+        "title": "The bitter lesson is still upon us",
+        "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+        "metric": "118 pts",
+        "score_num": 118,
+        "snippet": "HN discussion (53 comments)"
       }
     ],
     "page_signals": {
@@ -334,14 +334,6 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "DAWN's EP Merges Korean Heritage with Nature - 조선일보",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUF9NWVlDQ2ZpeWx5S1dhT1h1TnJxdkdFdnVnVVFiT1JSVXliVVBZaEUtYm1FblNKTVljeTlsNko4a01tbGZuR2hnX0p6LTRacW9HMkRmZUc0VEhDV2NzdmFZbXloc3ZpblJtSG9pUmdqX0owekdjbFRfYlhMT0w2Z2NnbFlueVRaSDVMRjRB?oc=5",
-          "metric": "Tue, 27 Oct 2026 07:00:00 GMT",
-          "snippet": "DAWN's EP Merges Korean Heritage with Nature&nbsp;&nbsp;조선일보"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
           "title": "Streamside Fire in a Foggy Forest - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1felUtbjdidllBRXBweTAyY0dIUlJiNE1XX09wTk50UWpaRm90SmMyeEJVRzhRLVRIbHRoZERGaGxlMVpuT0JOczF4RjhNNk41R2VUMGNYcmlOclRx?oc=5",
           "metric": "Tue, 15 Apr 2025 07:00:00 GMT",
@@ -350,10 +342,18 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Melancholic Forest Lofi Ep24 - Study - 90Min ✨🎧 - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aVWhqUUk4Rjkwak5sMHI0Z2kwbmZETmlaaHpCdl9jSXNsanFhaGxEbjZldHF5SzhTcDh5NWV2WDhYR2dvWS02dk00bjI2NnNUNThWZG9fRk5LMFFV?oc=5",
-          "metric": "Mon, 04 Aug 2025 07:00:00 GMT",
-          "snippet": "Melancholic Forest Lofi Ep24 - Study - 90Min ✨🎧&nbsp;&nbsp;YouTube"
+          "title": "Lightning strike over forest during sunset Relaxing Nature Weather 4K - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9OTkg2MW01Z1JXeGExVXRPQ3A4YXJJUVlTTHlkbG55bDNCRk1EaElyQjVnVHI2ZmRvclJnYklMNU55Zw?oc=5",
+          "metric": "Wed, 12 Jan 2022 08:00:00 GMT",
+          "snippet": "Lightning strike over forest during sunset Relaxing Nature Weather 4K&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Watch: So Ji Sub And Park Shin Hye Are Isolated In Dreamy Preview For \"Little House In The Forest\" - Soompi",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSV91OWt4aW5LeHREUUtza21XbEpmNUtKRmpHS1R5MUo2UUNTdGhDVVRCdUhmbTRoVHl2NDJXcGJ0QUpPa1Eyal9KYmZxNDExVHdxWUZralNyRlZ5bDhUV29SRzNza3BERUtTOW1wSGJQWWRlaG9ZaTBvTDZxbnp4cnJZTXdJUXBHNy1MUVdrbS1fdTdjMEpONkJTY1FBc1padXRGdkFlT0l5d0h4Y2pkdXR3?oc=5",
+          "metric": "Sat, 24 Mar 2018 07:00:00 GMT",
+          "snippet": "Watch: So Ji Sub And Park Shin Hye Are Isolated In Dreamy Preview For \"Little House In The Forest\"&nbsp;&nbsp;Soompi"
         },
         {
           "source": "Google News",
@@ -398,10 +398,10 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "A Rainy Day in 4K Cozy Coffee Shop ❄ Background Instrumental to Relax, Study, Work - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xZkZVb1RzVGRiQ0ZuVHhJREhpbUVHUHhsLWttQUp1cXpXVjI0SkxSeEd5eUNzWWtrUXI0TXhqeVQ0QWNTMzR0VjhDa0VHUDAya0RWQ3BR?oc=5",
-          "metric": "Wed, 01 Feb 2023 13:00:02 GMT",
-          "snippet": "A Rainy Day in 4K Cozy Coffee Shop ❄ Background Instrumental to Relax, Study, Work&nbsp;&nbsp;YouTube"
+          "title": "Rain Sounds for Sleeping - BLACK SCREEN - Sleep FAST with Heavy Rain (NO AI, NO Mid-Roll ADS) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DSFlhSE9OdThHMXpQV0tHWmtnSkRpQ2pZZVVISl94RnhCaVNhMWxTeXA4VkpLbmRxZG1mZXJnN0pBYzFOZXNWbWVKYzlYVGRWVHJtYkJ3?oc=5",
+          "metric": "Tue, 22 Dec 2026 23:40:04 GMT",
+          "snippet": "Rain Sounds for Sleeping - BLACK SCREEN - Sleep FAST with Heavy Rain (NO AI, NO Mid-Roll ADS)&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
@@ -410,46 +410,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0TTY0TlYwNnZnZGJmMmU4cGtvSmo3VnRwRUV3UEpIcFZENk4xUUc5XzR2T3ZTV1JFNTdiREIyRU9XQTA3WUEycjFvVnBQN0RkM0xPYllB?oc=5",
           "metric": "Tue, 08 Nov 2022 19:00:12 GMT",
           "snippet": "Night Train Ambience on a Rainy Night | Train & Rain Sounds 8 Hours&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Clair Obscur: Expedition 33 | The Manor's Fireplace [12 hours] - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lT3V5eW9hN0NKekJBT3NURTNFakUtUTlMdGFUdHU4aHJiVXR0dFR2Sm9MRXc4VkVFSDV2VFhCODdmT2E4LUtZVUJJZTI0S3Y5d3pmbXdR?oc=5",
-          "metric": "Fri, 18 Dec 2026 10:00:21 GMT",
-          "snippet": "Clair Obscur: Expedition 33 | The Manor's Fireplace [12 hours]&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Rain Sound and Rainforest Animals Sound - Relaxing Sleep - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40Z25JUjAtVlBFRUZ4NHZwRUtYS1RONjdkLVY4dVFWRXNRVThJWmlWUFdESFhhSExYeWk4ZVRBY1NHVDREVDNvU0VMTnZWUXh5Z0Fkdnln?oc=5",
-          "metric": "Fri, 07 Nov 2014 02:07:55 GMT",
-          "snippet": "Rain Sound and Rainforest Animals Sound - Relaxing Sleep&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Misty Forest Mountain River Rapids | 4K White Noise Nature Sounds for Sleep and Relaxation - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzdV9BVDlTa1VwOGYwWGlGOU5Vb183Sl93b0h2S2ZFVFdXQWtZNmdlWlZJSl9ISjRiU0ZTOU93dnlPNDZ5XzNCcjlzUC1xUnU4dm9KNTRR?oc=5",
-          "metric": "Mon, 30 Sep 2024 13:45:47 GMT",
-          "snippet": "Misty Forest Mountain River Rapids | 4K White Noise Nature Sounds for Sleep and Relaxation&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Reddit (Search) r/CozyPlaces",
-          "platform": "Reddit",
-          "title": "First Christmas in our dream home. Pure cozy, magical, warm vibes. - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXJRNHJKMW9PWG9iS2NWU3JMbG42b3pLejFEWjFHUUdoZUM4ekhCdkNyRk54em9nYnJrcm9SOVJMMUxFWnZPanptcjE4Umc1OHV4N1BsQjdEdVNyTkJ5bVhIbVFJVXN6THYtbGJGMWd6VEgyaTh1dG56V3N4cTFtOTBJMzZEUnJneTNCN0xOWUNpeHkxa204S1Vmc19qUQ?oc=5",
-          "metric": "Mon, 21 Dec 2026 02:40:12 GMT",
-          "snippet": "First Christmas in our dream home. Pure cozy, magical, warm vibes.&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/CozyPlaces",
-          "platform": "Reddit",
-          "title": "My daughter’s playroom 🌈 - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSnRZQTgxdFZPOVhncEk2UUMwLVQ3anZDQU0ybWJXNEo5b3BfMkV0a0FHd2tTN0Mxa2FlcENRNFFtbnVIZWE4SXR6MkhWMFJlcVpwbDNXUnFKb2J0b0tPeWtCTi1id3llUXAyYllnMC1pMm85ZkNSYjJJWEhDamF0Yw?oc=5",
-          "metric": "Sun, 20 Dec 2026 18:51:02 GMT",
-          "snippet": "My daughter’s playroom 🌈&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/CozyPlaces",
@@ -466,6 +426,46 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNFVLc1VrVUgxVlRuNnhRYjh5SDZOVlhmem5GNk1qRU9qb2g2MXczWFozbWR4Nzc3U0YzcGdjVTl4eWNiZHlwMEhaY0M5SEtRd2k5RjhTaFN1YXVFNTltSkF2QWNEY3pGaFRvLVh1OGdjbnVfd1RRX3ZObXIzR0FaNlZ0SHFMcHhLY2k1S1ZfWFhwdw?oc=5",
           "metric": "Sun, 13 Apr 2025 07:00:00 GMT",
           "snippet": "The cabin I stayed in this weekend&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/CozyPlaces",
+          "platform": "Reddit",
+          "title": "A tiny house stay, Victoria, Australia - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR3c1SWhENG9saDMzWXpfUU50UGdoOHBEdTUxSkFLNlBVNVlCR1Nla25EZXcxampGOUhpelh3a2dhQTg1d1V3UHl2VDNFQ0xHWWNXZnBSM2pZQ0dnMm1pU2pGLWRWbHhCcXNWY21xWEpaQkFZd3lSa2FkTmJSRzVKSnBwbHAyRVpsYjV4QTFaMjl6MTA?oc=5",
+          "metric": "Thu, 05 Sep 2019 07:00:00 GMT",
+          "snippet": "A tiny house stay, Victoria, Australia&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/CozyPlaces",
+          "platform": "Reddit",
+          "title": "Odette, a Parisian Pattiserie in the Latin Quarter. Saw this place originally on reddit, totally exceeded cozy vibes irl! - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMXBDRzNNRUVLQVdkZ3JKRjZqWS1SVzd2YW1LM1pXZDhhOTEwaTRmV0hyRno3MWlHMEFOaXgtTzRabFJzT0dDaHl6THNld0l1U3VsQWJxZF9QV0tLQWtkTE9XZGV6NmtDX0hfaUdjZ1FjaFRyZWk5Wm8tU2FEbUYwdXhndlEtOGlJWi16TXplR0Q0WDhNS2gzdWJMRWxYYnR5dVI1ag?oc=5",
+          "metric": "Mon, 15 Jul 2019 07:00:00 GMT",
+          "snippet": "Odette, a Parisian Pattiserie in the Latin Quarter. Saw this place originally on reddit, totally exceeded cozy vibes irl!&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/CozyPlaces",
+          "platform": "Reddit",
+          "title": "This restaurant in Kyoto - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3Ewb1BYdC11ZVl4dXU1Znc5djltUDM3NnAyZUIybDIxeUZQenp2S3J2Z1RpbHpqZVZ3dXRmUzVQNjF3MjQ4QnhYZlFyMDNMM3ZxZ21JMlY5R1hqS2ZFak9Bb0FtRVZBX1FJckF2aVQtZHdxdEtkS1hhOTVCUTMybDBJYw?oc=5",
+          "metric": "Sat, 22 Jun 2019 07:00:00 GMT",
+          "snippet": "This restaurant in Kyoto&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/raining",
+          "platform": "Reddit",
+          "title": "Stuck in the car during heavy rain and strong winds. - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3dGNWFfeVhNTkprbFRQS25MXzJXMHUweWczWHM3WjVVblRFbEdaQ1lyS1Fra1J2MHJNS3hXblBBdkVMX0JYNmtLcmtZOVNuVUVzdFpzTHVrWDdMRDhnd3BZTzA3Tk9nem1Wa25DalZkT2p0X3pOMDRpUHJVdVJaWjFYc29vQV9hMkU3aGJsU1Ytd1RFd3JaTE9EUQ?oc=5",
+          "metric": "Sun, 19 Mar 2017 07:00:00 GMT",
+          "snippet": "Stuck in the car during heavy rain and strong winds.&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/raining",
+          "platform": "Reddit",
+          "title": "Favorite rain sounds to sleep too. - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUGdRWU1ObVVvUV94TVpvRXdkc0lWZzN5TmRiMDg2emZ0bFNMRUVlVzFtdlRUQ0IyeHp4RmhFRHJ2blhnTUhhQVY5eTNUMHQtQlgyLXdJd0hnczJncG1SYmVUQ1BDNGpiRXZsNEJMaHBwdWs2ZDRjMDhGV1dWRXVaUFdHWDlLcGd5SndR?oc=5",
+          "metric": "Thu, 29 Jun 2017 07:00:00 GMT",
+          "snippet": "Favorite rain sounds to sleep too.&nbsp;&nbsp;Reddit"
         }
       ],
       "cozy-cooking-demo": [
@@ -474,7 +474,7 @@
           "platform": "Web/News",
           "title": "Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts - BuzzFeed",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IaDA0bDdlb0FhT1FkSm1aaHFUb1RaZHdic2dBMFlXdU1mYmNfNnA4UTNabmJzVllfUmZEdzVRd2lCanVuZHVfbFEtUVBFZ3ppS0NlejNCM2d6Y1ZVVVdKdFdyUzJFQmhPYWllNVJudEs?oc=5",
-          "metric": "Fri, 18 Dec 2026 00:06:06 GMT",
+          "metric": "Fri, 18 Dec 2026 00:13:41 GMT",
           "snippet": "Give The Foodie In Your Life One Of These 20 Irresistibly Unique Edible Gifts&nbsp;&nbsp;BuzzFeed"
         },
         {
@@ -488,18 +488,26 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "50+ Things to Do This Winter That’ll Make You Forget How Cold You Are - The Everygirl",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZTWd6VzNfakw0VUlncmV6blZzR01uUHBOaUJYTkljZXg5MXFJQm84X1FsU1hZZE1CVUJLRFVGRkVaQ3VjTkVDMS1hZk1rMndxVnhXcXBNcGtxeVhu?oc=5",
-          "metric": "Wed, 16 Dec 2026 19:34:00 GMT",
-          "snippet": "50+ Things to Do This Winter That’ll Make You Forget How Cold You Are&nbsp;&nbsp;The Everygirl"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
           "title": "Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlBQRmVqblZheFh5V1dqaHRRQk5oQklnb0psT1d2WEdHNHZCTm9VUEx5YUZfSjZRZGliWTZ2WjRxRUxSMEJXRnF0MUdURmoxYzQwVTdhOHJVRFBieGhwMWpsUXRmbzR0ZjBZOTBGUnNNMmFfZTJ5TTZZOTJrUHhjUEc1eFVFN1ZVQ0liVU9wXy1RQQ?oc=5",
           "metric": "Tue, 13 Oct 2026 07:00:00 GMT",
           "snippet": "Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall&nbsp;&nbsp;Good Housekeeping"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5",
+          "metric": "Thu, 24 Sep 2026 07:00:00 GMT",
+          "snippet": "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review&nbsp;&nbsp;BuzzFeed"
+        },
+        {
+          "source": "Reddit (Search) r/FoodPorn",
+          "platform": "Reddit",
+          "title": "[OC] I’m a Home Cook trying to learn fine dining techniques. Here’s Duck Breast, roasted acorn squash, miso mint pea puree, candies cherries, elderflower-cherry gastrique - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNWJTMUhHaEpGT2dwcEs2UWFGT0lDd0dhTGFsZFhFTnhRcnd2b29DZk95RVdROVBDeXAtSmk4TGdnRmtvV01qc04tUDlXU1dRNGlKZGRLRzdqZzBqY3RNS2h6UzZHYlBkdHd2OEh5dTVacktUSGxySkRkZWtncFhHSEtycVhUSzB2alN2d0tlWDQ5eWpYR0FMU0R4M3Rhdw?oc=5",
+          "metric": "Wed, 23 Dec 2026 00:20:52 GMT",
+          "snippet": "[OC] I’m a Home Cook trying to learn fine dining techniques. Here’s Duck Breast, roasted acorn squash, miso mint pea puree, candies cherries, elderflower-cherry gastrique&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/FoodPorn",
@@ -534,52 +542,28 @@
           "snippet": "[Homemade] Slow braised Chuck roast, topped with red wine reduction sauce, gremolata, & creamy white-cheddar & black pepper polenta&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Reddit (Search) r/FoodPorn",
-          "platform": "Reddit",
-          "title": "Kyushu Jangara Ramen in Harajuku, Tokyo. [392x589] [OC] - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTExVYTZXcUlyMzVHU05ZVHhVeTRENG5LcGJjaTNmZkxRaU5xeGRrWlZ3aWFWU0I2TmtfNGU1MS1ERFREakFvRm9MSTlDT0JKYzQ5LXY3SzFRN1lLdHdYSzZhSHJIT3VTY2pweENZb1RjU203cjJKU3M1bjV4WGtRMGl0RkdqR0kzNXk4RTk0Rzl0NGEtTTBkY0hJcTRMV3hfVUE?oc=5",
-          "metric": "Sun, 20 Jan 2013 08:00:00 GMT",
-          "snippet": "Kyushu Jangara Ramen in Harajuku, Tokyo. [392x589] [OC]&nbsp;&nbsp;Reddit"
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "cozy cooking vibes only 🧈🌿🧄 #kitcheninspo #dinnerideas #pinterestaesthetic #recipes #homecooking #easyrecipes #cookingvideo #weeknightmeals #homemade #roastedchicken - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UTDlIWkdjcXJsUjBNME03R2hlaWpFZV9TeUdfOXFzWnBsTTYyUmhfZmdsbmtZaXZIbnc3M0VoNjFLZlBNVHhiUFlFLUxPRGV2VjRCUVR3?oc=5",
+          "metric": "Sun, 27 Apr 2025 07:00:00 GMT",
+          "snippet": "cozy cooking vibes only 🧈🌿🧄 #kitcheninspo #dinnerideas #pinterestaesthetic #recipes #homecooking #easyrecipes #cookingvideo #weeknightmeals #homemade #roastedchicken&nbsp;&nbsp;Instagram"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Anaya chocolate 🍫# #asmr #ytshorts #contentcreator #satisfying - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Ma1NRdUFvUS1YeWJLMFptdzJDUXFKbUxQblRvdkJXNC0yMUhvcVhFd0VOX1JMM2pPMlpHRUZaamE0UQ?oc=5",
-          "metric": "Sun, 13 Sep 2026 07:00:00 GMT",
-          "snippet": "Anaya chocolate 🍫# #asmr #ytshorts #contentcreator #satisfying&nbsp;&nbsp;YouTube"
+          "title": "A cosy date night at home 🤍✨ Pouring love, cooking comfort. I made our favourite Appam & Kerala Chicken Stew for the perfect warm, homely dinner. Nothing beats simple moments, good food, and us. 🥥🍲💛 #appam #chickenstew #keralarecipes #southindianf - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhRGczQTZiVmpSU19naUpBRC0ycFRmcnlWM0dNbzhQMGI4eGFkVElhbE02Smx1OUk4a3RlOFRYZWNVVkdjaExjMlRJcUVxLTcxUFp4cVB3?oc=5",
+          "metric": "Wed, 19 Nov 2025 08:00:00 GMT",
+          "snippet": "A cosy date night at home 🤍✨ Pouring love, cooking comfort. I made our favourite Appam & Kerala Chicken Stew for the perfect warm, homely dinner. Nothing beats simple moments, good food, and us. 🥥🍲💛 #appam #chickenstew #"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "This rich, chocolate confection, with its fudgy Nutella sauce and crunchy chocolate topping, has an A.S.M.R.-worthy crunch that makes each bite more satisfying than the last. https://nyti.ms/4gx7ubs - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLXVwRDdnSENQMWlTc3lXNXZ0RmxGaDBkSERDV3FwQ3JmRDRzWDZsWmFGSUJNYnZYQ0drd2JMbU44TERvdTF2NVZsY3k0TklwUWVTbnotc3I0QlpwVWROdlo2RnpiakNaMGhYUmxOcEloUlZjSjlNN2RrbVNSeVZ2aUZMb01SQ0thaEJZVlJhMDNVNlVQSnFtVXczUm1lWmNtSW1obXdrWWE2NUFWTWhNdGo4MXViaXZTLU1QWjZKMmhPTlc0T0RUWDcyM19kdkthZHRV?oc=5",
-          "metric": "Thu, 03 Sep 2026 07:00:00 GMT",
-          "snippet": "This rich, chocolate confection, with its fudgy Nutella sauce and crunchy chocolate topping, has an A.S.M.R.-worthy crunch that makes each bite more satisfying than the last. https://nyti.ms/4gx7ubs&nbsp;&nbsp;Facebook"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "I learned this trick with a friend from Italy, now I only make this classic Italian chicken created by That Recipe US with That Recipe US’s original sound - That Recipe US - NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNdENuSl9Vd1NVQUsya2RMSmZPYzNfMjFhZGJqYXpPUFlTY2h2LTU0RzZ0M21hV0N4bEFNWWQ1S09fS1ktX0w5ZU4zQlF3Q3EzTUNCZURhZlZSYUJYTjNkZl9kbEd4NTZvNlpybHI1aW5BNGtxOXVkZ1V2LXFpMkUyQjdQZ29IejNLYjNKRlJZQjhpM2F6VWVHTktBeXM2OWc3ODJDcFNlMnVDYjlKOGMtVld1d3h5OHlPRjBlMUVQWmxEU1JteFF1Tzh5czVRd1pHQXpWM0FNYVdLN085N0ljeXhGeGJ3eW1kTnNhQS1haEdnYjVwVjdGdm5EZkJWVlItVWI3ZEdJZTFxNkx3cDVneHJ1UmNyc0xOYmg5U1dpMHdvZ211SVBGamN5NEI3YklycDcxaG4xTGtuMHdMejNGM3EzSXlmN0JoNW1SMUtmUXQ?oc=5",
-          "metric": "Tue, 21 Jan 2025 08:00:00 GMT",
-          "snippet": "I learned this trick with a friend from Italy, now I only make this classic Italian chicken created by That Recipe US with That Recipe US’s original sound - That Recipe US&nbsp;&nbsp;NewsBreak: Local News & Alerts"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "These are the best creators on food TikTok you need to follow for mouth-watering content - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3d4QzZkMm1wR2lSdkdOOGc3R2s5bUVVblVaOEZNREtNT1JQT1cyQ2t3ZVlWdnNkYVlvdzZBbVNzbk01bTBMZWlRcGhEZGh3TTZfRlBjVVZnY1c2ZzlINmx4X0FNeEZuQUVpcmtrS1d1WV9BTzhVTkxUVGVULXFYTmdGVQ?oc=5",
-          "metric": "Thu, 26 Oct 2023 07:00:00 GMT",
-          "snippet": "These are the best creators on food TikTok you need to follow for mouth-watering content&nbsp;&nbsp;Business Insider"
-        },
-        {
-          "source": "Reddit (Search) r/Cozy",
-          "platform": "Reddit",
-          "title": "This is all I ever wanted ☃️🎮 - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lREY4bVdLbzRiR2FDMXRGMk1WRm5oRGNOakVDdURzbC10aEl1ZzZ0dnJHYWR1bUp5SF9HdlF2NU5uREVtZkFxbmNrWjVYLXcySUxpSENIYXQtMVdTWVNDWUg4V1lwVFhGdWVyd3BxUDZOOHJZR3dKbllPY0NNdw?oc=5",
-          "metric": "Mon, 14 Dec 2026 14:21:18 GMT",
-          "snippet": "This is all I ever wanted ☃️🎮&nbsp;&nbsp;Reddit"
+          "title": "SPAM. . What comfort food recipes are we missing? 👀 - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdVJ6Z1hhREp0UTBOaDNoQ0hQdlZSVVVHV3lZX19CU0x4OFRaM1c5Y203SGlza0pMSkRKWFNPMUF4RjNMcnN0WVlqR3BmbUNQX3pPczJlS3Y0ZWdEa2tvM1dqMldkYzJxOHNFcUpuNE9kMkpMdkZzbFZFbEU5cG91a3NvT3NTSGdvVzlxY0JkZlJYM0tRTkh6WmVNWkx2a3BTa3c?oc=5",
+          "metric": "Fri, 11 Dec 2026 17:05:03 GMT",
+          "snippet": "SPAM. . What comfort food recipes are we missing? 👀&nbsp;&nbsp;Facebook"
         },
         {
           "source": "Reddit (Search) r/Cozy",
@@ -610,43 +594,27 @@
           "platform": "Reddit",
           "title": "Has anyone found any cozy, affordable cardigans on Amazon? - Reddit",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcU5vdkhVNE9zUVJ2b2dWTU1laHdLSXBLT3hLd1lOa1hwSkNiTzRQbE5ZNlVVN3JqY2NSbmQxY3dQdW1DcUxLRHNpTk5FelFzeUxvYzdmajVPeW5LUnY1RDBlamFULWJ2Rlc2UE5rOFhVRlZOaUlWQnBYSFljLTZNbkNsZjlUMldpY2Roc1FHQWRaa3VLTE8zNDVlSE45Zw?oc=5",
-          "metric": "Sat, 22 Feb 2025 08:00:00 GMT",
+          "metric": "Sun, 23 Feb 2025 08:00:00 GMT",
           "snippet": "Has anyone found any cozy, affordable cardigans on Amazon?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
+          "title": "cozy ikea recommendations? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53NXlGZXF2V0tKUGktT0dXZ2IyRFd4R2FKSVpkUWlzaHJpd2EwWXpxbUU5VG9vb1diVzhDNDVhWS02TEp4QkhJTHRMMGRiSlZkQWhmck9ET0xxMy1KR2xhWnN1MmtVUmtRQkFfQmhhZXNsVVNuSUZfYTFSMU5RQQ?oc=5",
+          "metric": "Fri, 29 Aug 2025 07:00:00 GMT",
+          "snippet": "cozy ikea recommendations?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Anaya chocolate 🍫# #asmr #ytshorts #contentcreator #satisfying - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Ma1NRdUFvUS1YeWJLMFptdzJDUXFKbUxQblRvdkJXNC0yMUhvcVhFd0VOX1JMM2pPMlpHRUZaamE0UQ?oc=5",
+          "metric": "Sun, 13 Sep 2026 07:00:00 GMT",
+          "snippet": "Anaya chocolate 🍫# #asmr #ytshorts #contentcreator #satisfying&nbsp;&nbsp;YouTube"
         }
       ],
       "history-stories-demo": [
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SOG8yb0V3TmtsNG9lNXdONHBRZ1FIbW1QUXZhQi0xX3ZDLTZFamQyMVRvNlJpNjUtZ2ZuaGFZQWMzMHpXMG5TQTJoR1FrRkNHcmc?oc=5",
-          "metric": "Sun, 20 Dec 2026 17:08:47 GMT",
-          "snippet": "'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined f"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "I'm shocked and saddened that I found out today that Nike was terminating me for an investment in a youth basketball league. I grew up on Nike. It's all I have ever known and loved. I have poured into the hoops community at every level and have invested milli - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5odVJRS2U5S09ZNmlNaEs2Rm5heVVHRTNGN18wWmpDVEVKc3dmMVlCRW11RHZkS0dSTWFUY18zUGM0bTFpZGVJc3NJOUxlaWhmc3c?oc=5",
-          "metric": "Tue, 22 Dec 2026 05:45:33 GMT",
-          "snippet": "I'm shocked and saddened that I found out today that Nike was terminating me for an investment in a youth basketball league. I grew up on Nike. It's all I have ever known and loved. I have poured into the hoops community"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Strangest Lightning on Earth - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BRU1HeV85dTdqbnlRUXJlX3c4RWZrUnBtR25CUVNXRUVjWkZ3Rkx5YjNsY1VQMlQyMmNoaHdJelVxVXh5SGRQUkd6YmYwUG00eWRBZWlB?oc=5",
-          "metric": "Sat, 28 Feb 2026 03:25:12 GMT",
-          "snippet": "The Strangest Lightning on Earth&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’ - Taste of Country",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96V0V2NjZDMG5HVHMxc3ZxOWZ1dkZSZFZQUDM1WVN2NDIxbHppc01nTWRyZHdicE5vZ2FnTmltZ2cxSlg4UGVvZjVaMUtpR1k2UGN5LXoyc1RYU2pPcW8xc0JjbU90RHB4b3BlSEdnSTJ2RXdJMVk4eEprcnozTHc?oc=5",
-          "metric": "Wed, 16 Dec 2026 14:45:04 GMT",
-          "snippet": "Here’s the Crazy Untold Story Behind Kenny Rogers’ Signature Hit, ‘The Gambler’&nbsp;&nbsp;Taste of Country"
-        },
         {
           "source": "Google News",
           "platform": "Web/News",
@@ -670,6 +638,38 @@
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc19VVlN3ZW1ORi1PWjFfYkZGWEtIcGctU2tfdjVabVhJVjNlUmx1Z1dnT0ZLN1RoUmtDREdjWVFwYWVlV0UxR29ULUxWOFZMTmctWlIxeENveXhKZXI2ME5SU0puTnB2QXNjQXpnU28xVVdVU3VqUDl2WFNmNG5VNGN3TjBlY1c1R0xkMkt6X1liM1hvLS1NSzJGQWNCbXJ4NEN4bGxPVy1vWml5TFoxSHpzbURtcWo1SEV6WXo1NDI3eU1Dc1ZnMUx0SXZWOGZt?oc=5",
           "metric": "Wed, 25 Nov 2026 08:00:00 GMT",
           "snippet": "The Bizarre True Story Behind Netflix’s ‘The Trials Of Karen Read’—Where Is She Now?&nbsp;&nbsp;Forbes"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "78 Bizarre And Fascinating History Facts That Might Change Your Perspective Of The Past (New Pics) - Bored Panda",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11bkRrV1hEeUI3T1BhX1VPd3NFUmF1S2g1MUhVVlVzWnJTR0FmX1Y0MzRzYWdVZ1dXYTVOY3VXcUF4MTl3b1B5bXNyTmVqcV9XYkdkalp5NV9aOE1QVVB3cUl0ZlBvV29QYUpkWHdIMA?oc=5",
+          "metric": "Sun, 18 Oct 2026 07:00:00 GMT",
+          "snippet": "78 Bizarre And Fascinating History Facts That Might Change Your Perspective Of The Past (New Pics)&nbsp;&nbsp;Bored Panda"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Mulaney Reads: December - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sSmhndTdsMXEyUUVqUFI1U2JHMnZSemhYRFVBbXQ2SHZTemlhcVBMQldjNjFEcVVtaTNWdmZ0QTBuZk1ERE4xMXJWc1gxVENCVkE?oc=5",
+          "metric": "Wed, 23 Dec 2026 00:32:28 GMT",
+          "snippet": "Mulaney Reads: December&nbsp;&nbsp;Instagram"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "A 35-year-old man went missing early Saturday morning after leaving one of Brooklyn’s biggest nightclubs — the latest in a string of similar disappearances that have plagued the area for years. Keith Nakanishi was last seen leaving Pacha New York on Stewa - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QN3VFMDZrZUw2enotMG5vZ2llOXJ6TU5ualh0M0JtZXBGYnp4aWNDTW55bzk3X0NXT2tQSzZMWjV4dHdlMko2WklKaGliTnRPNXc?oc=5",
+          "metric": "Wed, 23 Dec 2026 07:31:55 GMT",
+          "snippet": "A 35-year-old man went missing early Saturday morning after leaving one of Brooklyn’s biggest nightclubs — the latest in a string of similar disappearances that have plagued the area for years. Keith Nakanishi was last s"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "WHO lying about what? Call me. Yall are the police and I know yall. I want my kids right with me today. - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0UHdfZFZvUEltVFdyVmFoRWVyRVprb1I0Y2I1ZGZtSmN2cUV5dWtWY0F4WElnTXp4VV9ZYXZJU1FwdmpKUC1VdFBRaDdZZlpmNUE?oc=5",
+          "metric": "Wed, 23 Dec 2026 01:54:02 GMT",
+          "snippet": "WHO lying about what? Call me. Yall are the police and I know yall. I want my kids right with me today.&nbsp;&nbsp;Instagram"
         },
         {
           "source": "Reddit (Search) r/history",
@@ -714,10 +714,10 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "(Super)natural Science, with Charles Liu - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTaGFyN25MaFF0M240eTFKNnFyc194Z3NKWDVGQnd0ZjUzRlQ5QnNBMmJFbHlBcW5QVDJpX0NZUnBOenVOUktaZkV0SUloUmNrMGtQeE1B?oc=5",
-          "metric": "Sat, 19 Dec 2026 16:00:16 GMT",
-          "snippet": "(Super)natural Science, with Charles Liu&nbsp;&nbsp;YouTube"
+          "title": "For more than half a century, Clint Eastwood called Warner Bros. home. An extraordinary actor and filmmaker, Clint forever shaped our studio and American cinema. We’re grateful for the stories he told and the privilege of calling him our friend. The lot will nev - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nWHl0LXdlLUJJdGF1RkFMUlBuQnQ2OTFfQ2NpZFVZU1p4Ni1MRFNLbEgzbFhyeEx2VjJhNW9HM2NTQmJzbHFLMGR2b3k2U3p6SXc?oc=5",
+          "metric": "Wed, 23 Dec 2026 06:53:19 GMT",
+          "snippet": "For more than half a century, Clint Eastwood called Warner Bros. home. An extraordinary actor and filmmaker, Clint forever shaped our studio and American cinema. We’re grateful for the stories he told and the privilege o"
         },
         {
           "source": "Google News",
@@ -763,8 +763,8 @@
     },
     "seo_keywords": {
       "nature-ambience-demo": [
-        "cozy room ambience asmr rain on window",
         "cozy raining background",
+        "cozy room ambience asmr rain on window",
         "cozy room ambience rain",
         "misty forest sounds",
         "misty forest background",
@@ -774,7 +774,6 @@
       "cozy-cooking-demo": [
         "aesthetic dinner ideas",
         "aesthetic dinner recipes",
-        "cozy cooking tiktok",
         "satisfying cake eating asmr",
         "satisfying dessert asmr",
         "satisfying cake asmr"
@@ -1321,7 +1320,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1336,8 +1335,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
-            "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SOG8yb0V3TmtsNG9lNXdONHBRZ1FIbW1QUXZhQi0xX3ZDLTZFamQyMVRvNlJpNjUtZ2ZuaGFZQWMzMHpXMG5TQTJoR1FrRkNHcmc?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1345,7 +1344,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1360,8 +1359,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
-            "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SOG8yb0V3TmtsNG9lNXdONHBRZ1FIbW1QUXZhQi0xX3ZDLTZFamQyMVRvNlJpNjUtZ2ZuaGFZQWMzMHpXMG5TQTJoR1FrRkNHcmc?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1369,7 +1368,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1384,8 +1383,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
-            "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SOG8yb0V3TmtsNG9lNXdONHBRZ1FIbW1QUXZhQi0xX3ZDLTZFamQyMVRvNlJpNjUtZ2ZuaGFZQWMzMHpXMG5TQTJoR1FrRkNHcmc?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1393,7 +1392,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1408,8 +1407,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
-            "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SOG8yb0V3TmtsNG9lNXdONHBRZ1FIbW1QUXZhQi0xX3ZDLTZFamQyMVRvNlJpNjUtZ2ZuaGFZQWMzMHpXMG5TQTJoR1FrRkNHcmc?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1417,7 +1416,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1432,8 +1431,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
-            "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SOG8yb0V3TmtsNG9lNXdONHBRZ1FIbW1QUXZhQi0xX3ZDLTZFamQyMVRvNlJpNjUtZ2ZuaGFZQWMzMHpXMG5TQTJoR1FrRkNHcmc?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1441,7 +1440,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1456,8 +1455,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
-            "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SOG8yb0V3TmtsNG9lNXdONHBRZ1FIbW1QUXZhQi0xX3ZDLTZFamQyMVRvNlJpNjUtZ2ZuaGFZQWMzMHpXMG5TQTJoR1FrRkNHcmc?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1465,7 +1464,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1480,8 +1479,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
-            "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SOG8yb0V3TmtsNG9lNXdONHBRZ1FIbW1QUXZhQi0xX3ZDLTZFamQyMVRvNlJpNjUtZ2ZuaGFZQWMzMHpXMG5TQTJoR1FrRkNHcmc?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1489,7 +1488,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1504,8 +1503,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
-            "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SOG8yb0V3TmtsNG9lNXdONHBRZ1FIbW1QUXZhQi0xX3ZDLTZFamQyMVRvNlJpNjUtZ2ZuaGFZQWMzMHpXMG5TQTJoR1FrRkNHcmc?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1513,7 +1512,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1528,8 +1527,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
-            "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SOG8yb0V3TmtsNG9lNXdONHBRZ1FIbW1QUXZhQi0xX3ZDLTZFamQyMVRvNlJpNjUtZ2ZuaGFZQWMzMHpXMG5TQTJoR1FrRkNHcmc?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1537,7 +1536,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1552,8 +1551,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "'DUNESDAY' BREAKS BOX OFFICE RECORD #AvengersDoomsday and #DunePartThree powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two bl - Instagram",
-            "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SOG8yb0V3TmtsNG9lNXdONHBRZ1FIbW1QUXZhQi0xX3ZDLTZFamQyMVRvNlJpNjUtZ2ZuaGFZQWMzMHpXMG5TQTJoR1FrRkNHcmc?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         }
       ]
