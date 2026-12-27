@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T07:54:29.999643+00:00",
+  "generated_at": "2026-12-27T07:54:51.403532+00:00",
   "engine": "Offline Demo (Add free Gemini/Meta/Groq key in Settings for fresh AI ideas)",
   "research": {
-    "researched_at": "2026-12-26T07:54:29.996448+00:00",
+    "researched_at": "2026-12-27T07:54:51.400398+00:00",
     "sources_active": {
       "google_trends": true,
       "google_news": true,
@@ -20,8 +20,8 @@
         "platform": "Encyclopedia/Facts",
         "title": "King (2026 film)",
         "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-        "metric": "617,898 views/day",
-        "score_num": 617898,
+        "metric": "539,928 views/day",
+        "score_num": 539928,
         "snippet": "King is a 2026 Indian Hindi-language action thriller film co-written and directed by Siddharth Anand. Produced by Gauri Khan and Mamta Anand under Red Chillies Entertainment and Marflix Pictures, the film stars Shah Rukh"
       },
       {
@@ -29,8 +29,8 @@
         "platform": "Encyclopedia/Facts",
         "title": "Harry Potter (TV series)",
         "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-        "metric": "446,017 views/day",
-        "score_num": 446017,
+        "metric": "534,810 views/day",
+        "score_num": 534810,
         "snippet": "Harry Potter is a fantasy television series developed by Francesca Gardiner for HBO, based on the book series by J. K. Rowling. It is the second screen adaptation of the books, following the film series distributed by Wa"
       },
       {
@@ -38,130 +38,122 @@
         "platform": "Encyclopedia/Facts",
         "title": "Avengers: Doomsday",
         "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-        "metric": "432,678 views/day",
-        "score_num": 432678,
+        "metric": "438,750 views/day",
+        "score_num": 438750,
         "snippet": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is th"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Clint Eastwood",
-        "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
-        "metric": "386,300 views/day",
-        "score_num": 386300,
-        "snippet": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergi"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Saturday night special",
-        "url": "https://en.wikipedia.org/wiki/Saturday_night_special",
-        "metric": "345,976 views/day",
-        "score_num": 345976,
-        "snippet": "Saturday night special is a colloquial term in the United States and Canada for inexpensive, compact, small-caliber handguns made of poor-quality metal. Sometimes known as junk guns, some states define these guns by mean"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Werwulf",
         "url": "https://en.wikipedia.org/wiki/Werwulf",
-        "metric": "333,235 views/day",
-        "score_num": 333235,
-        "snippet": "Werwulf is a 2026 period gothic supernatural folk horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón. The film stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in 14th-century"
+        "metric": "423,713 views/day",
+        "score_num": 423713,
+        "snippet": "Werwulf is a 2026 gothic horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón. It stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in fourteenth-century England, the film follows"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Cédric Doumbé",
-        "url": "https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9",
-        "metric": "308,034 views/day",
-        "score_num": 308034,
-        "snippet": "Cédric Doumbé is a Cameroonian-French professional mixed martial artist, boxer, and former kickboxer, currently fighting in the Welterweight division of the Professional Fighters League (PFL)."
+        "title": "Clint Eastwood",
+        "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+        "metric": "258,215 views/day",
+        "score_num": 258215,
+        "snippet": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergi"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "The Further Mis-Adventures of Cliff Booth",
         "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
-        "metric": "177,509 views/day",
-        "score_num": 177509,
+        "metric": "186,628 views/day",
+        "score_num": 186628,
         "snippet": "The Further Mis-Adventures of Cliff Booth is a 2026 American crime comedy drama film directed by David Fincher and written by Quentin Tarantino. Produced by Peter Mavromates, Ceán Chaffin, and Brad Pitt, it is a standalo"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "George Michael",
-        "url": "https://en.wikipedia.org/wiki/George_Michael",
-        "metric": "160,512 views/day",
-        "score_num": 160512,
-        "snippet": "Georgios Kyriacos Panayiotou, known professionally as George Michael, was an English singer, songwriter, and record producer. Regarded as a pop culture icon, he is one of the best-selling recording artists of all time. M"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Jake Paul",
-        "url": "https://en.wikipedia.org/wiki/Jake_Paul",
-        "metric": "152,434 views/day",
-        "score_num": 152434,
-        "snippet": "Jake Joseph Paul is an American professional boxer, influencer, and former actor. He began his career posting videos on Vine in September 2013 and had amassed 5.3 million followers and 2 billion views before the app was"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Deaths in 2026",
-        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-        "metric": "147,522 views/day",
-        "score_num": 147522,
-        "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "It's a Wonderful Life",
-        "url": "https://en.wikipedia.org/wiki/It's_a_Wonderful_Life",
-        "metric": "146,777 views/day",
-        "score_num": 146777,
-        "snippet": "It's a Wonderful Life is a 1946 American Christmas fantasy drama film directed, produced, and co-written by Frank Capra. It is based on the short story and booklet \"The Greatest Gift\", self-published by Philip Van Doren"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Macaulay Culkin",
-        "url": "https://en.wikipedia.org/wiki/Macaulay_Culkin",
-        "metric": "145,412 views/day",
-        "score_num": 145412,
-        "snippet": "Macaulay Macaulay Culkin Culkin is an American actor and musician. Considered one of the most successful child actors of the 1990s, Culkin has received several accolades including a Golden Globe Award nomination. In 2005"
+        "title": "Bel Powley",
+        "url": "https://en.wikipedia.org/wiki/Bel_Powley",
+        "metric": "164,862 views/day",
+        "score_num": 164862,
+        "snippet": "Isobel Dorothy Powley Booth is an English actress. Born and raised in London, Powley was educated at Holland Park School. She began acting as a teenager on television, starring on the CBBC action television series M.I. H"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Dune: Part Three",
         "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-        "metric": "143,608 views/day",
-        "score_num": 143608,
+        "metric": "160,919 views/day",
+        "score_num": 160919,
         "snippet": "Dune: Part Three is a 2026 epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and th"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "That's Not Me (The Beach Boys song)",
-        "url": "https://en.wikipedia.org/wiki/That's_Not_Me_(The_Beach_Boys_song)",
-        "metric": "124,102 views/day",
-        "score_num": 124102,
-        "snippet": "\"That's Not Me\" is a song by the American rock band the Beach Boys from their 1966 album Pet Sounds. Written by Brian Wilson and Tony Asher, it is distinguished for its sophisticated harmonic structure and its sudden shi"
+        "title": "Boxing Day",
+        "url": "https://en.wikipedia.org/wiki/Boxing_Day",
+        "metric": "159,207 views/day",
+        "score_num": 159207,
+        "snippet": "Boxing Day, also known as Offering Day, is a holiday celebrated on 26 December, the day after Christmas Day. Boxing Day was once a day to donate gifts to those in need, but it has evolved to become a part of Christmas fe"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Deaths in 2026",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+        "metric": "140,747 views/day",
+        "score_num": 140747,
+        "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Aakasamlo Oka Tara",
+        "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+        "metric": "139,537 views/day",
+        "score_num": 139537,
+        "snippet": "Aakasamlo Oka Tara is a 2026 Indian Telugu-language drama film directed by Pavan Sadineni, who wrote the film with Gunnam Gangaraju and Vasanth Jurru. It was produced by Sandeep Gunnam and Ramya Gunnam, under Lightbox Me"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Arabella Stanton",
+        "url": "https://en.wikipedia.org/wiki/Arabella_Stanton",
+        "metric": "137,024 views/day",
+        "score_num": 137024,
+        "snippet": "Arabella Stanton is a British actress and singer best known for playing Hermione Granger in HBO's Harry Potter television series and Matilda Wormwood in the West End at Matilda the Musical."
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "John Lithgow",
+        "url": "https://en.wikipedia.org/wiki/John_Lithgow",
+        "metric": "124,475 views/day",
+        "score_num": 124475,
+        "snippet": "John Arthur Lithgow is an American actor. He studied at Harvard University and the London Academy of Music and Dramatic Art before becoming known for his diverse work on stage and screen. He has received numerous accolad"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Zakk Wylde",
+        "url": "https://en.wikipedia.org/wiki/Zakk_Wylde",
+        "metric": "123,245 views/day",
+        "score_num": 123245,
+        "snippet": "Zachary Phillip Wylde is an American musician. He is best known as the lead guitarist for Ozzy Osbourne and as the founder, lead guitarist, lead singer, songwriter and producer of the heavy metal band Black Label Society"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Ah Meng",
+        "url": "https://en.wikipedia.org/wiki/Ah_Meng",
+        "metric": "121,993 views/day",
+        "score_num": 121993,
+        "snippet": "Ah Meng was a female Sumatran orangutan and a tourism icon of Singapore. Ah Meng was originally from Indonesia and was kept illegally in Singapore as a domestic pet before being recovered by a veterinarian in 1971. She w"
       },
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "sa vs eng",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "500+",
-        "snippet": "Breakout search trend (500+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "noah jupe",
+        "title": "israeli military",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "200+",
         "snippet": "Breakout search trend (200+)"
@@ -169,15 +161,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "the rookie",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "200+",
-        "snippet": "Breakout search trend (200+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "seattle mariners",
+        "title": "criminal minds",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "100+",
         "snippet": "Breakout search trend (100+)"
@@ -185,7 +169,55 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "kick",
+        "title": "kirsten dunst",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "ubisoft",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "mason thames",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "nfl football playoff picture",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "20000+",
+        "snippet": "Breakout search trend (20000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "snl tonight host",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "california lottery",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "seahawks no 6 seed chances",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "1000+",
         "snippet": "Breakout search trend (1000+)"
@@ -193,39 +225,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "seth meyers",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "200+",
-        "snippet": "Breakout search trend (200+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "julian strawther",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "500+",
-        "snippet": "Breakout search trend (500+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "martin short",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "200+",
-        "snippet": "Breakout search trend (200+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "anya taylor-joy",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "2000+",
-        "snippet": "Breakout search trend (2000+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "anderson cooper",
+        "title": "sicario",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "200+",
         "snippet": "Breakout search trend (200+)"
@@ -233,92 +233,92 @@
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Freenet 1.0",
-        "url": "https://freenet.org/about/news/freenet-1-0/",
-        "metric": "994 pts",
-        "score_num": 994,
-        "snippet": "HN discussion (336 comments)"
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "metric": "975 pts",
+        "score_num": 975,
+        "snippet": "HN discussion (392 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Ask HN: What fiction books have you been reading in 2026?",
-        "url": "https://news.ycombinator.com/item?id=51053147",
-        "metric": "344 pts",
-        "score_num": 344,
-        "snippet": "HN discussion (556 comments)"
+        "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+        "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+        "metric": "223 pts",
+        "score_num": 223,
+        "snippet": "HN discussion (11 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "You Are Not Google",
-        "url": "https://thiesen.dev/posts/you-are-not-google/",
+        "title": "Stryker – What is mutation testing?",
+        "url": "https://stryker-mutator.io/docs/",
+        "metric": "21 pts",
+        "score_num": 21,
+        "snippet": "HN discussion (4 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+        "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+        "metric": "67 pts",
+        "score_num": 67,
+        "snippet": "HN discussion (67 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Dav1d 1.6.0 Concorde",
+        "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+        "metric": "18 pts",
+        "score_num": 18,
+        "snippet": "HN discussion (1 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Revisiting Windows NT circa April 1991",
+        "url": "https://www.pcjs.org/blog/2026/12/21/",
+        "metric": "42 pts",
+        "score_num": 42,
+        "snippet": "HN discussion (2 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+        "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+        "metric": "15 pts",
+        "score_num": 15,
+        "snippet": "HN discussion (1 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+        "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+        "metric": "42 pts",
+        "score_num": 42,
+        "snippet": "HN discussion (2 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Dither is a programming language for creative coding",
+        "url": "https://dither-lang.netlify.app/",
         "metric": "58 pts",
         "score_num": 58,
-        "snippet": "HN discussion (34 comments)"
+        "snippet": "HN discussion (9 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "End of an Era",
-        "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-        "metric": "299 pts",
-        "score_num": 299,
-        "snippet": "HN discussion (269 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Thin NbP wires outperform copper in computer chips",
-        "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-        "metric": "61 pts",
-        "score_num": 61,
-        "snippet": "HN discussion (38 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "FTLC is a _fast_ C and C++ compiler",
-        "url": "https://github.com/rysana-os/ftlc",
-        "metric": "44 pts",
-        "score_num": 44,
-        "snippet": "HN discussion (22 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Inference Cooperative",
-        "url": "https://docs.inference.coop/",
-        "metric": "357 pts",
-        "score_num": 357,
-        "snippet": "HN discussion (119 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-        "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-        "metric": "167 pts",
-        "score_num": 167,
-        "snippet": "HN discussion (18 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "In-browser STM32 bare metal Arduino-like IDE",
-        "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-        "metric": "37 pts",
-        "score_num": 37,
-        "snippet": "HN discussion (3 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "A proposal for a new KDE design system",
-        "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-        "metric": "175 pts",
-        "score_num": 175,
-        "snippet": "HN discussion (93 comments)"
+        "title": "Tell HN: Everyone is building something and no one is using anything",
+        "url": "https://news.ycombinator.com/item?id=51061881",
+        "metric": "1619 pts",
+        "score_num": 1619,
+        "snippet": "HN discussion (1150 comments)"
       }
     ],
     "page_signals": {
@@ -366,18 +366,18 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "No view or cozy nook? An ambiance video can zhuzh up your reading time. - The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnh6ZFpGdS1UaFZtYk9WVW9aUmRYNUxYYndlWDV5MXJHNHBiUEFZbV81SmR3N3dManNVTng2V01CbzRFM0NkdUhWWVNDM0NvcWdiTXBfSVRiUVpvMTUzZXRtcnM2RG5vbUE2b05WMExuUGFjTHJHQy1rTFdYU3pZdklTODlyQ3hCYWVHTGtIWQ?oc=5",
-          "metric": "Sat, 10 Jan 2026 08:00:00 GMT",
-          "snippet": "No view or cozy nook? An ambiance video can zhuzh up your reading time.&nbsp;&nbsp;The Washington Post"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
           "title": "Enchanted Autumn Cottage | Cozy Crackling Fireplace Ambience & Dark Cottagecore Fall Aesthetic 🕯️ - YouTube",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CbERNQ3N2c3RPU2g5dXI2dWwzT2RPUW10M2J3WEZhT2NnWDZOcnRjdjRBbjZmTmRBRzJGSHY2XzVuY1FjYXp1TzQ3YVQ2THV1QUdMZUVLek1xaXFU?oc=5",
           "metric": "Wed, 11 Nov 2026 08:00:00 GMT",
           "snippet": "Enchanted Autumn Cottage | Cozy Crackling Fireplace Ambience & Dark Cottagecore Fall Aesthetic 🕯️&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "No view or cozy nook? An ambiance video can zhuzh up your reading time. - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnh6ZFpGdS1UaFZtYk9WVW9aUmRYNUxYYndlWDV5MXJHNHBiUEFZbV81SmR3N3dManNVTng2V01CbzRFM0NkdUhWWVNDM0NvcWdiTXBfSVRiUVpvMTUzZXRtcnM2RG5vbUE2b05WMExuUGFjTHJHQy1rTFdYU3pZdklTODlyQ3hCYWVHTGtIWQ?oc=5",
+          "metric": "Sat, 10 Jan 2026 08:00:00 GMT",
+          "snippet": "No view or cozy nook? An ambiance video can zhuzh up your reading time.&nbsp;&nbsp;The Washington Post"
         },
         {
           "source": "Google News",
@@ -390,10 +390,34 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "ABC World News Tonight with David Muir Full Broadcast - (Dec. 24, 2026) - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLVG1WN19iUlRISklPZ3BaSEV2OEpJU2hha1MwT05DaExRZTVHV3FjbWJ3d1NOWHlFRndPYVNJbVJyOGgzMnQxMEdaTm9TM2VMOXkzeVR3?oc=5",
-          "metric": "Fri, 25 Dec 2026 03:00:24 GMT",
-          "snippet": "ABC World News Tonight with David Muir Full Broadcast - (Dec. 24, 2026)&nbsp;&nbsp;YouTube"
+          "title": "Maga Jeger. Maga Jeger · Original audio. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IQ2F5YVVjM3RYcGtGVFBpM0hqT1JFS3B0cFlkYlFXVGVVQ191dFpLNnNPeXZVaDhKNFQyYmlkbWZOYW5mcFJPUTRFSnV6MVp3UF9QTDdUWUI2WlF3SEIxdXU0enJ1Z1FWXzZmM0JJMjZzVVU?oc=5",
+          "metric": "Fri, 25 Dec 2026 10:21:51 GMT",
+          "snippet": "Maga Jeger. Maga Jeger · Original audio.&nbsp;&nbsp;Facebook"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Cozy Rain - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9LWVNvSDBlcFBQcEpOTGEwMExxS0l0QXFvWXFraXlLU2w2dXdkNVlXRDdKMFY5NHBQM1FVekx0ZXpZV21lcS0yaTh3?oc=5",
+          "metric": "Fri, 03 Jul 2020 01:27:48 GMT",
+          "snippet": "Cozy Rain&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Rain Sounds For Sleeping - 99% Instantly Fall Asleep With Rain And Thunder Sound At Night ASMR 598 - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xQWMyNmRPYmVxTEhsaXlsWmdKRFRvWXF1MG1HM2thUlpxSzBPeVJ6bkl3bzlGWWhzY0dsV2RqdGgzdlFCaHF2b1dVTDZwZnZHQ1ZwcDh3?oc=5",
+          "metric": "Fri, 25 Dec 2026 02:33:40 GMT",
+          "snippet": "Rain Sounds For Sleeping - 99% Instantly Fall Asleep With Rain And Thunder Sound At Night ASMR 598&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Forest In 4K - The Healing Power Of Nature Sounds | Forest Sounds | Scenic Relaxation Film - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lNS1yR016cGx1VUU1V1VBZXc2UXRMWC16SVFEQWdoT3I1ZnotWEJrN3pKTFBQRV9SaFBsLUN4MVZjWFRjVjRYMlBtWGdwU29Xenl6bkFB?oc=5",
+          "metric": "Sat, 26 Mar 2022 12:00:31 GMT",
+          "snippet": "Forest In 4K - The Healing Power Of Nature Sounds | Forest Sounds | Scenic Relaxation Film&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
@@ -406,77 +430,45 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "AI Just Changed Politics Forever - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JN2MtSzZoUUI5ZUstRmZRRmkxaF9icWZtaTR4cnE5dncwa0ZrR2JURmtzbE9ZU0xoSWpCVzhkdU9QM3hJX3VyUHY2WUdXd3c3eDZFOFZn?oc=5",
-          "metric": "Fri, 25 Dec 2026 18:23:27 GMT",
-          "snippet": "AI Just Changed Politics Forever&nbsp;&nbsp;YouTube"
+          "title": "🔥 The Most Relaxing Fireplace Video Ever! Cozy Fireplace 4K ULTRA HD - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMY0ZsZlVnQ09vYjZUSDJHRmlyZFpLTkI3UTB5M1JXQzlWZXE1bWNEaFcyZ1U0akduampzWTRDSWxmV2pQZUtlLURLUUUwUlc1blVEQUpB?oc=5",
+          "metric": "Thu, 24 Dec 2026 22:31:34 GMT",
+          "snippet": "🔥 The Most Relaxing Fireplace Video Ever! Cozy Fireplace 4K ULTRA HD&nbsp;&nbsp;YouTube"
         },
         {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Truck AC White Noise for Deep Sleep – A Peaceful Night on the Road (10 Hours) - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xUjlBSWFyN1ZNOVdUOG5QekJINm45VjJVVnFPMlc2eVVxR0U5TWc5cWpqbFU3dXR1blVjNl9YSHhSTjVwdnAycV95b3AyYzRZYVZLT1dB?oc=5",
-          "metric": "Fri, 25 Dec 2026 20:45:21 GMT",
-          "snippet": "Truck AC White Noise for Deep Sleep – A Peaceful Night on the Road (10 Hours)&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Winter Library at Hogwarts ❄️ Pomodoro 50/10 ⋆˚ 3 hrs | Cozy Harry Potter Study Ambience - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLdVRxZlVmdlg2TU1oZEFxeVV5SU5TM2FocXpQUnZyV3hRTS1udERyWW9UbVRhM2NyWU4wbk9kYm43TnRBYkc4RmdNLXZabFFDSl9OcW9n?oc=5",
-          "metric": "Tue, 22 Dec 2026 17:15:03 GMT",
-          "snippet": "Winter Library at Hogwarts ❄️ Pomodoro 50/10 ⋆˚ 3 hrs | Cozy Harry Potter Study Ambience&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Night Train Ambience on a Rainy Night | Train & Rain Sounds 8 Hours - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0TTY0TlYwNnZnZGJmMmU4cGtvSmo3VnRwRUV3UEpIcFZENk4xUUc5XzR2T3ZTV1JFNTdiREIyRU9XQTA3WUEycjFvVnBQN0RkM0xPYllB?oc=5",
-          "metric": "Tue, 08 Nov 2022 19:00:12 GMT",
-          "snippet": "Night Train Ambience on a Rainy Night | Train & Rain Sounds 8 Hours&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Reddit (Search) r/CozyPlaces",
+          "source": "Reddit (Search) r/raining",
           "platform": "Reddit",
-          "title": "My reading corner: First snow update (finally!) ❄️ - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN3dEa0dVUVlsQXJqX2ZRNTd1a0JaN2RuSTYwdWwzdHM2M2F1ZkRHT3Nhb2FWbGFCUFdrNHFia1NqV3BlUGNzb2lyN1laSnUwUndidHN6NXltOC1FQ1p5SWxELWtJUFpOeFc2bnI5emN4V1Q0WHBWb2lIWFg0cXZzVEhkcW15OVVzanNoTGJFaDFkd1pPbHdaZjAzNi1LQQ?oc=5",
-          "metric": "Tue, 22 Dec 2026 17:50:30 GMT",
-          "snippet": "My reading corner: First snow update (finally!) ❄️&nbsp;&nbsp;Reddit"
+          "title": "Does anyone else love swimming in a warm outdoor pool while it's pouring rain? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2cwSEFjM3VmNXhyY1ZJZXpTWXVvekNoa3B3SWM1TlBCcGtjeXFKMHVsSzlMNmhGUWpVQUJQWGhuU25YdUdOdlZJbnc1QzJxQURHOU5vbWgyeFR5dVYxOTV1Y29GTG9HX1dGN1dLR3FHdkw1b2pxenJKRlozMjlZN0Y3MVpFRnF2S0tOUjhmYzJVYzAyak9Pb3NSekpWdm0z?oc=5",
+          "metric": "Thu, 24 Dec 2026 14:31:43 GMT",
+          "snippet": "Does anyone else love swimming in a warm outdoor pool while it's pouring rain?&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Reddit (Search) r/CozyPlaces",
+          "source": "Reddit (Search) r/raining",
           "platform": "Reddit",
-          "title": "Grew up in a minimalist house - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHdlS1cxQkxoNlVkRDFQSmFQUjZXYUJrbVMzZ0lqT2dHUVIzY0tzRTRaNWt5QUI5ODlYTTBIb0tCSl9ISm54LVMtU215MHY0RVRFUy1kZzk1emJMcEplYVlnbW93dmVLR2dzV1I2d0paTHM1clFtaGJjV0xFdjB0Wm1XcWIzOFFKNHJz?oc=5",
-          "metric": "Fri, 25 Dec 2026 08:49:11 GMT",
-          "snippet": "Grew up in a minimalist house&nbsp;&nbsp;Reddit"
+          "title": "Rainy nights - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HeFN6aHczWm5fY1U0Y0xYUzZ5OHJhajhhV09Cc1JtajYtNGpFWlM5azAyb2NsUWhYWFBCLTNKQkM5VmFwRlFfSUZRQmtUbTZPaVpHUVNkWFdtb3IzdjZxRjZiVnU4cGZ2aml4T0JTWmQ?oc=5",
+          "metric": "Sat, 19 Dec 2026 21:28:47 GMT",
+          "snippet": "Rainy nights&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Reddit (Search) r/CozyPlaces",
+          "source": "Reddit (Search) r/raining",
           "platform": "Reddit",
-          "title": "Grandparents living room, Pakistan - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaWtPdEU0ejNRWFY3bWNHR3BPUUpOVmc2ZmxUY19sM2xpTWNKNHp5d0hxaU03eHBTTVVMWHV5SkY5ZHRxN2Riekp5Wk05YThJd3RFNnBKZndKdDZpOEszX0pkZE1kQmNzZnowakh2MHU4NXk5dmVaNHZRMm1BMWlMaUJ2TDY4b0l0dXRreU01TDA?oc=5",
-          "metric": "Thu, 24 Dec 2026 17:41:16 GMT",
-          "snippet": "Grandparents living room, Pakistan&nbsp;&nbsp;Reddit"
+          "title": "Stuck in the car during heavy rain and strong winds. - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3dGNWFfeVhNTkprbFRQS25MXzJXMHUweWczWHM3WjVVblRFbEdaQ1lyS1Fra1J2MHJNS3hXblBBdkVMX0JYNmtLcmtZOVNuVUVzdFpzTHVrWDdMRDhnd3BZTzA3Tk9nem1Wa25DalZkT2p0X3pOMDRpUHJVdVJaWjFYc29vQV9hMkU3aGJsU1Ytd1RFd3JaTE9EUQ?oc=5",
+          "metric": "Sun, 19 Mar 2017 07:00:00 GMT",
+          "snippet": "Stuck in the car during heavy rain and strong winds.&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Reddit (Search) r/CozyPlaces",
+          "source": "Reddit (Search) r/raining",
           "platform": "Reddit",
-          "title": "Chicago Athletic Association’s lobby area - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaU1ZVjgtNTk4TGxLX3RHMFp1SUZlNkZycGxHSUtCeEhsb1NKTTlKY0c5bFhzNnBvdWlzRnBzbHFGLWlheDBCbHF1UENmRndiNEJJMjA5c3pXbFRFcFNwbmdwNGVLWUVmaEM5LXNFa3gzTEhpTWhiVnE0Tkh1amZ4eEZoajZsZk5WaXhYNWhQOG55bXFBSmd0Mmln?oc=5",
-          "metric": "Mon, 23 Dec 2024 08:00:00 GMT",
-          "snippet": "Chicago Athletic Association’s lobby area&nbsp;&nbsp;Reddit"
+          "title": "Favorite rain sounds to sleep too. - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUGdRWU1ObVVvUV94TVpvRXdkc0lWZzN5TmRiMDg2emZ0bFNMRUVlVzFtdlRUQ0IyeHp4RmhFRHJ2blhnTUhhQVY5eTNUMHQtQlgyLXdJd0hnczJncG1SYmVUQ1BDNGpiRXZsNEJMaHBwdWs2ZDRjMDhGV1dWRXVaUFdHWDlLcGd5SndR?oc=5",
+          "metric": "Thu, 29 Jun 2017 07:00:00 GMT",
+          "snippet": "Favorite rain sounds to sleep too.&nbsp;&nbsp;Reddit"
         }
       ],
       "cozy-cooking-demo": [
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHY4VEZFaDJac2FpMnhLTUN4OVBhN0ZaNXdad3lWT0lIQjFQVkRTbkhXRllnemp5Q1pOTHA0TWVaYVpBeFBYenVRUHBXZ2pCdnFPZ09RNFFzMjRzc3ZfRzBaVVVwLXVGcmY5VDBrWnNOZGpybkYwTFNNUWd6dUpNcGt6TTZMN0U?oc=5",
-          "metric": "Thu, 22 Oct 2026 07:00:00 GMT",
-          "snippet": "10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken&nbsp;&nbsp;BuzzFeed"
-        },
         {
           "source": "Google News",
           "platform": "Web/News",
@@ -496,10 +488,74 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall - Good Housekeeping",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlBQRmVqblZheFh5V1dqaHRRQk5oQklnb0psT1d2WEdHNHZCTm9VUEx5YUZfSjZRZGliWTZ2WjRxRUxSMEJXRnF0MUdURmoxYzQwVTdhOHJVRFBieGhwMWpsUXRmbzR0ZjBZOTBGUnNNMmFfZTJ5TTZZOTJrUHhjUEc1eFVFN1ZVQ0liVU9wXy1RQQ?oc=5",
-          "metric": "Tue, 13 Oct 2026 07:00:00 GMT",
-          "snippet": "Love Cozy TV? Add These Comfort Shows to Your Watch List for Fall&nbsp;&nbsp;Good Housekeeping"
+          "title": "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5",
+          "metric": "Wed, 21 Jan 2026 08:00:00 GMT",
+          "snippet": "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food&nbsp;&nbsp;Woman's World"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "21 “Lazy” Dump-And-Go Casseroles To Make When You’re Exhausted And Hungry - BuzzFeed",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mOEdJN3hNR1NjOFFhTi04dXVYS2p5YWlURmNEcndLZ3E4dEEtcThJWEtrRENVY1lIck01UlFzUmpMU05RZzVrc2dsVlB4VXluS1BxOHNnMmJ5ckhyMUpVOW90RW16NTltSWZHdkFYRDY0cVR4eVE?oc=5",
+          "metric": "Tue, 13 Jan 2026 08:00:00 GMT",
+          "snippet": "21 “Lazy” Dump-And-Go Casseroles To Make When You’re Exhausted And Hungry&nbsp;&nbsp;BuzzFeed"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Tieghan Gerard (@halfbakedharvest) - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OS285VFN2cEg5VmpwWXl3d1ktUlZzcDBlUHFTX1hFZ1UxZHl2OHJtdTdBcTZOcEN1ZWRaZndoUC1mYVdrMkltby1LNzJzSUcxM19jeGpn?oc=5",
+          "metric": "Sat, 21 Nov 2015 11:45:40 GMT",
+          "snippet": "Tieghan Gerard (@halfbakedharvest)&nbsp;&nbsp;Instagram"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "A cosy date night at home 🤍✨ Pouring love, cooking comfort. I made our favourite Appam & Kerala Chicken Stew for the perfect warm, homely dinner. Nothing beats simple moments, good food, and us. 🥥🍲💛 #appam #chickenstew #keralarecipes #southindianf - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhRGczQTZiVmpSU19naUpBRC0ycFRmcnlWM0dNbzhQMGI4eGFkVElhbE02Smx1OUk4a3RlOFRYZWNVVkdjaExjMlRJcUVxLTcxUFp4cVB3?oc=5",
+          "metric": "Wed, 19 Nov 2025 08:00:00 GMT",
+          "snippet": "A cosy date night at home 🤍✨ Pouring love, cooking comfort. I made our favourite Appam & Kerala Chicken Stew for the perfect warm, homely dinner. Nothing beats simple moments, good food, and us. 🥥🍲💛 #appam #chickenstew #"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "healing in carb form. . . . . pasta, pasta lover, comfort food, foodie, food reel, aesthetic food, italian food, pasta recipe, carb lover, foodstagram, reelsinstagram, viral reels, explorepage, food content, cozy food, homemade pasta, pasta obsession, fyp, trending ree - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UTF9XOFNoUEFFemRIQjlWSUhMZkpWbjl1bHRsbUtlMTlpemQ1SlVHQ2dPR005UUpYbWxfcW9VX0g2aXYzOHI1eUhWc01KU3dFMWlZbnlXTWg4d1M2aHc?oc=5",
+          "metric": "Sun, 31 May 2026 07:00:00 GMT",
+          "snippet": "healing in carb form. . . . . pasta, pasta lover, comfort food, foodie, food reel, aesthetic food, italian food, pasta recipe, carb lover, foodstagram, reelsinstagram, viral reels, explorepage, food content, cozy food, h"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "This rich, chocolate confection, with its fudgy Nutella sauce and crunchy chocolate topping, has an A.S.M.R.-worthy crunch that makes each bite more satisfying than the last. https://nyti.ms/4gx7ubs - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLXVwRDdnSENQMWlTc3lXNXZ0RmxGaDBkSERDV3FwQ3JmRDRzWDZsWmFGSUJNYnZYQ0drd2JMbU44TERvdTF2NVZsY3k0TklwUWVTbnotc3I0QlpwVWROdlo2RnpiakNaMGhYUmxOcEloUlZjSjlNN2RrbVNSeVZ2aUZMb01SQ0thaEJZVlJhMDNVNlVQSnFtVXczUm1lWmNtSW1obXdrWWE2NUFWTWhNdGo4MXViaXZTLU1QWjZKMmhPTlc0T0RUWDcyM19kdkthZHRV?oc=5",
+          "metric": "Thu, 03 Sep 2026 07:00:00 GMT",
+          "snippet": "This rich, chocolate confection, with its fudgy Nutella sauce and crunchy chocolate topping, has an A.S.M.R.-worthy crunch that makes each bite more satisfying than the last. https://nyti.ms/4gx7ubs&nbsp;&nbsp;Facebook"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "These are the best creators on food TikTok you need to follow for mouth-watering content - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3d4QzZkMm1wR2lSdkdOOGc3R2s5bUVVblVaOEZNREtNT1JQT1cyQ2t3ZVlWdnNkYVlvdzZBbVNzbk01bTBMZWlRcGhEZGh3TTZfRlBjVVZnY1c2ZzlINmx4X0FNeEZuQUVpcmtrS1d1WV9BTzhVTkxUVGVULXFYTmdGVQ?oc=5",
+          "metric": "Thu, 26 Oct 2023 07:00:00 GMT",
+          "snippet": "These are the best creators on food TikTok you need to follow for mouth-watering content&nbsp;&nbsp;Business Insider"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "NBC 6. . A warning from doctors! \n\nTanghulu, a traditional Chinese snack, can be a challenge to find. But doctors say making it at home — something demonstrated in viral TikTok videos — can be dangerous.\n\nIt's a colorful, crunchy, and sweet treat, with skewers of fresh fruit usually coated in crystalized sugar, but what makes tanghulu stunning can also make it hazardous to tackle as a do-it-yourself project.\n\n#tiktok #viral #trend #tanghulu - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR2tzVFV4WWhnYUs1cFBwcEtBb0VXQ0dRTkFxRnRXTVlDeG9RdHNkaGFmeHNvM0Y1Nm9nMGNUTXJZaHBaNDdJZ0RUU3hBc19yV3UtVEVTVkdwWmZLbEpkTWljWlo2ODljc1pBUkN0VW1PYWR5QVd6clJWaDNkRFd0cVdFMHcwRVg4bDFVeGctcmlNUEFEcUdxa2ZZWGFjSXl4T296TlppQTBicmhaY0dRUzVlWENhYUJJbFgyVG9B?oc=5",
+          "metric": "Thu, 15 Aug 2024 07:00:00 GMT",
+          "snippet": "NBC 6. . A warning from doctors! \n\nTanghulu, a traditional Chinese snack, can be a challenge to find. But doctors say making it at home — something demonstrated in viral TikTok videos — can be dangerous.\n\nIt's a colorful"
+        },
+        {
+          "source": "Reddit (Search) r/FoodPorn",
+          "platform": "Reddit",
+          "title": "An American breakfast plate in Nagoya, Japan - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmZ1a1UyM1BZNE9YWG9oYUdIeE41RjY2MmI4bS1TTVhTNlhOcnhSUm0wU21GTDBVa3FKZFdrcG9fWEcwM2toRXE0N3VYZWJfckdJbkJTa2RxemFkYzM2VmVacTVVaWp4Wk1jMVhvUFdQelBUbWxuWlpzQ0JxR3Z3dFlHSFpYbnpFQmRtMXJpR2xNWlNLZlN6YnBLRQ?oc=5",
+          "metric": "Tue, 22 Dec 2026 02:06:43 GMT",
+          "snippet": "An American breakfast plate in Nagoya, Japan&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/FoodPorn",
@@ -534,70 +590,6 @@
           "snippet": "Kyushu Jangara Ramen in Harajuku, Tokyo. [392x589] [OC]&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Reddit (Search) r/FoodPorn",
-          "platform": "Reddit",
-          "title": "Nobu style miso black cod...minus a bite - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYnZaN2dDUWpRUngwZWR4SmNkczl5R095REZlS2FyWDhmeFBnaG91Q3JzeE1jNUQtT1FoVkRlOE1IR0QtRkM2MnNEai05LVNaNnJ6d01qODFiMHd2VjlGQnVleG9IN1BxbzNhTk9JNjhSU3VDbVRLdmduWkpoQzM3eUh5VWthaFpPeHBiancwUUczUQ?oc=5",
-          "metric": "Wed, 24 Feb 2021 08:00:00 GMT",
-          "snippet": "Nobu style miso black cod...minus a bite&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Anaya chocolate 🍫# #asmr #ytshorts #contentcreator #satisfying - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Ma1NRdUFvUS1YeWJLMFptdzJDUXFKbUxQblRvdkJXNC0yMUhvcVhFd0VOX1JMM2pPMlpHRUZaamE0UQ?oc=5",
-          "metric": "Sun, 13 Sep 2026 07:00:00 GMT",
-          "snippet": "Anaya chocolate 🍫# #asmr #ytshorts #contentcreator #satisfying&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "This rich, chocolate confection, with its fudgy Nutella sauce and crunchy chocolate topping, has an A.S.M.R.-worthy crunch that makes each bite more satisfying than the last. https://nyti.ms/4gx7ubs - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLXVwRDdnSENQMWlTc3lXNXZ0RmxGaDBkSERDV3FwQ3JmRDRzWDZsWmFGSUJNYnZYQ0drd2JMbU44TERvdTF2NVZsY3k0TklwUWVTbnotc3I0QlpwVWROdlo2RnpiakNaMGhYUmxOcEloUlZjSjlNN2RrbVNSeVZ2aUZMb01SQ0thaEJZVlJhMDNVNlVQSnFtVXczUm1lWmNtSW1obXdrWWE2NUFWTWhNdGo4MXViaXZTLU1QWjZKMmhPTlc0T0RUWDcyM19kdkthZHRV?oc=5",
-          "metric": "Thu, 03 Sep 2026 07:00:00 GMT",
-          "snippet": "This rich, chocolate confection, with its fudgy Nutella sauce and crunchy chocolate topping, has an A.S.M.R.-worthy crunch that makes each bite more satisfying than the last. https://nyti.ms/4gx7ubs&nbsp;&nbsp;Facebook"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "These are the best creators on food TikTok you need to follow for mouth-watering content - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3d4QzZkMm1wR2lSdkdOOGc3R2s5bUVVblVaOEZNREtNT1JQT1cyQ2t3ZVlWdnNkYVlvdzZBbVNzbk01bTBMZWlRcGhEZGh3TTZfRlBjVVZnY1c2ZzlINmx4X0FNeEZuQUVpcmtrS1d1WV9BTzhVTkxUVGVULXFYTmdGVQ?oc=5",
-          "metric": "Thu, 26 Oct 2023 07:00:00 GMT",
-          "snippet": "These are the best creators on food TikTok you need to follow for mouth-watering content&nbsp;&nbsp;Business Insider"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "NBC 6. . A warning from doctors! \n\nTanghulu, a traditional Chinese snack, can be a challenge to find. But doctors say making it at home — something demonstrated in viral TikTok videos — can be dangerous.\n\nIt's a colorful, crunchy, and sweet treat, with skewers of fresh fruit usually coated in crystalized sugar, but what makes tanghulu stunning can also make it hazardous to tackle as a do-it-yourself project.\n\n#tiktok #viral #trend #tanghulu - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR2tzVFV4WWhnYUs1cFBwcEtBb0VXQ0dRTkFxRnRXTVlDeG9RdHNkaGFmeHNvM0Y1Nm9nMGNUTXJZaHBaNDdJZ0RUU3hBc19yV3UtVEVTVkdwWmZLbEpkTWljWlo2ODljc1pBUkN0VW1PYWR5QVd6clJWaDNkRFd0cVdFMHcwRVg4bDFVeGctcmlNUEFEcUdxa2ZZWGFjSXl4T296TlppQTBicmhaY0dRUzVlWENhYUJJbFgyVG9B?oc=5",
-          "metric": "Thu, 15 Aug 2024 07:00:00 GMT",
-          "snippet": "NBC 6. . A warning from doctors! \n\nTanghulu, a traditional Chinese snack, can be a challenge to find. But doctors say making it at home — something demonstrated in viral TikTok videos — can be dangerous.\n\nIt's a colorful"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Christmas vlog!! 🎄🤍 - TikTok",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPZkU0NS1kUEtpOU9OcnE0SFZMTzk4Tlh3V3VTd25Ca1lNeHgyUU0zT1ZqRDZRZEVLNkRjcDNaY0MtWURDTjFTck9nQmM1TlZxZUx1dUY1dGlzUXB5ZGF3cmdzTkRkX193VGtOMw?oc=5",
-          "metric": "Sat, 26 Dec 2026 05:39:52 GMT",
-          "snippet": "Christmas vlog!! 🎄🤍&nbsp;&nbsp;TikTok"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "A cosy date night at home 🤍✨ Pouring love, cooking comfort. I made our favourite Appam & Kerala Chicken Stew for the perfect warm, homely dinner. Nothing beats simple moments, good food, and us. 🥥🍲💛 #appam #chickenstew #keralarecipes #southindianf - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhRGczQTZiVmpSU19naUpBRC0ycFRmcnlWM0dNbzhQMGI4eGFkVElhbE02Smx1OUk4a3RlOFRYZWNVVkdjaExjMlRJcUVxLTcxUFp4cVB3?oc=5",
-          "metric": "Wed, 19 Nov 2025 08:00:00 GMT",
-          "snippet": "A cosy date night at home 🤍✨ Pouring love, cooking comfort. I made our favourite Appam & Kerala Chicken Stew for the perfect warm, homely dinner. Nothing beats simple moments, good food, and us. 🥥🍲💛 #appam #chickenstew #"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "healing in carb form. . . . . pasta, pasta lover, comfort food, foodie, food reel, aesthetic food, italian food, pasta recipe, carb lover, foodstagram, reelsinstagram, viral reels, explorepage, food content, cozy food, homemade pasta, pasta obsession, fyp, trending ree - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UTF9XOFNoUEFFemRIQjlWSUhMZkpWbjl1bHRsbUtlMTlpemQ1SlVHQ2dPR005UUpYbWxfcW9VX0g2aXYzOHI1eUhWc01KU3dFMWlZbnlXTWg4d1M2aHc?oc=5",
-          "metric": "Sun, 31 May 2026 07:00:00 GMT",
-          "snippet": "healing in carb form. . . . . pasta, pasta lover, comfort food, foodie, food reel, aesthetic food, italian food, pasta recipe, carb lover, foodstagram, reelsinstagram, viral reels, explorepage, food content, cozy food, h"
-        },
-        {
           "source": "Reddit (Search) r/Cozy",
           "platform": "Reddit",
           "title": "Is there any youtube channels which have cozy snowing scenery that isn't AI? I always like to have some on my tv so I would like to find one. Something like this but not AI. Thanks in advance - Reddit",
@@ -612,6 +604,14 @@
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWlBsMHhMc1ItRE03V0pDNnJodUc3eGYwWUo4Qmp0M0k4WHBpTDNZTDlvQnl4T2pGTnJhc2ZQQ2thUm4xTWkyMTNuR0xfb200cXVWTHlrME5IZ3ZwOE9JdWVNd3hOaWM4d2RtTnpyLS1tMmN4dVFOU1ZyQ0F0TDlUd25iMUt2Tk1EZEpCRDR2NVVDU2NzUkhvVC1XSnc?oc=5",
           "metric": "Fri, 22 Aug 2025 07:00:00 GMT",
           "snippet": "Name the top 3 things you have done to make your home extra cozy&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
+          "title": "How do i make my room more Cozy - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMGpJVVNKZVY1NEpUTjRHQlBPcWdWX2lKbllna0FidFRnNWt0WVItQlJVZmM4OElqMFRDNDlaUDdzcDdibmp1Y3BKUW5vcms3al9MY3pfcUt5Y1FJNVZ1WmY0UmhHRTNnSnNYdnBJLUVRTFhXMGl4eUdna1JsZ3hVa0Zldzk2dw?oc=5",
+          "metric": "Mon, 17 Nov 2025 08:00:00 GMT",
+          "snippet": "How do i make my room more Cozy&nbsp;&nbsp;Reddit"
         }
       ],
       "history-stories-demo": [
@@ -634,18 +634,18 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "What’s the True Story That Inspired Monster: The Lizzie Borden Story? - Netflix",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaFNPQlBUcEdmUGNmbXJyUjhXVktkLVcyaVZFSlk2dlpITldGN2d6MlZvWHI1WUFCa25VRnRjVm9kNVJjdXR4QWF6Q2pPWkhJZWo0MGg5Y01DdUQ2MEo0UnlfYWN2cVlaeW1pZDlxWEd3S09hN09NQkNOeWpjVk40UUQtRHJjRDgy?oc=5",
-          "metric": "Thu, 17 Sep 2026 07:00:00 GMT",
-          "snippet": "What’s the True Story That Inspired Monster: The Lizzie Borden Story?&nbsp;&nbsp;Netflix"
+          "title": "A Mostly True History of Marco Rubio - The New Yorker",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUUJQU01RbHlVUWFxdmRydkxSYmk1V2Vqb1JwMHlfVTJzZVloNGZJWTRQWHFwN2ZMeUtxUU93UzdnVFA2WE5qTjdTUVpXeFFpeWxxWDByay03Qm9xR3hFY0x4X04xQ2NYS19zOWxuWkFHZkY4N2pzRGsxeVJlQ1J6Y3l3UmRaOV8zcVpR?oc=5",
+          "metric": "Thu, 06 Aug 2026 07:00:00 GMT",
+          "snippet": "A Mostly True History of Marco Rubio&nbsp;&nbsp;The New Yorker"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "77 Historical Facts And Stories That Sound Too Strange To Be Real - Bored Panda",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lV2NYZVc2QjU5eDVFSHJCdjRLMDNGUzR4ckhvOXpETERpdWxESTY5SVN3djBuelktZWRjNzhIbDJaUWVmWFZzbFl5Z3FKNENvSC1HZ1dqMV96R2pqVWJHMU9TYTBwZw?oc=5",
-          "metric": "Sat, 06 Jun 2026 07:00:00 GMT",
-          "snippet": "77 Historical Facts And Stories That Sound Too Strange To Be Real&nbsp;&nbsp;Bored Panda"
+          "title": "What’s the True Story That Inspired Monster: The Lizzie Borden Story? - Netflix",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaFNPQlBUcEdmUGNmbXJyUjhXVktkLVcyaVZFSlk2dlpITldGN2d6MlZvWHI1WUFCa25VRnRjVm9kNVJjdXR4QWF6Q2pPWkhJZWo0MGg5Y01DdUQ2MEo0UnlfYWN2cVlaeW1pZDlxWEd3S09hN09NQkNOeWpjVk40UUQtRHJjRDgy?oc=5",
+          "metric": "Thu, 17 Sep 2026 07:00:00 GMT",
+          "snippet": "What’s the True Story That Inspired Monster: The Lizzie Borden Story?&nbsp;&nbsp;Netflix"
         },
         {
           "source": "Google News",
@@ -658,18 +658,18 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Merry Christmas 🎄 THE GOAT Coming Soon from G-Unit Film & Television @gunitfilmandtv - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sV1FXZ0ktcHZDdTBHb1pxVW81WEltRmhhVEo5cnN5ejd1VGFXNXk1RU1KeDg2eWIwc3pDR3M5eHRHY1VvVVNmVE5wQUJKVGRMOXc?oc=5",
-          "metric": "Sat, 26 Dec 2026 06:18:27 GMT",
-          "snippet": "Merry Christmas 🎄 THE GOAT Coming Soon from G-Unit Film & Television @gunitfilmandtv&nbsp;&nbsp;Instagram"
+          "title": "Photos by Tamyra Mensah Stock (@mensahtamyrastock) · December 25, 2026 - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uMnFrR0JUUlNIZW9lOW1KMWxMV2EyZ3YtR0dzVHlVY28xMEo0OUtBZldJcGRScWozdU5uQmhFUGVmY002QWhHbFZBcG52MW5WcVE?oc=5",
+          "metric": "Fri, 25 Dec 2026 17:58:59 GMT",
+          "snippet": "Photos by Tamyra Mensah Stock (@mensahtamyrastock) · December 25, 2026&nbsp;&nbsp;Instagram"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "It's BS...I Just Got a Copyright Claim for a Song That's NOT EVEN IN MY VIDEO! | Professor of Rock - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84c0d3UXZ3NEdFbm5NZ0ZaZE0xQUhVcXYwUGt1N29pOUp4OERMcjFZWVhxTGxlUlZlclZTQXBzdnc5Q2VUb0ZsWEU3MXgxcHI5eUNqdTVR?oc=5",
-          "metric": "Thu, 24 Dec 2026 16:00:18 GMT",
-          "snippet": "It's BS...I Just Got a Copyright Claim for a Song That's NOT EVEN IN MY VIDEO! | Professor of Rock&nbsp;&nbsp;YouTube"
+          "title": "King Von - Crazy Story (REMIX) ft. Lil Durk (Official Video) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5za0lUVlptS0RQSkprVTJvMGJ0cGNpLVM1ek5BRGNNZFpZbFFWVXdZekpQYnBfMUVaZk9MZVFjbzlwV3g4MFNIX0dmdXl6WE0wczhrS0V3?oc=5",
+          "metric": "Mon, 20 May 2019 21:23:40 GMT",
+          "snippet": "King Von - Crazy Story (REMIX) ft. Lil Durk (Official Video)&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Reddit (Search) r/history",
@@ -698,42 +698,18 @@
         {
           "source": "Reddit (Search) r/history",
           "platform": "Reddit",
-          "title": "Why is Hitler often depicted as the most evil dictator of all time? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzZzTnUzWmd0YlRfZkpTS0lzWmFndHRnNWxnd2tSN1E5UDVReEFBdXZnZDhKMTFTVkZKN0hkM1hWZG9oeTNiQUExUXdKOGpIMFVfWkZzYlZKNm1WcjRCcUotUXFwdFBkZktTT1d1RExiWHFoUE44R2phZkZ0MHJ0bnhnbFhlaGRON0M2VExzc1B3UVYtU1Z1MHBvYw?oc=5",
-          "metric": "Fri, 09 Sep 2016 07:00:00 GMT",
-          "snippet": "Why is Hitler often depicted as the most evil dictator of all time?&nbsp;&nbsp;Reddit"
+          "title": "What is the Holy Roman Empire? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaHR3b1Nwb0ZKN1VvQjJvQTNfaVc5OE1ZdTJ1VGRTSWMzOXRpaG5vemVZRF84YklHODNkbnNLSTY5dXUzTEtYUnhWa3NGWjZMQTlySXpCYkc3eU9ORzRRZk9mSF9QOHZORGN0SFhuei14Nlk4SllqSWJCRnJza1kyamZRSS1uZw?oc=5",
+          "metric": "Mon, 11 Mar 2019 07:00:00 GMT",
+          "snippet": "What is the Holy Roman Empire?&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/history",
           "platform": "Reddit",
-          "title": "What are some of the great speeches in history that I can listen to or read? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYzU0UE9zdk5ZUGN4eFJDYjNmeDlmeF9nbUFvSUExNFVuZVZHXzF4NHhmVFZ2dElVUGlkZDR6Tnp0YU9WOTFjWU1idEM4OVJES003ZFRlT0k1aVNzMXhlRnpuMFhvQVZwLUZZX3h2S3pMU2x0T0hHbXhMR3B3Q2tpaDFGYklZcUpWODM5UDRRZnpYZEVHTHh2T0xNRWI?oc=5",
-          "metric": "Sat, 04 Feb 2017 08:00:00 GMT",
-          "snippet": "What are some of the great speeches in history that I can listen to or read?&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Minor doesn’t mean boring! Read more about these little-known gods on the blog. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTHFKWW5fckN0bC1nbS1hVUhMbXZYaXFjYTlZajBvTU9MTU5MSGc5OWpMVGhvUGdFbUxnLUN0QUtEczBUajVhd1V0bXRhMnhBNm9BakNZaGF3Q1FFS1lldmYxTV9Hci1pV1MyNWppcGR4UEoyaUtfOXVSWTUtTE1QVW5EaEhtQVdQTGlpdkVma2FyYkUyZWhPa3JKTUhQWmJxbmNEYTZKVFJadm5CWXF1UFRjSUNQdVRTLVBJQ042N2J3UHJXWFNoWjJVU2lza2YxUnNN?oc=5",
-          "metric": "Fri, 07 Apr 2023 07:00:00 GMT",
-          "snippet": "Minor doesn’t mean boring! Read more about these little-known gods on the blog.&nbsp;&nbsp;Facebook"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Now, Saint Nicholas was known for helping poor people. Fast-forward a few centuries, and you’ve got wealthy New Yorkers trying to change how we celebrate Christmas because they’re tired of feeding poor people. And if that wasn’t enough foolishness, by 1 - TikTok",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ORnpmMjhaTVFtOUhHUFo5bWJtSnNVZVMxSFM4ZWJibFZxbFJ0VkZxNmloSG9KRFN1VDVWYV9UQXE3VGlCc045VkViYUtZUXhDNzlfMnlhLVBQamZKd0hPTnhYMGJmdkJlQ3Z6a3VQOHBtN2o1S3k0Sg?oc=5",
-          "metric": "Thu, 24 Dec 2026 20:58:22 GMT",
-          "snippet": "Now, Saint Nicholas was known for helping poor people. Fast-forward a few centuries, and you’ve got wealthy New Yorkers trying to change how we celebrate Christmas because they’re tired of feeding poor people. And if tha"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "National Geographic Books. . 🎶The greatest stories in history were told in Greek mythology…🎶\n\nBeyond illuminating mysteries of the unknown, Greek myths serve as moral guides, teaching kids the power of making good choices.\n\nUncover the epic tales that have captivated audiences for over 3,000 years: https://amzn.to/4dvGMfd - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPREZsMDU4WHlQV2piYjlWUVVXWFB1TFZOYmVWRkpwSDh1YnpDSG8xOTRYbWRDbGFYU1VtQ3ZqcnV6UGNYQkRpU2JkdTRZeE14aFNCY09YZkFaNW1HckRkWUp6aG5neDNfN09WZEs5TEo2NWpwLWJpbi0wN3BHUHVPSg?oc=5",
-          "metric": "Fri, 30 Aug 2024 07:00:00 GMT",
-          "snippet": "National Geographic Books. . 🎶The greatest stories in history were told in Greek mythology…🎶\n\nBeyond illuminating mysteries of the unknown, Greek myths serve as moral guides, teaching kids the power of making good choice"
+          "title": "Why is Hitler often depicted as the most evil dictator of all time? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzZzTnUzWmd0YlRfZkpTS0lzWmFndHRnNWxnd2tSN1E5UDVReEFBdXZnZDhKMTFTVkZKN0hkM1hWZG9oeTNiQUExUXdKOGpIMFVfWkZzYlZKNm1WcjRCcUotUXFwdFBkZktTT1d1RExiWHFoUE44R2phZkZ0MHJ0bnhnbFhlaGRON0M2VExzc1B3UVYtU1Z1MHBvYw?oc=5",
+          "metric": "Fri, 09 Sep 2016 07:00:00 GMT",
+          "snippet": "Why is Hitler often depicted as the most evil dictator of all time?&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Google News",
@@ -758,13 +734,37 @@
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWmVVOGZMeGM3V0RIc3R4akNZQzh2Z1hhRWZiUTdZYlVfeGlCaWtTdHVrN19PSDN2Vi1uQngxclB0Tjk3MlBLREZRbnh4c2dWUEpPbFlUTkpkWlZqUnZlNHVrYWNQMmgxUTJOOTZJZUYzampXRlFBdHFMX2xkckhJRkRB?oc=5",
           "metric": "Fri, 26 Jun 2026 07:00:00 GMT",
           "snippet": "Finding gods and goddesses in Japan’s myth-filled Miyazaki Prefecture&nbsp;&nbsp;National Geographic"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Climate change to identity: The vital lessons in Metamorphoses, Ovid's 2,000-year-old poem - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT1NDaG54NGp5OFZVakVYTjNYa3dRQ0VyQ0d1LUhXMEJSUkJVcXBZbzFwcEdKYmtQaE40YUc2QS1qT2RtQ0V6N2paRkdxd0tWYVNWV1M0dVdCRlRZNTBRb3RzbTktTUJHQ3ZrdWgyTENzaWhqZXRmaC02dHI2RW5LS0pwRmp2cGNtWnN3NXlmQmxHX21XMjhzRUZ4d3EtUjBoTU5aRWl1NjU?oc=5",
+          "metric": "Wed, 18 Mar 2026 07:00:00 GMT",
+          "snippet": "Climate change to identity: The vital lessons in Metamorphoses, Ovid's 2,000-year-old poem&nbsp;&nbsp;BBC"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Krampus and other Christmas Creatures | Extra Mythology Complete | Holiday Stories - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iOFQ4aVBsMVliX0JFOFBNZjhiY2NIa0Q5UTA0OUJmRm1JMGZGRTZQYVlxeUx3b2E4Ty1VemZPR1dka0ozdkZQb2JxVkJjUUZ5WFd3ZDBn?oc=5",
+          "metric": "Sat, 20 Dec 2025 18:29:55 GMT",
+          "snippet": "Krampus and other Christmas Creatures | Extra Mythology Complete | Holiday Stories&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Shoutout Moose #memes #funny - Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HMzNyMU5zVUhFaUNtYzZyTXNtU3MxZUdGNENObmY5M1Znb0tmMl9XaHlzd0xUZ0lBUkZlZ1J5dFN3cV81X0NMdWpZUjZpZzFacUE?oc=5",
+          "metric": "Sun, 27 Dec 2026 02:22:29 GMT",
+          "snippet": "Shoutout Moose #memes #funny&nbsp;&nbsp;Instagram"
         }
       ]
     },
     "seo_keywords": {
       "nature-ambience-demo": [
-        "cozy room ambience asmr rain on window",
         "cozy raining background",
+        "cozy room ambience asmr rain on window",
         "cozy room ambience rain",
         "misty forest sounds",
         "misty forest background",
@@ -1064,7 +1064,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
+          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1079,8 +1079,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHY4VEZFaDJac2FpMnhLTUN4OVBhN0ZaNXdad3lWT0lIQjFQVkRTbkhXRllnemp5Q1pOTHA0TWVaYVpBeFBYenVRUHBXZ2pCdnFPZ09RNFFzMjRzc3ZfRzBaVVVwLXVGcmY5VDBrWnNOZGpybkYwTFNNUWd6dUpNcGt6TTZMN0U?oc=5"
+            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
           ]
         },
         {
@@ -1088,7 +1088,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
+          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1103,8 +1103,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHY4VEZFaDJac2FpMnhLTUN4OVBhN0ZaNXdad3lWT0lIQjFQVkRTbkhXRllnemp5Q1pOTHA0TWVaYVpBeFBYenVRUHBXZ2pCdnFPZ09RNFFzMjRzc3ZfRzBaVVVwLXVGcmY5VDBrWnNOZGpybkYwTFNNUWd6dUpNcGt6TTZMN0U?oc=5"
+            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
           ]
         },
         {
@@ -1112,7 +1112,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
+          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1127,8 +1127,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHY4VEZFaDJac2FpMnhLTUN4OVBhN0ZaNXdad3lWT0lIQjFQVkRTbkhXRllnemp5Q1pOTHA0TWVaYVpBeFBYenVRUHBXZ2pCdnFPZ09RNFFzMjRzc3ZfRzBaVVVwLXVGcmY5VDBrWnNOZGpybkYwTFNNUWd6dUpNcGt6TTZMN0U?oc=5"
+            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
           ]
         },
         {
@@ -1136,7 +1136,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
+          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1151,8 +1151,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHY4VEZFaDJac2FpMnhLTUN4OVBhN0ZaNXdad3lWT0lIQjFQVkRTbkhXRllnemp5Q1pOTHA0TWVaYVpBeFBYenVRUHBXZ2pCdnFPZ09RNFFzMjRzc3ZfRzBaVVVwLXVGcmY5VDBrWnNOZGpybkYwTFNNUWd6dUpNcGt6TTZMN0U?oc=5"
+            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
           ]
         },
         {
@@ -1160,7 +1160,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
+          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1175,8 +1175,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHY4VEZFaDJac2FpMnhLTUN4OVBhN0ZaNXdad3lWT0lIQjFQVkRTbkhXRllnemp5Q1pOTHA0TWVaYVpBeFBYenVRUHBXZ2pCdnFPZ09RNFFzMjRzc3ZfRzBaVVVwLXVGcmY5VDBrWnNOZGpybkYwTFNNUWd6dUpNcGt6TTZMN0U?oc=5"
+            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
           ]
         },
         {
@@ -1184,7 +1184,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
+          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1199,8 +1199,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHY4VEZFaDJac2FpMnhLTUN4OVBhN0ZaNXdad3lWT0lIQjFQVkRTbkhXRllnemp5Q1pOTHA0TWVaYVpBeFBYenVRUHBXZ2pCdnFPZ09RNFFzMjRzc3ZfRzBaVVVwLXVGcmY5VDBrWnNOZGpybkYwTFNNUWd6dUpNcGt6TTZMN0U?oc=5"
+            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
           ]
         },
         {
@@ -1208,7 +1208,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
+          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1223,8 +1223,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHY4VEZFaDJac2FpMnhLTUN4OVBhN0ZaNXdad3lWT0lIQjFQVkRTbkhXRllnemp5Q1pOTHA0TWVaYVpBeFBYenVRUHBXZ2pCdnFPZ09RNFFzMjRzc3ZfRzBaVVVwLXVGcmY5VDBrWnNOZGpybkYwTFNNUWd6dUpNcGt6TTZMN0U?oc=5"
+            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
           ]
         },
         {
@@ -1232,7 +1232,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
+          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1247,8 +1247,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHY4VEZFaDJac2FpMnhLTUN4OVBhN0ZaNXdad3lWT0lIQjFQVkRTbkhXRllnemp5Q1pOTHA0TWVaYVpBeFBYenVRUHBXZ2pCdnFPZ09RNFFzMjRzc3ZfRzBaVVVwLXVGcmY5VDBrWnNOZGpybkYwTFNNUWd6dUpNcGt6TTZMN0U?oc=5"
+            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
           ]
         },
         {
@@ -1256,7 +1256,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
+          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1271,8 +1271,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHY4VEZFaDJac2FpMnhLTUN4OVBhN0ZaNXdad3lWT0lIQjFQVkRTbkhXRllnemp5Q1pOTHA0TWVaYVpBeFBYenVRUHBXZ2pCdnFPZ09RNFFzMjRzc3ZfRzBaVVVwLXVGcmY5VDBrWnNOZGpybkYwTFNNUWd6dUpNcGt6TTZMN0U?oc=5"
+            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
           ]
         },
         {
@@ -1280,7 +1280,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by 10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
+          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1295,8 +1295,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHY4VEZFaDJac2FpMnhLTUN4OVBhN0ZaNXdad3lWT0lIQjFQVkRTbkhXRllnemp5Q1pOTHA0TWVaYVpBeFBYenVRUHBXZ2pCdnFPZ09RNFFzMjRzc3ZfRzBaVVVwLXVGcmY5VDBrWnNOZGpybkYwTFNNUWd6dUpNcGt6TTZMN0U?oc=5"
+            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
           ]
         }
       ]
