@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T07:54:51.403532+00:00",
+  "generated_at": "2026-12-28T08:56:40.478404+00:00",
   "engine": "Offline Demo (Add free Gemini/Meta/Groq key in Settings for fresh AI ideas)",
   "research": {
-    "researched_at": "2026-12-27T07:54:51.400398+00:00",
+    "researched_at": "2026-12-28T08:56:40.475995+00:00",
     "sources_active": {
       "google_trends": true,
-      "google_news": true,
-      "reddit": true,
+      "google_news": false,
+      "reddit": false,
       "hacker_news": true,
       "wikipedia": true,
       "youtube_autocomplete": true,
@@ -20,140 +20,148 @@
         "platform": "Encyclopedia/Facts",
         "title": "King (2026 film)",
         "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-        "metric": "539,928 views/day",
-        "score_num": 539928,
+        "metric": "461,954 views/day",
+        "score_num": 461954,
         "snippet": "King is a 2026 Indian Hindi-language action thriller film co-written and directed by Siddharth Anand. Produced by Gauri Khan and Mamta Anand under Red Chillies Entertainment and Marflix Pictures, the film stars Shah Rukh"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Harry Potter (TV series)",
-        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-        "metric": "534,810 views/day",
-        "score_num": 534810,
-        "snippet": "Harry Potter is a fantasy television series developed by Francesca Gardiner for HBO, based on the book series by J. K. Rowling. It is the second screen adaptation of the books, following the film series distributed by Wa"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Avengers: Doomsday",
         "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-        "metric": "438,750 views/day",
-        "score_num": 438750,
-        "snippet": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is th"
+        "metric": "438,901 views/day",
+        "score_num": 438901,
+        "snippet": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team, the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is t"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Harry Potter (TV series)",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+        "metric": "382,687 views/day",
+        "score_num": 382687,
+        "snippet": "Harry Potter is a fantasy television series developed by Francesca Gardiner for HBO, based on the book series by J. K. Rowling. It is the second screen adaptation of the books, following the film series distributed by Wa"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Werwulf",
         "url": "https://en.wikipedia.org/wiki/Werwulf",
-        "metric": "423,713 views/day",
-        "score_num": 423713,
-        "snippet": "Werwulf is a 2026 gothic horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón. It stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in fourteenth-century England, the film follows"
+        "metric": "320,848 views/day",
+        "score_num": 320848,
+        "snippet": "Werwulf is a 2026 period gothic horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón. It stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in early fourteenth-century England, the"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Clint Eastwood",
         "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
-        "metric": "258,215 views/day",
-        "score_num": 258215,
-        "snippet": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergi"
+        "metric": "200,954 views/day",
+        "score_num": 200954,
+        "snippet": "Clinton Eastwood Jr. was an American actor and filmmaker. He was known as one of Hollywood's most recognizable film stars through his distinct tough but quiet leading man roles in Westerns and crime dramas before establi"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "The Further Mis-Adventures of Cliff Booth",
         "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
-        "metric": "186,628 views/day",
-        "score_num": 186628,
-        "snippet": "The Further Mis-Adventures of Cliff Booth is a 2026 American crime comedy drama film directed by David Fincher and written by Quentin Tarantino. Produced by Peter Mavromates, Ceán Chaffin, and Brad Pitt, it is a standalo"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Bel Powley",
-        "url": "https://en.wikipedia.org/wiki/Bel_Powley",
-        "metric": "164,862 views/day",
-        "score_num": 164862,
-        "snippet": "Isobel Dorothy Powley Booth is an English actress. Born and raised in London, Powley was educated at Holland Park School. She began acting as a teenager on television, starring on the CBBC action television series M.I. H"
+        "metric": "185,452 views/day",
+        "score_num": 185452,
+        "snippet": "The Further Mis-Adventures of Cliff Booth is a 2026 American black comedy crime film directed by David Fincher and written by Quentin Tarantino. Produced by Peter Mavromates, Ceán Chaffin, and Brad Pitt, it is a standalo"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Dune: Part Three",
         "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-        "metric": "160,919 views/day",
-        "score_num": 160919,
+        "metric": "177,691 views/day",
+        "score_num": 177691,
         "snippet": "Dune: Part Three is a 2026 epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and th"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Boxing Day",
-        "url": "https://en.wikipedia.org/wiki/Boxing_Day",
-        "metric": "159,207 views/day",
-        "score_num": 159207,
-        "snippet": "Boxing Day, also known as Offering Day, is a holiday celebrated on 26 December, the day after Christmas Day. Boxing Day was once a day to donate gifts to those in need, but it has evolved to become a part of Christmas fe"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Deaths in 2026",
-        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-        "metric": "140,747 views/day",
-        "score_num": 140747,
-        "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Aakasamlo Oka Tara",
         "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
-        "metric": "139,537 views/day",
-        "score_num": 139537,
+        "metric": "160,797 views/day",
+        "score_num": 160797,
         "snippet": "Aakasamlo Oka Tara is a 2026 Indian Telugu-language drama film directed by Pavan Sadineni, who wrote the film with Gunnam Gangaraju and Vasanth Jurru. It was produced by Sandeep Gunnam and Ramya Gunnam, under Lightbox Me"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Irandu Vaanam",
+        "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+        "metric": "140,748 views/day",
+        "score_num": 140748,
+        "snippet": "Irandu Vaanam is a 2026 Indian Tamil-language romantic fantasy drama film written and directed by Ram Kumar. Produced by Sathya Jyothi Films, the film stars Vishnu Vishal and Mamitha Baiju as a teacher and a radio jockey"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Deaths in 2026",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+        "metric": "140,611 views/day",
+        "score_num": 140611,
+        "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Bel Powley",
+        "url": "https://en.wikipedia.org/wiki/Bel_Powley",
+        "metric": "138,593 views/day",
+        "score_num": 138593,
+        "snippet": "Isobel Dorothy Powley Booth is an English actress. Born and raised in London, Powley was educated at Holland Park School. She began acting as a teenager on television, starring on the CBBC action television series M.I. H"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Dominic McLaughlin",
+        "url": "https://en.wikipedia.org/wiki/Dominic_McLaughlin",
+        "metric": "129,529 views/day",
+        "score_num": 129529,
+        "snippet": "Dominic McLaughlin is a Scottish actor. He is recognised for portraying the title role in the HBO television adaptation of Harry Potter. He previously appeared in the film Grow (2025) and the CBBC television series, Gift"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Beau Greaves",
+        "url": "https://en.wikipedia.org/wiki/Beau_Greaves",
+        "metric": "125,964 views/day",
+        "score_num": 125964,
+        "snippet": "Beau Greaves is an English professional darts player who competes in Professional Darts Corporation (PDC) events and previously competed in World Darts Federation (WDF) and British Darts Organisation (BDO) events. She is"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Arabella Stanton",
         "url": "https://en.wikipedia.org/wiki/Arabella_Stanton",
-        "metric": "137,024 views/day",
-        "score_num": 137024,
-        "snippet": "Arabella Stanton is a British actress and singer best known for playing Hermione Granger in HBO's Harry Potter television series and Matilda Wormwood in the West End at Matilda the Musical."
+        "metric": "111,374 views/day",
+        "score_num": 111374,
+        "snippet": "Arabella Stanton is a British actress best known for playing Hermione Granger in HBO's television series Harry Potter (2026–) and Matilda Wormwood in the West End's Matilda the Musical (2023–2024)."
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "John Lithgow",
-        "url": "https://en.wikipedia.org/wiki/John_Lithgow",
-        "metric": "124,475 views/day",
-        "score_num": 124475,
-        "snippet": "John Arthur Lithgow is an American actor. He studied at Harvard University and the London Academy of Music and Dramatic Art before becoming known for his diverse work on stage and screen. He has received numerous accolad"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Zakk Wylde",
-        "url": "https://en.wikipedia.org/wiki/Zakk_Wylde",
-        "metric": "123,245 views/day",
-        "score_num": 123245,
-        "snippet": "Zachary Phillip Wylde is an American musician. He is best known as the lead guitarist for Ozzy Osbourne and as the founder, lead guitarist, lead singer, songwriter and producer of the heavy metal band Black Label Society"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Ah Meng",
-        "url": "https://en.wikipedia.org/wiki/Ah_Meng",
-        "metric": "121,993 views/day",
-        "score_num": 121993,
-        "snippet": "Ah Meng was a female Sumatran orangutan and a tourism icon of Singapore. Ah Meng was originally from Indonesia and was kept illegally in Singapore as a domestic pet before being recovered by a veterinarian in 1971. She w"
+        "title": "Jumanji: Open World",
+        "url": "https://en.wikipedia.org/wiki/Jumanji%3A_Open_World",
+        "metric": "106,093 views/day",
+        "score_num": 106093,
+        "snippet": "Jumanji: Open World is a 2026 American action-adventure film co-produced and directed by Jake Kasdan, who co-wrote it with Jeff Pinkner and Scott Rosenberg. It is the fifth and final installment in the Jumanji film serie"
       },
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "israeli military",
+        "title": "lol",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "war",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "200+",
         "snippet": "Breakout search trend (200+)"
@@ -161,7 +169,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "criminal minds",
+        "title": "微博",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "100+",
         "snippet": "Breakout search trend (100+)"
@@ -169,39 +177,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "kirsten dunst",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "ubisoft",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "mason thames",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "nfl football playoff picture",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "20000+",
-        "snippet": "Breakout search trend (20000+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "snl tonight host",
+        "title": "the guardian",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "200+",
         "snippet": "Breakout search trend (200+)"
@@ -209,7 +185,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "california lottery",
+        "title": "politico",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "100+",
         "snippet": "Breakout search trend (100+)"
@@ -217,15 +193,39 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "seahawks no 6 seed chances",
+        "title": "ozempic",
         "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "1000+",
-        "snippet": "Breakout search trend (1000+)"
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
       },
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "sicario",
+        "title": "ataque a cuba",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "500+",
+        "snippet": "Breakout search trend (500+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "firefly wedding",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "美国打击古巴",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "500+",
+        "snippet": "Breakout search trend (500+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "raul castro",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "200+",
         "snippet": "Breakout search trend (200+)"
@@ -233,538 +233,103 @@
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "metric": "975 pts",
-        "score_num": 975,
-        "snippet": "HN discussion (392 comments)"
+        "title": "Writing Leads to Thinking",
+        "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+        "metric": "328 pts",
+        "score_num": 328,
+        "snippet": "HN discussion (82 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-        "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-        "metric": "223 pts",
-        "score_num": 223,
-        "snippet": "HN discussion (11 comments)"
+        "title": "M4 Max on Linux: up to 2.8× the battery life",
+        "url": "https://axxzywastaken.github.io/aurora-feed/",
+        "metric": "467 pts",
+        "score_num": 467,
+        "snippet": "HN discussion (249 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Stryker – What is mutation testing?",
-        "url": "https://stryker-mutator.io/docs/",
-        "metric": "21 pts",
-        "score_num": 21,
-        "snippet": "HN discussion (4 comments)"
+        "title": "Pulling up the ladder, locking down the future",
+        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+        "metric": "1430 pts",
+        "score_num": 1430,
+        "snippet": "HN discussion (614 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-        "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-        "metric": "67 pts",
-        "score_num": 67,
-        "snippet": "HN discussion (67 comments)"
+        "title": "University of Arizona Systems Down After Cybersecurity Incident",
+        "url": "https://it.arizona.edu/incident",
+        "metric": "89 pts",
+        "score_num": 89,
+        "snippet": "HN discussion (7 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Dav1d 1.6.0 Concorde",
-        "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-        "metric": "18 pts",
-        "score_num": 18,
-        "snippet": "HN discussion (1 comments)"
+        "title": "I'm Exhausted",
+        "url": "https://news.ycombinator.com/item?id=51083345",
+        "metric": "63 pts",
+        "score_num": 63,
+        "snippet": "HN discussion (26 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Revisiting Windows NT circa April 1991",
-        "url": "https://www.pcjs.org/blog/2026/12/21/",
-        "metric": "42 pts",
-        "score_num": 42,
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+        "metric": "1254 pts",
+        "score_num": 1254,
+        "snippet": "HN discussion (347 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+        "url": "https://status.ansible.community",
+        "metric": "145 pts",
+        "score_num": 145,
+        "snippet": "HN discussion (55 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Ask HN: What are you building in your Christmas holidays?",
+        "url": "https://news.ycombinator.com/item?id=51080177",
+        "metric": "111 pts",
+        "score_num": 111,
+        "snippet": "HN discussion (287 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+        "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+        "metric": "29 pts",
+        "score_num": 29,
         "snippet": "HN discussion (2 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-        "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-        "metric": "15 pts",
-        "score_num": 15,
-        "snippet": "HN discussion (1 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-        "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-        "metric": "42 pts",
-        "score_num": 42,
-        "snippet": "HN discussion (2 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Dither is a programming language for creative coding",
-        "url": "https://dither-lang.netlify.app/",
-        "metric": "58 pts",
-        "score_num": 58,
-        "snippet": "HN discussion (9 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Tell HN: Everyone is building something and no one is using anything",
-        "url": "https://news.ycombinator.com/item?id=51061881",
-        "metric": "1619 pts",
-        "score_num": 1619,
-        "snippet": "HN discussion (1150 comments)"
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "url": "http://chunkofcoal.com/posts/gpu-json/",
+        "metric": "560 pts",
+        "score_num": 560,
+        "snippet": "HN discussion (101 comments)"
       }
     ],
     "page_signals": {
-      "nature-ambience-demo": [
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5",
-          "metric": "Mon, 26 Oct 2026 07:00:00 GMT",
-          "snippet": "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path&nbsp;&nbsp;The Korea Daily"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Lightning strike over forest during sunset Relaxing Nature Weather 4K - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9OTkg2MW01Z1JXeGExVXRPQ3A4YXJJUVlTTHlkbG55bDNCRk1EaElyQjVnVHI2ZmRvclJnYklMNU55Zw?oc=5",
-          "metric": "Wed, 12 Jan 2022 08:00:00 GMT",
-          "snippet": "Lightning strike over forest during sunset Relaxing Nature Weather 4K&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Watch: So Ji Sub And Park Shin Hye Are Isolated In Dreamy Preview For \"Little House In The Forest\" - Soompi",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSV91OWt4aW5LeHREUUtza21XbEpmNUtKRmpHS1R5MUo2UUNTdGhDVVRCdUhmbTRoVHl2NDJXcGJ0QUpPa1Eyal9KYmZxNDExVHdxWUZralNyRlZ5bDhUV29SRzNza3BERUtTOW1wSGJQWWRlaG9ZaTBvTDZxbnp4cnJZTXdJUXBHNy1MUVdrbS1fdTdjMEpONkJTY1FBc1padXRGdkFlT0l5d0h4Y2pkdXR3?oc=5",
-          "metric": "Sat, 24 Mar 2018 07:00:00 GMT",
-          "snippet": "Watch: So Ji Sub And Park Shin Hye Are Isolated In Dreamy Preview For \"Little House In The Forest\"&nbsp;&nbsp;Soompi"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Soothing Rain For Deep Sleep - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9DRUJnVVEwMGlMQVYyb1RQVGlmYWJLd2lLOEZsYzg1dWdtVW04c1ptZ3VJbkRPR0xaSUotYmM2Sk5TZw?oc=5",
-          "metric": "Thu, 10 Feb 2022 08:00:00 GMT",
-          "snippet": "Soothing Rain For Deep Sleep&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Virtual Window | 雨に霞む古い街並み| Quiet Old Street | Japanese Cozy Rain Sounds |雨の景色ライブ壁紙(1 h) - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzckMtRE9qWGJBUHczbmdQa1RoTV9WZWU5b3UzVjh2Z1JBa0k1UWFtdEM2QnhyVHpwdmdlc21ud01SRWJZWmtvQ3VRM2ZjZHVCZnNISDlJc09SdFct?oc=5",
-          "metric": "Tue, 07 Apr 2026 07:00:00 GMT",
-          "snippet": "Virtual Window | 雨に霞む古い街並み| Quiet Old Street | Japanese Cozy Rain Sounds |雨の景色ライブ壁紙(1 h)&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Enchanted Autumn Cottage | Cozy Crackling Fireplace Ambience & Dark Cottagecore Fall Aesthetic 🕯️ - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CbERNQ3N2c3RPU2g5dXI2dWwzT2RPUW10M2J3WEZhT2NnWDZOcnRjdjRBbjZmTmRBRzJGSHY2XzVuY1FjYXp1TzQ3YVQ2THV1QUdMZUVLek1xaXFU?oc=5",
-          "metric": "Wed, 11 Nov 2026 08:00:00 GMT",
-          "snippet": "Enchanted Autumn Cottage | Cozy Crackling Fireplace Ambience & Dark Cottagecore Fall Aesthetic 🕯️&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "No view or cozy nook? An ambiance video can zhuzh up your reading time. - The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnh6ZFpGdS1UaFZtYk9WVW9aUmRYNUxYYndlWDV5MXJHNHBiUEFZbV81SmR3N3dManNVTng2V01CbzRFM0NkdUhWWVNDM0NvcWdiTXBfSVRiUVpvMTUzZXRtcnM2RG5vbUE2b05WMExuUGFjTHJHQy1rTFdYU3pZdklTODlyQ3hCYWVHTGtIWQ?oc=5",
-          "metric": "Sat, 10 Jan 2026 08:00:00 GMT",
-          "snippet": "No view or cozy nook? An ambiance video can zhuzh up your reading time.&nbsp;&nbsp;The Washington Post"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos - TechGraph",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUpuY0xTOTUxRWFQVEpLRE0td1VNakd0RFBmNkFVMVJkU0RTSnU2a2JINjdOQWVDdGJRRUhyNE9OaXg4Q2pneEIyU1dPaDJZZGt1YnZZN0F6bVVnZXVSRlZnR1JUa3VLWUhiaVE0WlVDY29MOG0zYW12cWxjeW1CNzVuaFVKZlliUXRGTjNJLUN5QQ?oc=5",
-          "metric": "Wed, 21 Oct 2026 07:00:00 GMT",
-          "snippet": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos&nbsp;&nbsp;TechGraph"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Maga Jeger. Maga Jeger · Original audio. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IQ2F5YVVjM3RYcGtGVFBpM0hqT1JFS3B0cFlkYlFXVGVVQ191dFpLNnNPeXZVaDhKNFQyYmlkbWZOYW5mcFJPUTRFSnV6MVp3UF9QTDdUWUI2WlF3SEIxdXU0enJ1Z1FWXzZmM0JJMjZzVVU?oc=5",
-          "metric": "Fri, 25 Dec 2026 10:21:51 GMT",
-          "snippet": "Maga Jeger. Maga Jeger · Original audio.&nbsp;&nbsp;Facebook"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Cozy Rain - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9LWVNvSDBlcFBQcEpOTGEwMExxS0l0QXFvWXFraXlLU2w2dXdkNVlXRDdKMFY5NHBQM1FVekx0ZXpZV21lcS0yaTh3?oc=5",
-          "metric": "Fri, 03 Jul 2020 01:27:48 GMT",
-          "snippet": "Cozy Rain&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Rain Sounds For Sleeping - 99% Instantly Fall Asleep With Rain And Thunder Sound At Night ASMR 598 - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xQWMyNmRPYmVxTEhsaXlsWmdKRFRvWXF1MG1HM2thUlpxSzBPeVJ6bkl3bzlGWWhzY0dsV2RqdGgzdlFCaHF2b1dVTDZwZnZHQ1ZwcDh3?oc=5",
-          "metric": "Fri, 25 Dec 2026 02:33:40 GMT",
-          "snippet": "Rain Sounds For Sleeping - 99% Instantly Fall Asleep With Rain And Thunder Sound At Night ASMR 598&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Forest In 4K - The Healing Power Of Nature Sounds | Forest Sounds | Scenic Relaxation Film - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lNS1yR016cGx1VUU1V1VBZXc2UXRMWC16SVFEQWdoT3I1ZnotWEJrN3pKTFBQRV9SaFBsLUN4MVZjWFRjVjRYMlBtWGdwU29Xenl6bkFB?oc=5",
-          "metric": "Sat, 26 Mar 2022 12:00:31 GMT",
-          "snippet": "Forest In 4K - The Healing Power Of Nature Sounds | Forest Sounds | Scenic Relaxation Film&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Rain Sound and Rainforest Animals Sound - Relaxing Sleep - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40Z25JUjAtVlBFRUZ4NHZwRUtYS1RONjdkLVY4dVFWRXNRVThJWmlWUFdESFhhSExYeWk4ZVRBY1NHVDREVDNvU0VMTnZWUXh5Z0Fkdnln?oc=5",
-          "metric": "Fri, 07 Nov 2014 02:07:55 GMT",
-          "snippet": "Rain Sound and Rainforest Animals Sound - Relaxing Sleep&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "🔥 The Most Relaxing Fireplace Video Ever! Cozy Fireplace 4K ULTRA HD - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMY0ZsZlVnQ09vYjZUSDJHRmlyZFpLTkI3UTB5M1JXQzlWZXE1bWNEaFcyZ1U0akduampzWTRDSWxmV2pQZUtlLURLUUUwUlc1blVEQUpB?oc=5",
-          "metric": "Thu, 24 Dec 2026 22:31:34 GMT",
-          "snippet": "🔥 The Most Relaxing Fireplace Video Ever! Cozy Fireplace 4K ULTRA HD&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Reddit (Search) r/raining",
-          "platform": "Reddit",
-          "title": "Does anyone else love swimming in a warm outdoor pool while it's pouring rain? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2cwSEFjM3VmNXhyY1ZJZXpTWXVvekNoa3B3SWM1TlBCcGtjeXFKMHVsSzlMNmhGUWpVQUJQWGhuU25YdUdOdlZJbnc1QzJxQURHOU5vbWgyeFR5dVYxOTV1Y29GTG9HX1dGN1dLR3FHdkw1b2pxenJKRlozMjlZN0Y3MVpFRnF2S0tOUjhmYzJVYzAyak9Pb3NSekpWdm0z?oc=5",
-          "metric": "Thu, 24 Dec 2026 14:31:43 GMT",
-          "snippet": "Does anyone else love swimming in a warm outdoor pool while it's pouring rain?&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/raining",
-          "platform": "Reddit",
-          "title": "Rainy nights - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HeFN6aHczWm5fY1U0Y0xYUzZ5OHJhajhhV09Cc1JtajYtNGpFWlM5azAyb2NsUWhYWFBCLTNKQkM5VmFwRlFfSUZRQmtUbTZPaVpHUVNkWFdtb3IzdjZxRjZiVnU4cGZ2aml4T0JTWmQ?oc=5",
-          "metric": "Sat, 19 Dec 2026 21:28:47 GMT",
-          "snippet": "Rainy nights&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/raining",
-          "platform": "Reddit",
-          "title": "Stuck in the car during heavy rain and strong winds. - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3dGNWFfeVhNTkprbFRQS25MXzJXMHUweWczWHM3WjVVblRFbEdaQ1lyS1Fra1J2MHJNS3hXblBBdkVMX0JYNmtLcmtZOVNuVUVzdFpzTHVrWDdMRDhnd3BZTzA3Tk9nem1Wa25DalZkT2p0X3pOMDRpUHJVdVJaWjFYc29vQV9hMkU3aGJsU1Ytd1RFd3JaTE9EUQ?oc=5",
-          "metric": "Sun, 19 Mar 2017 07:00:00 GMT",
-          "snippet": "Stuck in the car during heavy rain and strong winds.&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/raining",
-          "platform": "Reddit",
-          "title": "Favorite rain sounds to sleep too. - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUGdRWU1ObVVvUV94TVpvRXdkc0lWZzN5TmRiMDg2emZ0bFNMRUVlVzFtdlRUQ0IyeHp4RmhFRHJ2blhnTUhhQVY5eTNUMHQtQlgyLXdJd0hnczJncG1SYmVUQ1BDNGpiRXZsNEJMaHBwdWs2ZDRjMDhGV1dWRXVaUFdHWDlLcGd5SndR?oc=5",
-          "metric": "Thu, 29 Jun 2017 07:00:00 GMT",
-          "snippet": "Favorite rain sounds to sleep too.&nbsp;&nbsp;Reddit"
-        }
-      ],
-      "cozy-cooking-demo": [
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5",
-          "metric": "Thu, 24 Sep 2026 07:00:00 GMT",
-          "snippet": "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review&nbsp;&nbsp;BuzzFeed"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Only the Best For Grandma! 35 Thoughtful Gifts She’ll Love - TODAY.com",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GZHBINlg3UmdTY0FWQjNhWHd3OW1mVmVMZjN4SzhpTWtST1p4VTR3Vng5S2Fjbno3LWI3SGdfek9OUWRiaTk3cHhSU1lQUHJTM24yOWx6LVRCQ19GbGlZVWZDRjk3R0xO?oc=5",
-          "metric": "Mon, 02 Nov 2026 08:00:00 GMT",
-          "snippet": "Only the Best For Grandma! 35 Thoughtful Gifts She’ll Love&nbsp;&nbsp;TODAY.com"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5",
-          "metric": "Wed, 21 Jan 2026 08:00:00 GMT",
-          "snippet": "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food&nbsp;&nbsp;Woman's World"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "21 “Lazy” Dump-And-Go Casseroles To Make When You’re Exhausted And Hungry - BuzzFeed",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mOEdJN3hNR1NjOFFhTi04dXVYS2p5YWlURmNEcndLZ3E4dEEtcThJWEtrRENVY1lIck01UlFzUmpMU05RZzVrc2dsVlB4VXluS1BxOHNnMmJ5ckhyMUpVOW90RW16NTltSWZHdkFYRDY0cVR4eVE?oc=5",
-          "metric": "Tue, 13 Jan 2026 08:00:00 GMT",
-          "snippet": "21 “Lazy” Dump-And-Go Casseroles To Make When You’re Exhausted And Hungry&nbsp;&nbsp;BuzzFeed"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Tieghan Gerard (@halfbakedharvest) - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OS285VFN2cEg5VmpwWXl3d1ktUlZzcDBlUHFTX1hFZ1UxZHl2OHJtdTdBcTZOcEN1ZWRaZndoUC1mYVdrMkltby1LNzJzSUcxM19jeGpn?oc=5",
-          "metric": "Sat, 21 Nov 2015 11:45:40 GMT",
-          "snippet": "Tieghan Gerard (@halfbakedharvest)&nbsp;&nbsp;Instagram"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "A cosy date night at home 🤍✨ Pouring love, cooking comfort. I made our favourite Appam & Kerala Chicken Stew for the perfect warm, homely dinner. Nothing beats simple moments, good food, and us. 🥥🍲💛 #appam #chickenstew #keralarecipes #southindianf - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhRGczQTZiVmpSU19naUpBRC0ycFRmcnlWM0dNbzhQMGI4eGFkVElhbE02Smx1OUk4a3RlOFRYZWNVVkdjaExjMlRJcUVxLTcxUFp4cVB3?oc=5",
-          "metric": "Wed, 19 Nov 2025 08:00:00 GMT",
-          "snippet": "A cosy date night at home 🤍✨ Pouring love, cooking comfort. I made our favourite Appam & Kerala Chicken Stew for the perfect warm, homely dinner. Nothing beats simple moments, good food, and us. 🥥🍲💛 #appam #chickenstew #"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "healing in carb form. . . . . pasta, pasta lover, comfort food, foodie, food reel, aesthetic food, italian food, pasta recipe, carb lover, foodstagram, reelsinstagram, viral reels, explorepage, food content, cozy food, homemade pasta, pasta obsession, fyp, trending ree - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UTF9XOFNoUEFFemRIQjlWSUhMZkpWbjl1bHRsbUtlMTlpemQ1SlVHQ2dPR005UUpYbWxfcW9VX0g2aXYzOHI1eUhWc01KU3dFMWlZbnlXTWg4d1M2aHc?oc=5",
-          "metric": "Sun, 31 May 2026 07:00:00 GMT",
-          "snippet": "healing in carb form. . . . . pasta, pasta lover, comfort food, foodie, food reel, aesthetic food, italian food, pasta recipe, carb lover, foodstagram, reelsinstagram, viral reels, explorepage, food content, cozy food, h"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "This rich, chocolate confection, with its fudgy Nutella sauce and crunchy chocolate topping, has an A.S.M.R.-worthy crunch that makes each bite more satisfying than the last. https://nyti.ms/4gx7ubs - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLXVwRDdnSENQMWlTc3lXNXZ0RmxGaDBkSERDV3FwQ3JmRDRzWDZsWmFGSUJNYnZYQ0drd2JMbU44TERvdTF2NVZsY3k0TklwUWVTbnotc3I0QlpwVWROdlo2RnpiakNaMGhYUmxOcEloUlZjSjlNN2RrbVNSeVZ2aUZMb01SQ0thaEJZVlJhMDNVNlVQSnFtVXczUm1lWmNtSW1obXdrWWE2NUFWTWhNdGo4MXViaXZTLU1QWjZKMmhPTlc0T0RUWDcyM19kdkthZHRV?oc=5",
-          "metric": "Thu, 03 Sep 2026 07:00:00 GMT",
-          "snippet": "This rich, chocolate confection, with its fudgy Nutella sauce and crunchy chocolate topping, has an A.S.M.R.-worthy crunch that makes each bite more satisfying than the last. https://nyti.ms/4gx7ubs&nbsp;&nbsp;Facebook"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "These are the best creators on food TikTok you need to follow for mouth-watering content - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3d4QzZkMm1wR2lSdkdOOGc3R2s5bUVVblVaOEZNREtNT1JQT1cyQ2t3ZVlWdnNkYVlvdzZBbVNzbk01bTBMZWlRcGhEZGh3TTZfRlBjVVZnY1c2ZzlINmx4X0FNeEZuQUVpcmtrS1d1WV9BTzhVTkxUVGVULXFYTmdGVQ?oc=5",
-          "metric": "Thu, 26 Oct 2023 07:00:00 GMT",
-          "snippet": "These are the best creators on food TikTok you need to follow for mouth-watering content&nbsp;&nbsp;Business Insider"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "NBC 6. . A warning from doctors! \n\nTanghulu, a traditional Chinese snack, can be a challenge to find. But doctors say making it at home — something demonstrated in viral TikTok videos — can be dangerous.\n\nIt's a colorful, crunchy, and sweet treat, with skewers of fresh fruit usually coated in crystalized sugar, but what makes tanghulu stunning can also make it hazardous to tackle as a do-it-yourself project.\n\n#tiktok #viral #trend #tanghulu - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR2tzVFV4WWhnYUs1cFBwcEtBb0VXQ0dRTkFxRnRXTVlDeG9RdHNkaGFmeHNvM0Y1Nm9nMGNUTXJZaHBaNDdJZ0RUU3hBc19yV3UtVEVTVkdwWmZLbEpkTWljWlo2ODljc1pBUkN0VW1PYWR5QVd6clJWaDNkRFd0cVdFMHcwRVg4bDFVeGctcmlNUEFEcUdxa2ZZWGFjSXl4T296TlppQTBicmhaY0dRUzVlWENhYUJJbFgyVG9B?oc=5",
-          "metric": "Thu, 15 Aug 2024 07:00:00 GMT",
-          "snippet": "NBC 6. . A warning from doctors! \n\nTanghulu, a traditional Chinese snack, can be a challenge to find. But doctors say making it at home — something demonstrated in viral TikTok videos — can be dangerous.\n\nIt's a colorful"
-        },
-        {
-          "source": "Reddit (Search) r/FoodPorn",
-          "platform": "Reddit",
-          "title": "An American breakfast plate in Nagoya, Japan - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmZ1a1UyM1BZNE9YWG9oYUdIeE41RjY2MmI4bS1TTVhTNlhOcnhSUm0wU21GTDBVa3FKZFdrcG9fWEcwM2toRXE0N3VYZWJfckdJbkJTa2RxemFkYzM2VmVacTVVaWp4Wk1jMVhvUFdQelBUbWxuWlpzQ0JxR3Z3dFlHSFpYbnpFQmRtMXJpR2xNWlNLZlN6YnBLRQ?oc=5",
-          "metric": "Tue, 22 Dec 2026 02:06:43 GMT",
-          "snippet": "An American breakfast plate in Nagoya, Japan&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/FoodPorn",
-          "platform": "Reddit",
-          "title": "My porkchop from Perry's Steakhouse - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMlFWVkZDSTFURGlmMmlMM1Q2cUlHem5SejFEdzVNX1pLcVhnMEcycGtzUHhGOTdqLUpPalktLTlMSm1wN2xXczhBdE5FMXdaSG96NnlvSWtVMGF6NUo0SVEyUGNLOXVvZ0FHbXpTZnJLbUhWQy0yUWtLX1o4ZmJEdW9LbUVCSzNXTlhucg?oc=5",
-          "metric": "Sun, 22 Jan 2012 08:00:00 GMT",
-          "snippet": "My porkchop from Perry's Steakhouse&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/FoodPorn",
-          "platform": "Reddit",
-          "title": "Seafood platter. Rock lobster and scallops with garlic butter. Oysters caviar and oyster sanbaizu. Tiger prawns with seafood cocktail sauce. Hot smoked lemon pepper salmon and octopus. Paired with a bottle of Langmeils Riesling. - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd0JXZlRQbzI5NkZvLXFuRUFXaTlsTDhVTkJaWElNSmR1VUZaODUtcFd0LTVPc0kycldVTWhieTR1Z2VmckVTcGU4aGZ1M3ZQeXNyTkV2QlRReTJhZk92UkpXaDRjVmRoQWJ2Q1dYNnJ0WHduN0VHY2JvZGlqMnVyMHBwQkR4VDlVV3h6YTJQMmRTVFF4NUdGcU5jZVlIdw?oc=5",
-          "metric": "Mon, 10 Jan 2022 08:00:00 GMT",
-          "snippet": "Seafood platter. Rock lobster and scallops with garlic butter. Oysters caviar and oyster sanbaizu. Tiger prawns with seafood cocktail sauce. Hot smoked lemon pepper salmon and octopus. Paired with a bottle of Langmeils R"
-        },
-        {
-          "source": "Reddit (Search) r/FoodPorn",
-          "platform": "Reddit",
-          "title": "[Homemade] Slow braised Chuck roast, topped with red wine reduction sauce, gremolata, & creamy white-cheddar & black pepper polenta - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHNpdEJadTFxZXdtSFEwWldEWG8tTEN2Q0laMzJ5YUVST0VUNlIyeDlpSkpTNS1xaHVPNHUxVGptalB2U1M5dXdoQXp5NHRNaG9HS0UzZGFhb3lNbjlQNXZQcmhLcTdoNnA5c2dkZmg1bmp1TW9iX000cUxpcXI5YnhEWDV0U0lTWmVEWnEtdmJIMVFHTGJuX1JOZmhYbi1mZFNj?oc=5",
-          "metric": "Wed, 09 Oct 2024 07:00:00 GMT",
-          "snippet": "[Homemade] Slow braised Chuck roast, topped with red wine reduction sauce, gremolata, & creamy white-cheddar & black pepper polenta&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/FoodPorn",
-          "platform": "Reddit",
-          "title": "Kyushu Jangara Ramen in Harajuku, Tokyo. [392x589] [OC] - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTExVYTZXcUlyMzVHU05ZVHhVeTRENG5LcGJjaTNmZkxRaU5xeGRrWlZ3aWFWU0I2TmtfNGU1MS1ERFREakFvRm9MSTlDT0JKYzQ5LXY3SzFRN1lLdHdYSzZhSHJIT3VTY2pweENZb1RjU203cjJKU3M1bjV4WGtRMGl0RkdqR0kzNXk4RTk0Rzl0NGEtTTBkY0hJcTRMV3hfVUE?oc=5",
-          "metric": "Sun, 20 Jan 2013 08:00:00 GMT",
-          "snippet": "Kyushu Jangara Ramen in Harajuku, Tokyo. [392x589] [OC]&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/Cozy",
-          "platform": "Reddit",
-          "title": "Is there any youtube channels which have cozy snowing scenery that isn't AI? I always like to have some on my tv so I would like to find one. Something like this but not AI. Thanks in advance - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObFNiWWpwd2ltXzc3Tm14VmpRQTY1Y0xSZWhtVlFVNWZWUDJHSTRGcmhmSDdidllXRkdXM05IUFFpdHhaeTJLWE5faWJYd1oxOG5NWE9ra3A1bUpNcXphWXdoQXVrdHNGRm1TVTJpRTVuVUtQaVp2eUFiMUplNFAzOUEyTzRsWGhUMmxsSWhEalZaa2ktV01oag?oc=5",
-          "metric": "Fri, 24 Jan 2025 08:00:00 GMT",
-          "snippet": "Is there any youtube channels which have cozy snowing scenery that isn't AI? I always like to have some on my tv so I would like to find one. Something like this but not AI. Thanks in advance&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/Cozy",
-          "platform": "Reddit",
-          "title": "Name the top 3 things you have done to make your home extra cozy - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWlBsMHhMc1ItRE03V0pDNnJodUc3eGYwWUo4Qmp0M0k4WHBpTDNZTDlvQnl4T2pGTnJhc2ZQQ2thUm4xTWkyMTNuR0xfb200cXVWTHlrME5IZ3ZwOE9JdWVNd3hOaWM4d2RtTnpyLS1tMmN4dVFOU1ZyQ0F0TDlUd25iMUt2Tk1EZEpCRDR2NVVDU2NzUkhvVC1XSnc?oc=5",
-          "metric": "Fri, 22 Aug 2025 07:00:00 GMT",
-          "snippet": "Name the top 3 things you have done to make your home extra cozy&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/Cozy",
-          "platform": "Reddit",
-          "title": "How do i make my room more Cozy - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMGpJVVNKZVY1NEpUTjRHQlBPcWdWX2lKbllna0FidFRnNWt0WVItQlJVZmM4OElqMFRDNDlaUDdzcDdibmp1Y3BKUW5vcms3al9MY3pfcUt5Y1FJNVZ1WmY0UmhHRTNnSnNYdnBJLUVRTFhXMGl4eUdna1JsZ3hVa0Zldzk2dw?oc=5",
-          "metric": "Mon, 17 Nov 2025 08:00:00 GMT",
-          "snippet": "How do i make my room more Cozy&nbsp;&nbsp;Reddit"
-        }
-      ],
-      "history-stories-demo": [
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzTlpGVWpqRkVrb0YyQUJvSzVtbkZBbTZDdTVfZjJpSnRYVjJYX3JhWm5qa0tXQmRlTDQ3VkpxeHZyODJMMmxNbzlEV29DdExrOHBheDRmYkNkU1UzS1RhanZ0R0dtalJndWRpM1JNNExzY1pjajUyVTY0bzc?oc=5",
-          "metric": "Wed, 23 Dec 2026 12:00:00 GMT",
-          "snippet": "The Odd, Possibly True Tale of a Photo That Changed Everything&nbsp;&nbsp;Texas Monthly"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5",
-          "metric": "Wed, 22 Jul 2026 07:00:00 GMT",
-          "snippet": "The Bizarre True Story Behind 'A Toxic Love Story'&nbsp;&nbsp;Time Magazine"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "A Mostly True History of Marco Rubio - The New Yorker",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUUJQU01RbHlVUWFxdmRydkxSYmk1V2Vqb1JwMHlfVTJzZVloNGZJWTRQWHFwN2ZMeUtxUU93UzdnVFA2WE5qTjdTUVpXeFFpeWxxWDByay03Qm9xR3hFY0x4X04xQ2NYS19zOWxuWkFHZkY4N2pzRGsxeVJlQ1J6Y3l3UmRaOV8zcVpR?oc=5",
-          "metric": "Thu, 06 Aug 2026 07:00:00 GMT",
-          "snippet": "A Mostly True History of Marco Rubio&nbsp;&nbsp;The New Yorker"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "What’s the True Story That Inspired Monster: The Lizzie Borden Story? - Netflix",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaFNPQlBUcEdmUGNmbXJyUjhXVktkLVcyaVZFSlk2dlpITldGN2d6MlZvWHI1WUFCa25VRnRjVm9kNVJjdXR4QWF6Q2pPWkhJZWo0MGg5Y01DdUQ2MEo0UnlfYWN2cVlaeW1pZDlxWEd3S09hN09NQkNOeWpjVk40UUQtRHJjRDgy?oc=5",
-          "metric": "Thu, 17 Sep 2026 07:00:00 GMT",
-          "snippet": "What’s the True Story That Inspired Monster: The Lizzie Borden Story?&nbsp;&nbsp;Netflix"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Before I ever set foot in America, I knew Clint Eastwood. I was a teenager in Austria, lifting weights and dreaming, and there he was on the screen in those westerns. The poncho. The cigar. The squint. He barely said a word, and you couldn’t look at anybody el - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5INE1Qb0R4eHdpcExlR2dRT0ZWNXVoY0JObFBQV195SGRITzVCaUd2UjJoMDBTRUNmbW9rQUxFdnJHRTUwUjVhQ2FSRTZSUjdrcGc?oc=5",
-          "metric": "Wed, 23 Dec 2026 02:46:52 GMT",
-          "snippet": "Before I ever set foot in America, I knew Clint Eastwood. I was a teenager in Austria, lifting weights and dreaming, and there he was on the screen in those westerns. The poncho. The cigar. The squint. He barely said a w"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Photos by Tamyra Mensah Stock (@mensahtamyrastock) · December 25, 2026 - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uMnFrR0JUUlNIZW9lOW1KMWxMV2EyZ3YtR0dzVHlVY28xMEo0OUtBZldJcGRScWozdU5uQmhFUGVmY002QWhHbFZBcG52MW5WcVE?oc=5",
-          "metric": "Fri, 25 Dec 2026 17:58:59 GMT",
-          "snippet": "Photos by Tamyra Mensah Stock (@mensahtamyrastock) · December 25, 2026&nbsp;&nbsp;Instagram"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "King Von - Crazy Story (REMIX) ft. Lil Durk (Official Video) - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5za0lUVlptS0RQSkprVTJvMGJ0cGNpLVM1ek5BRGNNZFpZbFFWVXdZekpQYnBfMUVaZk9MZVFjbzlwV3g4MFNIX0dmdXl6WE0wczhrS0V3?oc=5",
-          "metric": "Mon, 20 May 2019 21:23:40 GMT",
-          "snippet": "King Von - Crazy Story (REMIX) ft. Lil Durk (Official Video)&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Reddit (Search) r/history",
-          "platform": "Reddit",
-          "title": "Are there any good kings? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YYkFfMUZ0UVFRVWFkMXRWVnktak1nQ1NXc2FhNEc4OUQ3OXJHSXVTTC1tRm5mdEVfVkR0WTBEUFNZLWwzbllKRUZpTTFCYUhGaG1aZF9YbEpucFFxcTZtUFJYb0VNN0VacFRJakNEdFljVG5tSVNkZlJPOXdFb1k?oc=5",
-          "metric": "Sat, 01 Dec 2018 08:00:00 GMT",
-          "snippet": "Are there any good kings?&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/history",
-          "platform": "Reddit",
-          "title": "Will mystery of Amelia Earhart’s fate be solved at the bottom of a lagoon? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmxEa3VLLTM3Y3d1VEN6QXZwN1dkV1lWLUVRaHZhZzJnQ3ktQzlLbVl5a3kzODhqUUJTcEY5T0lQbUstak1YNkxXYUQxLTZaMWJ6cW1JZEJ3NEh3bWdKbGtYQUhFY0N2N1c1RDV3TDc4b211YllfbHhkeUE1bEdkcFhlcWtPazdsVFJMTUxqNGY1cHJ0YU1TY1o5N1RKam9GUHc?oc=5",
-          "metric": "Tue, 13 Oct 2026 07:00:00 GMT",
-          "snippet": "Will mystery of Amelia Earhart’s fate be solved at the bottom of a lagoon?&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/history",
-          "platform": "Reddit",
-          "title": "What did Hitler do in his free time? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSUpTZldiQ1lhZThCMEt0VzJSY2xlV2c4b041UDJ1bW1ObElQTkFJX3c4RnlXenVfZmRZTVdDdnJWUFM0bmdWRkhpRkZ1cjBTMGVBQ3BNYWpkWGV2c3RPMjNGWkttNUtYSGxtNURmT19Ja2dEQkNhT3RnM1FkUDVBRTRvOTE3dnozMk1nQ2R3?oc=5",
-          "metric": "Wed, 12 Dec 2018 08:00:00 GMT",
-          "snippet": "What did Hitler do in his free time?&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/history",
-          "platform": "Reddit",
-          "title": "What is the Holy Roman Empire? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaHR3b1Nwb0ZKN1VvQjJvQTNfaVc5OE1ZdTJ1VGRTSWMzOXRpaG5vemVZRF84YklHODNkbnNLSTY5dXUzTEtYUnhWa3NGWjZMQTlySXpCYkc3eU9ORzRRZk9mSF9QOHZORGN0SFhuei14Nlk4SllqSWJCRnJza1kyamZRSS1uZw?oc=5",
-          "metric": "Mon, 11 Mar 2019 07:00:00 GMT",
-          "snippet": "What is the Holy Roman Empire?&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/history",
-          "platform": "Reddit",
-          "title": "Why is Hitler often depicted as the most evil dictator of all time? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzZzTnUzWmd0YlRfZkpTS0lzWmFndHRnNWxnd2tSN1E5UDVReEFBdXZnZDhKMTFTVkZKN0hkM1hWZG9oeTNiQUExUXdKOGpIMFVfWkZzYlZKNm1WcjRCcUotUXFwdFBkZktTT1d1RExiWHFoUE44R2phZkZ0MHJ0bnhnbFhlaGRON0M2VExzc1B3UVYtU1Z1MHBvYw?oc=5",
-          "metric": "Fri, 09 Sep 2016 07:00:00 GMT",
-          "snippet": "Why is Hitler often depicted as the most evil dictator of all time?&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "7 Best Books Based on Ancient Greek Mythology for Readers Who Loved 'Circe' - Collider",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWMzFzTDA0eEMzTlVoT1JpMGpLcE90M3FYNWpQeGo2RXNaZDREZ2hRMXlpLXVRYWpyUzdDbWE5MnQ4dkNlU3ZORExHTkd4VG5CTkNvRkV1cTJrZ1lveWtyX1NIc1BZcENLUmh3?oc=5",
-          "metric": "Wed, 23 Dec 2026 18:47:12 GMT",
-          "snippet": "7 Best Books Based on Ancient Greek Mythology for Readers Who Loved 'Circe'&nbsp;&nbsp;Collider"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Greek Myths and Heroes That Inspired All 5 'Percy Jackson and the Olympians' Books - Mental Floss",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVEVmWmgxSDlHN2ZrYlFVVGFPZzJDM2plLVJsVzc0YUluNEc0UmZxZEFzXzhXR0pDWnI3VUlKd3FVdXZ2Qi16MHNVWl9Rc1FoQUNUQ2NsQ1BMQ1pWN0kzV1RCVDJGRXpINkV5ck5oUXZyWmVBR29ad3JVV3gtc1NBSUNBNGN6MVd4ZFFxRm0xZG1VWXZWdmh1VlVuVXo?oc=5",
-          "metric": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "snippet": "The Greek Myths and Heroes That Inspired All 5 'Percy Jackson and the Olympians' Books&nbsp;&nbsp;Mental Floss"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Finding gods and goddesses in Japan’s myth-filled Miyazaki Prefecture - National Geographic",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWmVVOGZMeGM3V0RIc3R4akNZQzh2Z1hhRWZiUTdZYlVfeGlCaWtTdHVrN19PSDN2Vi1uQngxclB0Tjk3MlBLREZRbnh4c2dWUEpPbFlUTkpkWlZqUnZlNHVrYWNQMmgxUTJOOTZJZUYzampXRlFBdHFMX2xkckhJRkRB?oc=5",
-          "metric": "Fri, 26 Jun 2026 07:00:00 GMT",
-          "snippet": "Finding gods and goddesses in Japan’s myth-filled Miyazaki Prefecture&nbsp;&nbsp;National Geographic"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Climate change to identity: The vital lessons in Metamorphoses, Ovid's 2,000-year-old poem - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT1NDaG54NGp5OFZVakVYTjNYa3dRQ0VyQ0d1LUhXMEJSUkJVcXBZbzFwcEdKYmtQaE40YUc2QS1qT2RtQ0V6N2paRkdxd0tWYVNWV1M0dVdCRlRZNTBRb3RzbTktTUJHQ3ZrdWgyTENzaWhqZXRmaC02dHI2RW5LS0pwRmp2cGNtWnN3NXlmQmxHX21XMjhzRUZ4d3EtUjBoTU5aRWl1NjU?oc=5",
-          "metric": "Wed, 18 Mar 2026 07:00:00 GMT",
-          "snippet": "Climate change to identity: The vital lessons in Metamorphoses, Ovid's 2,000-year-old poem&nbsp;&nbsp;BBC"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Krampus and other Christmas Creatures | Extra Mythology Complete | Holiday Stories - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iOFQ4aVBsMVliX0JFOFBNZjhiY2NIa0Q5UTA0OUJmRm1JMGZGRTZQYVlxeUx3b2E4Ty1VemZPR1dka0ozdkZQb2JxVkJjUUZ5WFd3ZDBn?oc=5",
-          "metric": "Sat, 20 Dec 2025 18:29:55 GMT",
-          "snippet": "Krampus and other Christmas Creatures | Extra Mythology Complete | Holiday Stories&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Shoutout Moose #memes #funny - Instagram",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HMzNyMU5zVUhFaUNtYzZyTXNtU3MxZUdGNENObmY5M1Znb0tmMl9XaHlzd0xUZ0lBUkZlZ1J5dFN3cV81X0NMdWpZUjZpZzFacUE?oc=5",
-          "metric": "Sun, 27 Dec 2026 02:22:29 GMT",
-          "snippet": "Shoutout Moose #memes #funny&nbsp;&nbsp;Instagram"
-        }
-      ]
+      "nature-ambience-demo": [],
+      "cozy-cooking-demo": [],
+      "history-stories-demo": []
     },
     "seo_keywords": {
       "nature-ambience-demo": [
-        "cozy raining background",
         "cozy room ambience asmr rain on window",
+        "cozy raining background",
         "cozy room ambience rain",
         "misty forest sounds",
         "misty forest background",
@@ -800,7 +365,7 @@
         "1 Reel/day (IG)",
         "Long-form (YT)"
       ],
-      "signals_count": 18,
+      "signals_count": 0,
       "fallback_used": true,
       "engine": "Offline Fallback Template",
       "ideas": [
@@ -809,7 +374,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -824,8 +389,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -833,7 +398,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -848,8 +413,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -857,7 +422,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -872,8 +437,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -881,7 +446,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -896,8 +461,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -905,7 +470,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -920,8 +485,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -929,7 +494,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -944,8 +509,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -953,7 +518,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -968,8 +533,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -977,7 +542,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -992,8 +557,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1001,7 +566,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1016,8 +581,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1025,7 +590,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1040,8 +605,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "DAWN retirement — Why Fans Support His 5-Year Exit Plan & New Path - The Korea Daily",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SakRHNnpXU2pKcll3RXVvOXk5ajA1ZHNfc1RPVG9XT2h1aVZzTVpWWVVvOTI3TW45Y3NGekR2MkFlWFhNSDRvTDM0NWdZank2ZktZcW1FOEFXczZMaVI1Sm1zT2pfNDVsemVZ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         }
       ]
@@ -1055,7 +620,7 @@
       "slots": [
         "~18s Storyboard-first Cooking Reel"
       ],
-      "signals_count": 18,
+      "signals_count": 0,
       "fallback_used": true,
       "engine": "Offline Fallback Template",
       "ideas": [
@@ -1064,7 +629,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1079,8 +644,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1088,7 +653,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1103,8 +668,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1112,7 +677,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1127,8 +692,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1136,7 +701,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1151,8 +716,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1160,7 +725,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1175,8 +740,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1184,7 +749,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1199,8 +764,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1208,7 +773,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1223,8 +788,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1232,7 +797,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1247,8 +812,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1256,7 +821,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1271,8 +836,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1280,7 +845,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1295,8 +860,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         }
       ]
@@ -1311,7 +876,7 @@
       "slots": [
         "~3-min YouTube Story + FB Shorts Cut"
       ],
-      "signals_count": 18,
+      "signals_count": 0,
       "fallback_used": true,
       "engine": "Offline Fallback Template",
       "ideas": [
@@ -1320,7 +885,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1335,8 +900,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
-            "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzTlpGVWpqRkVrb0YyQUJvSzVtbkZBbTZDdTVfZjJpSnRYVjJYX3JhWm5qa0tXQmRlTDQ3VkpxeHZyODJMMmxNbzlEV29DdExrOHBheDRmYkNkU1UzS1RhanZ0R0dtalJndWRpM1JNNExzY1pjajUyVTY0bzc?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1344,7 +909,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1359,8 +924,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
-            "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzTlpGVWpqRkVrb0YyQUJvSzVtbkZBbTZDdTVfZjJpSnRYVjJYX3JhWm5qa0tXQmRlTDQ3VkpxeHZyODJMMmxNbzlEV29DdExrOHBheDRmYkNkU1UzS1RhanZ0R0dtalJndWRpM1JNNExzY1pjajUyVTY0bzc?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1368,7 +933,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1383,8 +948,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
-            "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzTlpGVWpqRkVrb0YyQUJvSzVtbkZBbTZDdTVfZjJpSnRYVjJYX3JhWm5qa0tXQmRlTDQ3VkpxeHZyODJMMmxNbzlEV29DdExrOHBheDRmYkNkU1UzS1RhanZ0R0dtalJndWRpM1JNNExzY1pjajUyVTY0bzc?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1392,7 +957,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1407,8 +972,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
-            "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzTlpGVWpqRkVrb0YyQUJvSzVtbkZBbTZDdTVfZjJpSnRYVjJYX3JhWm5qa0tXQmRlTDQ3VkpxeHZyODJMMmxNbzlEV29DdExrOHBheDRmYkNkU1UzS1RhanZ0R0dtalJndWRpM1JNNExzY1pjajUyVTY0bzc?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1416,7 +981,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1431,8 +996,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
-            "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzTlpGVWpqRkVrb0YyQUJvSzVtbkZBbTZDdTVfZjJpSnRYVjJYX3JhWm5qa0tXQmRlTDQ3VkpxeHZyODJMMmxNbzlEV29DdExrOHBheDRmYkNkU1UzS1RhanZ0R0dtalJndWRpM1JNNExzY1pjajUyVTY0bzc?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1440,7 +1005,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1455,8 +1020,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
-            "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzTlpGVWpqRkVrb0YyQUJvSzVtbkZBbTZDdTVfZjJpSnRYVjJYX3JhWm5qa0tXQmRlTDQ3VkpxeHZyODJMMmxNbzlEV29DdExrOHBheDRmYkNkU1UzS1RhanZ0R0dtalJndWRpM1JNNExzY1pjajUyVTY0bzc?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1464,7 +1029,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1479,8 +1044,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
-            "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzTlpGVWpqRkVrb0YyQUJvSzVtbkZBbTZDdTVfZjJpSnRYVjJYX3JhWm5qa0tXQmRlTDQ3VkpxeHZyODJMMmxNbzlEV29DdExrOHBheDRmYkNkU1UzS1RhanZ0R0dtalJndWRpM1JNNExzY1pjajUyVTY0bzc?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1488,7 +1053,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1503,8 +1068,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
-            "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzTlpGVWpqRkVrb0YyQUJvSzVtbkZBbTZDdTVfZjJpSnRYVjJYX3JhWm5qa0tXQmRlTDQ3VkpxeHZyODJMMmxNbzlEV29DdExrOHBheDRmYkNkU1UzS1RhanZ0R0dtalJndWRpM1JNNExzY1pjajUyVTY0bzc?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1512,7 +1077,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1527,8 +1092,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
-            "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzTlpGVWpqRkVrb0YyQUJvSzVtbkZBbTZDdTVfZjJpSnRYVjJYX3JhWm5qa0tXQmRlTDQ3VkpxeHZyODJMMmxNbzlEV29DdExrOHBheDRmYkNkU1UzS1RhanZ0R0dtalJndWRpM1JNNExzY1pjajUyVTY0bzc?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         },
         {
@@ -1536,7 +1101,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
+          "why_it_hits": "Inspired by King (2026 film)",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1551,8 +1116,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Odd, Possibly True Tale of a Photo That Changed Everything - Texas Monthly",
-            "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzTlpGVWpqRkVrb0YyQUJvSzVtbkZBbTZDdTVfZjJpSnRYVjJYX3JhWm5qa0tXQmRlTDQ3VkpxeHZyODJMMmxNbzlEV29DdExrOHBheDRmYkNkU1UzS1RhanZ0R0dtalJndWRpM1JNNExzY1pjajUyVTY0bzc?oc=5"
+            "King (2026 film)",
+            "https://en.wikipedia.org/wiki/King_(2026_film)"
           ]
         }
       ]
