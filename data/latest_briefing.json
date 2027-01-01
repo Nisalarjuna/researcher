@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T08:42:53.940669+00:00",
+  "generated_at": "2027-01-01T08:58:13.712707+00:00",
   "engine": "Offline Demo (Add free Gemini/Meta/Groq key in Settings for fresh AI ideas)",
   "research": {
-    "researched_at": "2026-12-31T08:42:53.937040+00:00",
+    "researched_at": "2027-01-01T08:58:13.709321+00:00",
     "sources_active": {
       "google_trends": true,
       "google_news": true,
@@ -20,8 +20,8 @@
         "platform": "Encyclopedia/Facts",
         "title": "Avengers: Doomsday",
         "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-        "metric": "314,008 views/day",
-        "score_num": 314008,
+        "metric": "274,387 views/day",
+        "score_num": 274387,
         "snippet": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is th"
       },
       {
@@ -29,179 +29,131 @@
         "platform": "Encyclopedia/Facts",
         "title": "King (2026 film)",
         "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-        "metric": "270,276 views/day",
-        "score_num": 270276,
+        "metric": "220,669 views/day",
+        "score_num": 220669,
         "snippet": "King is a 2026 Indian Hindi-language action thriller film co-written and directed by Siddharth Anand. Produced by Gauri Khan and Mamta Anand under Red Chillies Entertainment and Marflix Pictures, the film stars Shah Rukh"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "National Payments Corporation of India",
-        "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
-        "metric": "236,507 views/day",
-        "score_num": 236507,
-        "snippet": "National Payments Corporation of India (NPCI) is an Indian public sector company that operates retail payments and settlement systems in India. The organization is an initiative of the Reserve Bank of India (RBI) and the"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Werwulf",
         "url": "https://en.wikipedia.org/wiki/Werwulf",
-        "metric": "208,736 views/day",
-        "score_num": 208736,
+        "metric": "184,047 views/day",
+        "score_num": 184047,
         "snippet": "Werwulf is a 2026 period gothic horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón. It stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in early fourteenth-century England, the"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Diógenes (footballer, born 2001)",
-        "url": "https://en.wikipedia.org/wiki/Di%C3%B3genes_(footballer%2C_born_2001)",
-        "metric": "156,615 views/day",
-        "score_num": 156615,
-        "snippet": "Diógenes Vinicius da Silva, better known mononymously as Diógenes, was a Brazilian footballer who played as a goalkeeper."
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Harry Potter (TV series)",
-        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-        "metric": "155,740 views/day",
-        "score_num": 155740,
-        "snippet": "Harry Potter is a fantasy television series developed by Francesca Gardiner for HBO, based on the book series by J. K. Rowling. It is the second screen adaptation of the books, following the film series distributed by Wa"
-      },
-      {
-        "source": "Wikipedia Most-Read",
-        "platform": "Encyclopedia/Facts",
-        "title": "Irandu Vaanam",
-        "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
-        "metric": "146,739 views/day",
-        "score_num": 146739,
-        "snippet": "Irandu Vaanam is a 2026 Indian Tamil-language romantic fantasy drama film written and directed by Ram Kumar. Produced by Sathya Jyothi Films, the film stars Vishnu Vishal and Mamitha Baiju as a teacher and a radio jockey"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Deaths in 2026",
         "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-        "metric": "144,943 views/day",
-        "score_num": 144943,
+        "metric": "154,974 views/day",
+        "score_num": 154974,
         "snippet": "The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of citizenship at birth,"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "2027 PDC World Darts Championship",
-        "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
-        "metric": "137,087 views/day",
-        "score_num": 137087,
-        "snippet": "The 2027 PDC World Darts Championship is an ongoing professional darts tournament that is taking place from 11 December 2026 to 3 January 2027 at Alexandra Palace in London, England. The 34th World Darts Championship org"
+        "title": "Irandu Vaanam",
+        "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+        "metric": "147,504 views/day",
+        "score_num": 147504,
+        "snippet": "Irandu Vaanam is a 2026 Indian Tamil-language romantic fantasy drama film written and directed by Ram Kumar. Produced by Sathya Jyothi Films, the film stars Vishnu Vishal and Mamitha Baiju as a teacher and a radio jockey"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Harry Potter (TV series)",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+        "metric": "125,013 views/day",
+        "score_num": 125013,
+        "snippet": "Harry Potter is a fantasy television series developed by Francesca Gardiner for HBO, based on the book series by J. K. Rowling. It is the second screen adaptation of the books, following the film series distributed by Wa"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "Dune: Part Three",
         "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-        "metric": "135,431 views/day",
-        "score_num": 135431,
+        "metric": "115,905 views/day",
+        "score_num": 115905,
         "snippet": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (202"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Clint Eastwood",
-        "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
-        "metric": "114,666 views/day",
-        "score_num": 114666,
-        "snippet": "Clinton Eastwood Jr. was an American actor and filmmaker. He was known as one of Hollywood's most recognizable film stars through his distinct tough but quiet leading man roles in Westerns and crime dramas before establi"
+        "title": "Mary Bell",
+        "url": "https://en.wikipedia.org/wiki/Mary_Bell",
+        "metric": "98,033 views/day",
+        "score_num": 98033,
+        "snippet": "Mary Flora Bell was an English woman who, as a juvenile, killed two preschool-age boys in Scotswood, an inner suburb of Newcastle upon Tyne, in 1968. Bell committed her first killing when she was ten years old. In both i"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Alexandr Wang",
-        "url": "https://en.wikipedia.org/wiki/Alexandr_Wang",
-        "metric": "109,188 views/day",
-        "score_num": 109188,
-        "snippet": "Alexandr Wang is an American entrepreneur, technology executive, and artificial intelligence engineer. He has been the chief AI officer of Meta Platforms since 2025 and leads its Superintelligence Labs. He is a co-founde"
+        "title": "New Year's Eve",
+        "url": "https://en.wikipedia.org/wiki/New_Year's_Eve",
+        "metric": "92,074 views/day",
+        "score_num": 92074,
+        "snippet": "New Year's Eve in the Gregorian calendar refers to the evening—or commonly the entire day—of the last day of the year: 31 December. In many countries, New Year's Eve is celebrated with dancing, eating, drinking, and watc"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "National Payments Corporation of India",
+        "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+        "metric": "89,898 views/day",
+        "score_num": 89898,
+        "snippet": "National Payments Corporation of India (NPCI) is an Indian public sector company that operates retail payments and settlement systems in India. The organization is an initiative of the Reserve Bank of India (RBI) and the"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Peter Walker (actor)",
+        "url": "https://en.wikipedia.org/wiki/Peter_Walker_(actor)",
+        "metric": "88,159 views/day",
+        "score_num": 88159,
+        "snippet": "Peter Thomas Walker was an American film, stage and television actor. He appeared in over 30 films and television programs, and was best known for playing district attorney Leonardo Durgin in the American soap opera tele"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
         "title": "The Further Mis-Adventures of Cliff Booth",
         "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
-        "metric": "101,866 views/day",
-        "score_num": 101866,
+        "metric": "87,836 views/day",
+        "score_num": 87836,
         "snippet": "The Further Mis-Adventures of Cliff Booth is a 2026 American black comedy crime film directed by David Fincher and written by Quentin Tarantino. Produced by Peter Mavromates, Ceán Chaffin, and Brad Pitt, it is a standalo"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Fidel Castro",
-        "url": "https://en.wikipedia.org/wiki/Fidel_Castro",
-        "metric": "96,051 views/day",
-        "score_num": 96051,
-        "snippet": "Fidel Alejandro Castro Ruz was a Cuban revolutionary and politician who was the leader of Cuba from 1959 to 2008. He served as prime minister from 1959 to 1976, president from 1976 to 2008, and first secretary of the Com"
+        "title": "Clint Eastwood",
+        "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+        "metric": "87,156 views/day",
+        "score_num": 87156,
+        "snippet": "Clinton Eastwood Jr. was an American actor and filmmaker. He was known as one of Hollywood's most recognizable film stars through his distinct tough but quiet leading man roles in Westerns and crime dramas before establi"
       },
       {
         "source": "Wikipedia Most-Read",
         "platform": "Encyclopedia/Facts",
-        "title": "Aakasamlo Oka Tara",
-        "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
-        "metric": "90,792 views/day",
-        "score_num": 90792,
-        "snippet": "Aakasamlo Oka Tara is a 2026 Indian Telugu-language drama film directed by Pavan Sadineni, who wrote the film with Gunnam Gangaraju and Vasanth Jurru. It was produced by Sandeep Gunnam and Ramya Gunnam, under Lightbox Me"
+        "title": "Linford Christie",
+        "url": "https://en.wikipedia.org/wiki/Linford_Christie",
+        "metric": "84,460 views/day",
+        "score_num": 84460,
+        "snippet": "Linford Christie is a Jamaican-born British former sprinter and athletics coach. He is the only British man to have won gold medals in the 100 metres at all four major competitions open to British athletes: the Olympic G"
+      },
+      {
+        "source": "Wikipedia Most-Read",
+        "platform": "Encyclopedia/Facts",
+        "title": "Ansel Adams",
+        "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
+        "metric": "77,493 views/day",
+        "score_num": 77493,
+        "snippet": "Ansel Easton Adams was an American landscape photographer and environmentalist who was known for his black-and-white photographs of the American West. He helped found Group f/64, an association of photographers advocatin"
       },
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "blood donation",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "200+",
-        "snippet": "Breakout search trend (200+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "gael garcia bernal",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "200+",
-        "snippet": "Breakout search trend (200+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "invincible",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "the middle",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "austin butler",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "200+",
-        "snippet": "Breakout search trend (200+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "countdown",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "100+",
-        "snippet": "Breakout search trend (100+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "surgeon",
+        "title": "fundraiser",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "500+",
         "snippet": "Breakout search trend (500+)"
@@ -209,15 +161,7 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "lake tahoe snow storm",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "metric": "500+",
-        "snippet": "Breakout search trend (500+)"
-      },
-      {
-        "source": "Google Trends",
-        "platform": "Search",
-        "title": "bar",
+        "title": "waymo",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "200+",
         "snippet": "Breakout search trend (200+)"
@@ -225,100 +169,156 @@
       {
         "source": "Google Trends",
         "platform": "Search",
-        "title": "alix earle",
+        "title": "canelo",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "metric": "100+",
         "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "dui checkpoints",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "non emergency number",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "the walking dead",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "adam sandler",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "time count down",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "100+",
+        "snippet": "Breakout search trend (100+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "kron4",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "10000+",
+        "snippet": "Breakout search trend (10000+)"
+      },
+      {
+        "source": "Google Trends",
+        "platform": "Search",
+        "title": "new home",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "metric": "200+",
+        "snippet": "Breakout search trend (200+)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
-        "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-        "metric": "107 pts",
-        "score_num": 107,
+        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+        "url": "https://github.com/openai/codex/issues/71902",
+        "metric": "103 pts",
+        "score_num": 103,
+        "snippet": "HN discussion (19 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+        "url": "https://thelastshelf.org/",
+        "metric": "441 pts",
+        "score_num": 441,
+        "snippet": "HN discussion (80 comments)"
+      },
+      {
+        "source": "Hacker News",
+        "platform": "Tech/Web",
+        "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+        "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+        "metric": "119 pts",
+        "score_num": 119,
         "snippet": "HN discussion (25 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "The Global Impact of El Niño, as Shown in NASA Imagery",
-        "url": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
-        "metric": "28 pts",
-        "score_num": 28,
-        "snippet": "HN discussion (3 comments)"
+        "title": "River-1-Base: 2.66T-parameter open-weight model",
+        "url": "https://river.ai/river-1-base",
+        "metric": "833 pts",
+        "score_num": 833,
+        "snippet": "HN discussion (197 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Cryptographic Algorithm Transitions",
-        "url": "https://csrc.nist.gov/projects/crypto-transitions",
-        "metric": "551 pts",
-        "score_num": 551,
-        "snippet": "HN discussion (345 comments)"
+        "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+        "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+        "metric": "56 pts",
+        "score_num": 56,
+        "snippet": "HN discussion (22 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Ladybird is now available for Windows",
-        "url": "https://ladybird.org/posts/windows-alpha/",
-        "metric": "1120 pts",
-        "score_num": 1120,
-        "snippet": "HN discussion (516 comments)"
+        "title": "Squid reveal a different evolutionary route to complex nervous systems",
+        "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+        "metric": "89 pts",
+        "score_num": 89,
+        "snippet": "HN discussion (8 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Computer, Please",
-        "url": "https://computerplease.dev/",
-        "metric": "188 pts",
-        "score_num": 188,
-        "snippet": "HN discussion (55 comments)"
+        "title": "Bliss lies on the other side of boredom",
+        "url": "https://www.henrikkarlsson.xyz/p/boredom",
+        "metric": "108 pts",
+        "score_num": 108,
+        "snippet": "HN discussion (7 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "California Outlaws Free AI Tools That Won't Tag Your Pictures",
-        "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-        "metric": "38 pts",
-        "score_num": 38,
-        "snippet": "HN discussion (4 comments)"
+        "title": "Claude Sift Beacon Evidence",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "metric": "889 pts",
+        "score_num": 889,
+        "snippet": "HN discussion (608 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Shrooms.md – recreational drugs for your agent",
-        "url": "https://github.com/xraymemory/shrooms.md",
-        "metric": "540 pts",
-        "score_num": 540,
-        "snippet": "HN discussion (160 comments)"
+        "title": "Optimus Gen 3 plays soccer [video]",
+        "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+        "metric": "115 pts",
+        "score_num": 115,
+        "snippet": "HN discussion (91 comments)"
       },
       {
         "source": "Hacker News",
         "platform": "Tech/Web",
-        "title": "Down the USB-C rabbit hole",
-        "url": "https://chuck.is/usb-c/",
-        "metric": "417 pts",
-        "score_num": 417,
-        "snippet": "HN discussion (241 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Why I love Julia",
-        "url": "https://blog.ofdisorder.de/blogs/006.html",
-        "metric": "156 pts",
-        "score_num": 156,
-        "snippet": "HN discussion (60 comments)"
-      },
-      {
-        "source": "Hacker News",
-        "platform": "Tech/Web",
-        "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-        "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-        "metric": "117 pts",
-        "score_num": 117,
-        "snippet": "HN discussion (40 comments)"
+        "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+        "url": "https://news.ycombinator.com/item?id=51139671",
+        "metric": "542 pts",
+        "score_num": 542,
+        "snippet": "HN discussion (399 comments)"
       }
     ],
     "page_signals": {
@@ -350,58 +350,10 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Virtual Window | 雨に霞む古い街並み| Quiet Old Street | Japanese Cozy Rain Sounds |雨の景色ライブ壁紙(1 h) - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzckMtRE9qWGJBUHczbmdQa1RoTV9WZWU5b3UzVjh2Z1JBa0k1UWFtdEM2QnhyVHpwdmdlc21ud01SRWJZWmtvQ3VRM2ZjZHVCZnNISDlJc09SdFct?oc=5",
-          "metric": "Tue, 07 Apr 2026 07:00:00 GMT",
-          "snippet": "Virtual Window | 雨に霞む古い街並み| Quiet Old Street | Japanese Cozy Rain Sounds |雨の景色ライブ壁紙(1 h)&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Enchanted Autumn Cottage | Cozy Crackling Fireplace Ambience & Dark Cottagecore Fall Aesthetic 🕯️ - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CbERNQ3N2c3RPU2g5dXI2dWwzT2RPUW10M2J3WEZhT2NnWDZOcnRjdjRBbjZmTmRBRzJGSHY2XzVuY1FjYXp1TzQ3YVQ2THV1QUdMZUVLek1xaXFU?oc=5",
-          "metric": "Wed, 11 Nov 2026 08:00:00 GMT",
-          "snippet": "Enchanted Autumn Cottage | Cozy Crackling Fireplace Ambience & Dark Cottagecore Fall Aesthetic 🕯️&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "No view or cozy nook? An ambiance video can zhuzh up your reading time. - The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnh6ZFpGdS1UaFZtYk9WVW9aUmRYNUxYYndlWDV5MXJHNHBiUEFZbV81SmR3N3dManNVTng2V01CbzRFM0NkdUhWWVNDM0NvcWdiTXBfSVRiUVpvMTUzZXRtcnM2RG5vbUE2b05WMExuUGFjTHJHQy1rTFdYU3pZdklTODlyQ3hCYWVHTGtIWQ?oc=5",
-          "metric": "Sat, 10 Jan 2026 08:00:00 GMT",
-          "snippet": "No view or cozy nook? An ambiance video can zhuzh up your reading time.&nbsp;&nbsp;The Washington Post"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos - TechGraph",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUpuY0xTOTUxRWFQVEpLRE0td1VNakd0RFBmNkFVMVJkU0RTSnU2a2JINjdOQWVDdGJRRUhyNE9OaXg4Q2pneEIyU1dPaDJZZGt1YnZZN0F6bVVnZXVSRlZnR1JUa3VLWUhiaVE0WlVDY29MOG0zYW12cWxjeW1CNzVuaFVKZlliUXRGTjNJLUN5QQ?oc=5",
-          "metric": "Wed, 21 Oct 2026 07:00:00 GMT",
-          "snippet": "Create Cozy-Aesthetic Videos From Everyday Lifestyle Photos&nbsp;&nbsp;TechGraph"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "writing in a cozy old library during an autumn thunderstorm ✍🏼 ✨ (ambience + music) - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EN2RvcXEwazN3Sl9CTzFMZnFlbjZNNzZrdHZaeHZXNGoyckJqS0N0Y3Y5QTJOUk9oMGM2RlRWeXF3aTZGYzBVRjJiNFNwblEzUnFWWVVR?oc=5",
-          "metric": "Wed, 09 Oct 2024 14:00:05 GMT",
-          "snippet": "writing in a cozy old library during an autumn thunderstorm ✍🏼 ✨ (ambience + music)&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Rain On Window with Thunder Sounds - Rain in Forest at Night - 10 Hours - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1RXdvYTZZaUNxM0ZxN3VfMDY2TTVxZHQ3ZnRSZG4xNHFMdXhMTm85a2Y2Z2doQkhNelBRTGwxZ0t1Vk44UC1kX0o3cW95V2sxUzNiVHJR?oc=5",
-          "metric": "Tue, 21 Apr 2020 00:00:14 GMT",
-          "snippet": "Rain On Window with Thunder Sounds - Rain in Forest at Night - 10 Hours&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQmtpeFpBQXEyMWpVbWNjYW1EWl9aYXpHaW1lTG1PZVZWdUxnR3ZDUTN6RHF1WGwwOXpxZ1FBOXJ4UVRST3hIamZhMDJXZUozZnZZbVh3?oc=5",
-          "metric": "Sun, 23 Oct 2022 18:00:04 GMT",
-          "snippet": "Cozy Reading Nook Ambience - Rain on Window & Thunder Sounds | Warm Fireplace&nbsp;&nbsp;YouTube"
+          "title": "Listen to the rain on the forest path, relax, reduce anxiety, and sleep deeply - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jUDlFWm9CeHhfNGRmWFB3MTN0djZqcmV4STZuRml3SzJiMGJWb1RQbkl3ejIzNkdHVmxEUmRBdE1OVV8tbEJfcV81OXlybzd4ZmpqV2hB?oc=5",
+          "metric": "Sun, 20 Nov 2022 16:46:16 GMT",
+          "snippet": "Listen to the rain on the forest path, relax, reduce anxiety, and sleep deeply&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
@@ -414,26 +366,50 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Relaxing Foggy Forest (Virtual Drive) / Rain Storm and Thunder Sounds - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUcERjdERubkxtT1pKMXBHZUhrNkk4Ym83LTJSbUd5YXQ2VUpiQXM0MTZPUjczVkFIZTB4YURuYXJ1M1hEazFrYlc3RDJXR0xGNXVUQ3VB?oc=5",
-          "metric": "Sun, 12 May 2019 18:35:39 GMT",
-          "snippet": "Relaxing Foggy Forest (Virtual Drive) / Rain Storm and Thunder Sounds&nbsp;&nbsp;YouTube"
+          "title": "Cozy ARC Raiders Fireplace Full HD – Relaxing Crackling Fireball Burner Sounds | ARC Raiders - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCY1UzZVV3MVMtRWp2dGZ3U1lHLVFudC0tX3dVQlJudHhGWkhCZzI2aVQ0OTEzd1ptbkZrY2lUb0RDdTRDbkJWeGlLZzlhYkFtYmJ6aXVR?oc=5",
+          "metric": "Wed, 30 Dec 2026 17:36:18 GMT",
+          "snippet": "Cozy ARC Raiders Fireplace Full HD – Relaxing Crackling Fireball Burner Sounds | ARC Raiders&nbsp;&nbsp;YouTube"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "4K Campfire by the River - Relaxing Fireplace & Nature Sounds - Robin Birdsong - UHD Video - 2160p - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03aW5BbUNHUmhfYnJUZkRmZUwtTTNYekZUZGkxUmJxbjEtcnFpaG0zX1Mxd25yeEEwTUdxanVYMWZTQThZcDRkNnlrOHloNWttSldkZXR3?oc=5",
-          "metric": "Thu, 15 Oct 2015 13:10:27 GMT",
-          "snippet": "4K Campfire by the River - Relaxing Fireplace & Nature Sounds - Robin Birdsong - UHD Video - 2160p&nbsp;&nbsp;YouTube"
+          "title": "Virtual Window | 雨に霞む古い街並み| Quiet Old Street | Japanese Cozy Rain Sounds |雨の景色ライブ壁紙(1 h) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzckMtRE9qWGJBUHczbmdQa1RoTV9WZWU5b3UzVjh2Z1JBa0k1UWFtdEM2QnhyVHpwdmdlc21ud01SRWJZWmtvQ3VRM2ZjZHVCZnNISDlJc09SdFct?oc=5",
+          "metric": "Tue, 07 Apr 2026 07:00:00 GMT",
+          "snippet": "Virtual Window | 雨に霞む古い街並み| Quiet Old Street | Japanese Cozy Rain Sounds |雨の景色ライブ壁紙(1 h)&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "No view or cozy nook? An ambiance video can zhuzh up your reading time. - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnh6ZFpGdS1UaFZtYk9WVW9aUmRYNUxYYndlWDV5MXJHNHBiUEFZbV81SmR3N3dManNVTng2V01CbzRFM0NkdUhWWVNDM0NvcWdiTXBfSVRiUVpvMTUzZXRtcnM2RG5vbUE2b05WMExuUGFjTHJHQy1rTFdYU3pZdklTODlyQ3hCYWVHTGtIWQ?oc=5",
+          "metric": "Sat, 10 Jan 2026 08:00:00 GMT",
+          "snippet": "No view or cozy nook? An ambiance video can zhuzh up your reading time.&nbsp;&nbsp;The Washington Post"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "50 Fall iPhone Wallpapers That'll Instantly Make You Feel Cozy - Popsugar",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSNzhzbmdoaTlzSlc2M2JvTGxrSHlyWktjcTk2MUpJeWFUUG1xam5VbmZ6RENKbkRkbW4wU20wVXl1TmhOWUp4aV9CR2pyS1QtdVl6aXFaSl9qLTd3TnhuanVRZC1VdFNKVGJXT0d5dmR0UEk?oc=5",
+          "metric": "Wed, 19 Oct 2022 07:00:00 GMT",
+          "snippet": "50 Fall iPhone Wallpapers That'll Instantly Make You Feel Cozy&nbsp;&nbsp;Popsugar"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "20 Ambient Videos That Will Transform Your Living Room Into A Relaxing Getaway - Thought Catalog",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUGx0OVZQaURJMXRFQ2hiVHBLTFhOU3k1R0hWb2tFMndKLWl4UEJBX0Y3Nl9FVENaRDY4SElfa2tTbl92M3dOOEtfTzBFN0QyQmxTemVRVlJjRWpSNHhucUVRdVpNSUt5SDB0M25jZzROSHVleWFVM0JMdXNrcElUY3JXYW4yTVN6QkRESkdFN0NwbVd6MldPV2hIRlVFLTlDNkJxNVMtRU9EX1NZbkhTbnRSYnNscEtUa1RmUGNlMHM5ZU00amFhVjc5Vzc?oc=5",
+          "metric": "Thu, 24 Apr 2025 07:00:00 GMT",
+          "snippet": "20 Ambient Videos That Will Transform Your Living Room Into A Relaxing Getaway&nbsp;&nbsp;Thought Catalog"
         },
         {
           "source": "Reddit (Search) r/EarthPorn",
           "platform": "Reddit",
-          "title": "Churún Merú, Canaima National Park, Venezuela [OC] [3000x2000] - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZjNaVHl2cEdSekdleWVFc01zT0diLW94TUJmRF9EREQ1OWFfdVdJWXpMblE3MFR4SXg1RVBSLXpJWHBsTVI2X3pLcnJPLUpzWUZzRVZ3UkNxS3RrVlhadnBYOXhDNmJSajA3Mi1MUG5iTWRVa09lVU9uNUItMDNSRFFDYmlmVXhqRVZ5WEFQbzQ0U3hDT0F4NHFMSGpVb2FDRWFmQkpvWVFMT0NUR3c?oc=5",
-          "metric": "Mon, 28 Dec 2026 17:15:02 GMT",
-          "snippet": "Churún Merú, Canaima National Park, Venezuela [OC] [3000x2000]&nbsp;&nbsp;Reddit"
+          "title": "Winter Light on the Stillaguamish - WA [2080x2457] [OC] - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGswdUJieTZ2SVJHYVhrbUI2V0RoUU8wZFotcXVQSEhCbkNOek94UzFyWjBTZGFhdWdscUlPZ0JoYjQ5bTB6bEQyUVBXUUF0N0QyVEdmU2cwOVNGbTQ3REpFd2phVDVidC1talBaVHhSMWlXNWZXTy0tUzlDemtCRGE0ZzlhdkJnZ1hyaWhBVEJCTDZPWVhuZXVUWjZwam54NUlSLQ?oc=5",
+          "metric": "Thu, 31 Dec 2026 18:10:23 GMT",
+          "snippet": "Winter Light on the Stillaguamish - WA [2080x2457] [OC]&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/EarthPorn",
@@ -466,9 +442,49 @@
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHckxJeWtNb1pyMmRiZXMzazczMlljODV1X0ZmbVExbkF0ODA0LVFKcG9xc1ROVmdyWGRyaVBobF9jUFpRanAxa1l4QQ?oc=5",
           "metric": "Fri, 29 Nov 2013 03:05:02 GMT",
           "snippet": "EarthPorn: Amazing images of light and landscape&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Cozy Rain - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9LWVNvSDBlcFBQcEpOTGEwMExxS0l0QXFvWXFraXlLU2w2dXdkNVlXRDdKMFY5NHBQM1FVekx0ZXpZV21lcS0yaTh3?oc=5",
+          "metric": "Fri, 03 Jul 2020 01:27:48 GMT",
+          "snippet": "Cozy Rain&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "writing in a cozy old library during an autumn thunderstorm ✍🏼 ✨ (ambience + music) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EN2RvcXEwazN3Sl9CTzFMZnFlbjZNNzZrdHZaeHZXNGoyckJqS0N0Y3Y5QTJOUk9oMGM2RlRWeXF3aTZGYzBVRjJiNFNwblEzUnFWWVVR?oc=5",
+          "metric": "Wed, 09 Oct 2024 14:00:05 GMT",
+          "snippet": "writing in a cozy old library during an autumn thunderstorm ✍🏼 ✨ (ambience + music)&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Stormy Rain & Thunder from Inside Car | Help Study, Meditation, PTSD, Insomnia & Tinnitus - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94cHhrN2d2c09FemtyUDVYR2tfQ2FDcnluamt2dmVjYUpLR3FPS0VZR0dJVnV6UjJna1BOYWJRRlpXYWo1S0YtT2ZueWpZbFJJV3h5N3BB?oc=5",
+          "metric": "Sat, 24 Jul 2021 15:09:16 GMT",
+          "snippet": "Stormy Rain & Thunder from Inside Car | Help Study, Meditation, PTSD, Insomnia & Tinnitus&nbsp;&nbsp;YouTube"
         }
       ],
       "cozy-cooking-demo": [
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The New York Times. . Chilly weather? We have options. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5",
+          "metric": "Fri, 13 Nov 2026 08:00:00 GMT",
+          "snippet": "The New York Times. . Chilly weather? We have options.&nbsp;&nbsp;Facebook"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken - BuzzFeed",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHY4VEZFaDJac2FpMnhLTUN4OVBhN0ZaNXdad3lWT0lIQjFQVkRTbkhXRllnemp5Q1pOTHA0TWVaYVpBeFBYenVRUHBXZ2pCdnFPZ09RNFFzMjRzc3ZfRzBaVVVwLXVGcmY5VDBrWnNOZGpybkYwTFNNUWd6dUpNcGt6TTZMN0U?oc=5",
+          "metric": "Thu, 22 Oct 2026 07:00:00 GMT",
+          "snippet": "10 Easy Meals You Can Make With A Bag Of Trader Joe’s Mandarin Orange Chicken&nbsp;&nbsp;BuzzFeed"
+        },
         {
           "source": "Google News",
           "platform": "Web/News",
@@ -486,20 +502,12 @@
           "snippet": "Only the Best For Grandma! 35 Thoughtful Gifts She’ll Love&nbsp;&nbsp;TODAY.com"
         },
         {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food - Woman's World",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzF4cl9xNlczeXlxU1hiMU9oeUJqTTdOWXdBenhwcktzWkpBdXVfOHpnQ09jRG1XdmF6WjFSZzRfbnpaQTg4SEVDYTlQenMxUXM1ZGJXTzdtZUJHaHNqN1BKODBzWWNldEhzd3VENHZKRjAtSkRKSDJPa2NNRlhTRkpfeF8taGRYMlhJUDBOZER0ajhFTHdJbFl1Q2Znc2s3Ql9oWHpSRQ?oc=5",
-          "metric": "Wed, 21 Jan 2026 08:00:00 GMT",
-          "snippet": "These 'Grandma-Core' Restaurants Serve Nonna's Best Comfort Food&nbsp;&nbsp;Woman's World"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "20 Cozy Northern Italian Recipes To Make During the Winter Olympics - BuzzFeed",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMnliZ0tCcV9RWlM0U1h1eUFjN2tPZnZKRExWcHZST0UzT242aXVjUmFqdm9jMVc3d09JazFHamh2Rlo1RzVZQklaTnlhLXNCdG5FRE5ROUE4VmJ4VnFXM3AyYXJjbk5GalZ6Vzl2U2hwd3VzblFNaVQtU3NqTGFlUGdNVTR0UQ?oc=5",
-          "metric": "Thu, 12 Feb 2026 08:00:00 GMT",
-          "snippet": "20 Cozy Northern Italian Recipes To Make During the Winter Olympics&nbsp;&nbsp;BuzzFeed"
+          "source": "Reddit (Search) r/FoodPorn",
+          "platform": "Reddit",
+          "title": "r/FoodPorn - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE14VmNyX09icFBzdUp5dmFXRHMzMkZYY0tiMElNZDVmYlZNQmg4Y1R3VmNFeVpzY21TMm95X3RJWGRJZ0JkQUF4TG5n?oc=5",
+          "metric": "Fri, 29 Nov 2013 03:04:46 GMT",
+          "snippet": "r/FoodPorn&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/FoodPorn",
@@ -508,6 +516,14 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcEhFdGdMU1Nhak1kaE9kVVFqdlZmZWROZ3V3SHdMamlfMUtocklQUk1yRHo4blZpREg5TGIyRlBpd053WFh5UWZwUGVLLWJ1M0x1VXlIX20yd1NXTll3M2RtTFVWMGNobVQwLVRVM3BmLWh1Wl90TTNDR0Nfb3JmYXYxVWs3R3BfZ2hJTEx3?oc=5",
           "metric": "Tue, 29 Dec 2026 14:27:39 GMT",
           "snippet": "Dutch (krenten) oliebollen [Homemade]&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/FoodPorn",
+          "platform": "Reddit",
+          "title": "Christmas Eve Dinner Loco Moco - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV0xKSGhUN0ZpVnJSajNjc1VQbUFiRkxlaURnTXNVRk9FcWoxaWwwMHJseC1rVkxwZnMwRUNYZ1lNN3RqakFMVmZEdGxPZ19HaVBPZ0pISTl6MjhTbTFkWmQyZURuOXlWZWwwVWd0VktKUUp3ZnUxbTByYmphaDZCTGFNQmwyNmNtOFE?oc=5",
+          "metric": "Fri, 25 Dec 2026 02:02:37 GMT",
+          "snippet": "Christmas Eve Dinner Loco Moco&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/FoodPorn",
@@ -526,20 +542,44 @@
           "snippet": "Seafood platter. Rock lobster and scallops with garlic butter. Oysters caviar and oyster sanbaizu. Tiger prawns with seafood cocktail sauce. Hot smoked lemon pepper salmon and octopus. Paired with a bottle of Langmeils R"
         },
         {
-          "source": "Reddit (Search) r/FoodPorn",
+          "source": "Reddit (Search) r/Cozy",
           "platform": "Reddit",
-          "title": "[Homemade] Slow braised Chuck roast, topped with red wine reduction sauce, gremolata, & creamy white-cheddar & black pepper polenta - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHNpdEJadTFxZXdtSFEwWldEWG8tTEN2Q0laMzJ5YUVST0VUNlIyeDlpSkpTNS1xaHVPNHUxVGptalB2U1M5dXdoQXp5NHRNaG9HS0UzZGFhb3lNbjlQNXZQcmhLcTdoNnA5c2dkZmg1bmp1TW9iX000cUxpcXI5YnhEWDV0U0lTWmVEWnEtdmJIMVFHTGJuX1JOZmhYbi1mZFNj?oc=5",
-          "metric": "Wed, 09 Oct 2024 07:00:00 GMT",
-          "snippet": "[Homemade] Slow braised Chuck roast, topped with red wine reduction sauce, gremolata, & creamy white-cheddar & black pepper polenta&nbsp;&nbsp;Reddit"
+          "title": "Is there any youtube channels which have cozy snowing scenery that isn't AI? I always like to have some on my tv so I would like to find one. Something like this but not AI. Thanks in advance - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObFNiWWpwd2ltXzc3Tm14VmpRQTY1Y0xSZWhtVlFVNWZWUDJHSTRGcmhmSDdidllXRkdXM05IUFFpdHhaeTJLWE5faWJYd1oxOG5NWE9ra3A1bUpNcXphWXdoQXVrdHNGRm1TVTJpRTVuVUtQaVp2eUFiMUplNFAzOUEyTzRsWGhUMmxsSWhEalZaa2ktV01oag?oc=5",
+          "metric": "Fri, 24 Jan 2025 08:00:00 GMT",
+          "snippet": "Is there any youtube channels which have cozy snowing scenery that isn't AI? I always like to have some on my tv so I would like to find one. Something like this but not AI. Thanks in advance&nbsp;&nbsp;Reddit"
         },
         {
-          "source": "Reddit (Search) r/FoodPorn",
+          "source": "Reddit (Search) r/Cozy",
           "platform": "Reddit",
-          "title": "Kyushu Jangara Ramen in Harajuku, Tokyo. [392x589] [OC] - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTExVYTZXcUlyMzVHU05ZVHhVeTRENG5LcGJjaTNmZkxRaU5xeGRrWlZ3aWFWU0I2TmtfNGU1MS1ERFREakFvRm9MSTlDT0JKYzQ5LXY3SzFRN1lLdHdYSzZhSHJIT3VTY2pweENZb1RjU203cjJKU3M1bjV4WGtRMGl0RkdqR0kzNXk4RTk0Rzl0NGEtTTBkY0hJcTRMV3hfVUE?oc=5",
-          "metric": "Sun, 20 Jan 2013 08:00:00 GMT",
-          "snippet": "Kyushu Jangara Ramen in Harajuku, Tokyo. [392x589] [OC]&nbsp;&nbsp;Reddit"
+          "title": "Name the top 3 things you have done to make your home extra cozy - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWlBsMHhMc1ItRE03V0pDNnJodUc3eGYwWUo4Qmp0M0k4WHBpTDNZTDlvQnl4T2pGTnJhc2ZQQ2thUm4xTWkyMTNuR0xfb200cXVWTHlrME5IZ3ZwOE9JdWVNd3hOaWM4d2RtTnpyLS1tMmN4dVFOU1ZyQ0F0TDlUd25iMUt2Tk1EZEpCRDR2NVVDU2NzUkhvVC1XSnc?oc=5",
+          "metric": "Fri, 22 Aug 2025 07:00:00 GMT",
+          "snippet": "Name the top 3 things you have done to make your home extra cozy&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
+          "title": "How do i make my room more Cozy - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMGpJVVNKZVY1NEpUTjRHQlBPcWdWX2lKbllna0FidFRnNWt0WVItQlJVZmM4OElqMFRDNDlaUDdzcDdibmp1Y3BKUW5vcms3al9MY3pfcUt5Y1FJNVZ1WmY0UmhHRTNnSnNYdnBJLUVRTFhXMGl4eUdna1JsZ3hVa0Zldzk2dw?oc=5",
+          "metric": "Mon, 17 Nov 2025 08:00:00 GMT",
+          "snippet": "How do i make my room more Cozy&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
+          "title": "Has anyone found any cozy, affordable cardigans on Amazon? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcU5vdkhVNE9zUVJ2b2dWTU1laHdLSXBLT3hLd1lOa1hwSkNiTzRQbE5ZNlVVN3JqY2NSbmQxY3dQdW1DcUxLRHNpTk5FelFzeUxvYzdmajVPeW5LUnY1RDBlamFULWJ2Rlc2UE5rOFhVRlZOaUlWQnBYSFljLTZNbkNsZjlUMldpY2Roc1FHQWRaa3VLTE8zNDVlSE45Zw?oc=5",
+          "metric": "Sat, 22 Feb 2025 08:00:00 GMT",
+          "snippet": "Has anyone found any cozy, affordable cardigans on Amazon?&nbsp;&nbsp;Reddit"
+        },
+        {
+          "source": "Reddit (Search) r/Cozy",
+          "platform": "Reddit",
+          "title": "cozy ikea recommendations? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53NXlGZXF2V0tKUGktT0dXZ2IyRFd4R2FKSVpkUWlzaHJpd2EwWXpxbUU5VG9vb1diVzhDNDVhWS02TEp4QkhJTHRMMGRiSlZkQWhmck9ET0xxMy1KR2xhWnN1MmtVUmtRQkFfQmhhZXNsVVNuSUZfYTFSMU5RQQ?oc=5",
+          "metric": "Fri, 29 Aug 2025 07:00:00 GMT",
+          "snippet": "cozy ikea recommendations?&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Google News",
@@ -572,72 +612,40 @@
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qSlo4YVkxd3hnUFY2MXN0bHM2TG52RENmMk4zeHVVellCdFM2SklBa2hCMDNOVWZucmw3M2hWUVRpUnhkV1RpZUlTM2gxc1ZkcHc?oc=5",
           "metric": "Mon, 28 Dec 2026 23:35:27 GMT",
           "snippet": "holiday haul love u ♥️🎄&nbsp;&nbsp;Instagram"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Layers and layers of otherworldly whimsy in this magical crepe cake by @endybakes!🩵#Coraline - TikTok",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RQmlzNWIwV3NreWdGei1UaXhmbDBwS3pZS0JqUVdpNEk5dlh4RUpCV1RyLXIxaUxRV25OQVRQZ3Z2SzlLVEtSSEtPRnVMa0JqbG1QY2dFUEotZ0ZrT0Y2TGV5ZUFvRnZ3a1VhYldOcw?oc=5",
-          "metric": "Wed, 30 Dec 2026 17:00:00 GMT",
-          "snippet": "Layers and layers of otherworldly whimsy in this magical crepe cake by @endybakes!🩵#Coraline&nbsp;&nbsp;TikTok"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Kristin's Friends Cooking - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JYVkyck5oaWx6LU5PSkZkazZFQk03TkRCaFJ3NVJrdHFzYW1oX3QwWWtiazd4N1NjRHpYemdyc1pkMVd4MmJ3MlVZTmszWTh5TXNUZk9tNA?oc=5",
-          "metric": "Tue, 25 Apr 2023 01:49:01 GMT",
-          "snippet": "Kristin's Friends Cooking&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Reddit (Search) r/Cozy",
-          "platform": "Reddit",
-          "title": "Is there any youtube channels which have cozy snowing scenery that isn't AI? I always like to have some on my tv so I would like to find one. Something like this but not AI. Thanks in advance - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObFNiWWpwd2ltXzc3Tm14VmpRQTY1Y0xSZWhtVlFVNWZWUDJHSTRGcmhmSDdidllXRkdXM05IUFFpdHhaeTJLWE5faWJYd1oxOG5NWE9ra3A1bUpNcXphWXdoQXVrdHNGRm1TVTJpRTVuVUtQaVp2eUFiMUplNFAzOUEyTzRsWGhUMmxsSWhEalZaa2ktV01oag?oc=5",
-          "metric": "Fri, 24 Jan 2025 08:00:00 GMT",
-          "snippet": "Is there any youtube channels which have cozy snowing scenery that isn't AI? I always like to have some on my tv so I would like to find one. Something like this but not AI. Thanks in advance&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/Cozy",
-          "platform": "Reddit",
-          "title": "Name the top 3 things you have done to make your home extra cozy - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWlBsMHhMc1ItRE03V0pDNnJodUc3eGYwWUo4Qmp0M0k4WHBpTDNZTDlvQnl4T2pGTnJhc2ZQQ2thUm4xTWkyMTNuR0xfb200cXVWTHlrME5IZ3ZwOE9JdWVNd3hOaWM4d2RtTnpyLS1tMmN4dVFOU1ZyQ0F0TDlUd25iMUt2Tk1EZEpCRDR2NVVDU2NzUkhvVC1XSnc?oc=5",
-          "metric": "Fri, 22 Aug 2025 07:00:00 GMT",
-          "snippet": "Name the top 3 things you have done to make your home extra cozy&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Reddit (Search) r/Cozy",
-          "platform": "Reddit",
-          "title": "How do i make my room more Cozy - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMGpJVVNKZVY1NEpUTjRHQlBPcWdWX2lKbllna0FidFRnNWt0WVItQlJVZmM4OElqMFRDNDlaUDdzcDdibmp1Y3BKUW5vcms3al9MY3pfcUt5Y1FJNVZ1WmY0UmhHRTNnSnNYdnBJLUVRTFhXMGl4eUdna1JsZ3hVa0Zldzk2dw?oc=5",
-          "metric": "Mon, 17 Nov 2025 08:00:00 GMT",
-          "snippet": "How do i make my room more Cozy&nbsp;&nbsp;Reddit"
         }
       ],
       "history-stories-demo": [
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "The Deadliest Radiation Problem We're Not Solving - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HcWZqbVl4V3EzUVZRd0U1N3BrSzdVajU1eFJTY3hyeFNZRm5BY0lsMlh6VGJXbW9PU19RN1ZTYk5IVFlrV1JCRmtibF92bm9HLW81Y0dB?oc=5",
-          "metric": "Thu, 31 Dec 2026 02:23:14 GMT",
-          "snippet": "The Deadliest Radiation Problem We're Not Solving&nbsp;&nbsp;YouTube"
+          "title": "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5",
+          "metric": "Wed, 22 Jul 2026 07:00:00 GMT",
+          "snippet": "The Bizarre True Story Behind 'A Toxic Love Story'&nbsp;&nbsp;Time Magazine"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "Random Weird History Facts to Tell Your Friends [NO AI] - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53MmZOckRTMFdhNV8yUy1RR3JGbXpQbmR5c3huZWxVR0pKaDQ5SnIwMWZQU29yMjVDNk1iY2hQRlpQOWtYWEtQTFgtQ2JyQjFjUVg4T1VR?oc=5",
-          "metric": "Wed, 16 Sep 2026 19:22:45 GMT",
-          "snippet": "Random Weird History Facts to Tell Your Friends [NO AI]&nbsp;&nbsp;YouTube"
+          "title": "What’s the True Story That Inspired Monster: The Lizzie Borden Story? - Netflix",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaFNPQlBUcEdmUGNmbXJyUjhXVktkLVcyaVZFSlk2dlpITldGN2d6MlZvWHI1WUFCa25VRnRjVm9kNVJjdXR4QWF6Q2pPWkhJZWo0MGg5Y01DdUQ2MEo0UnlfYWN2cVlaeW1pZDlxWEd3S09hN09NQkNOeWpjVk40UUQtRHJjRDgy?oc=5",
+          "metric": "Thu, 17 Sep 2026 07:00:00 GMT",
+          "snippet": "What’s the True Story That Inspired Monster: The Lizzie Borden Story?&nbsp;&nbsp;Netflix"
         },
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "A History of Chuck E. Cheese: Last Squeak Tonight with John Oliver (Web Exclusive) - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ubjZkaGtlR21DSnJlLXczbFJYZU04RkNnUXg2bFNIZTlTVHdxRXVrQ2t4VncxNm5TaTZ3SXkyQUpXZXlrWWFEcEhsNUtqRWlVS0pHWkxn?oc=5",
-          "metric": "Mon, 05 Feb 2024 04:00:01 GMT",
-          "snippet": "A History of Chuck E. Cheese: Last Squeak Tonight with John Oliver (Web Exclusive)&nbsp;&nbsp;YouTube"
+          "title": "The Bizarre True Story Behind Netflix’s ‘The Trials Of Karen Read’—Where Is She Now? - Forbes",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc19VVlN3ZW1ORi1PWjFfYkZGWEtIcGctU2tfdjVabVhJVjNlUmx1Z1dnT0ZLN1RoUmtDREdjWVFwYWVlV0UxR29ULUxWOFZMTmctWlIxeENveXhKZXI2ME5SU0puTnB2QXNjQXpnU28xVVdVU3VqUDl2WFNmNG5VNGN3TjBlY1c1R0xkMkt6X1liM1hvLS1NSzJGQWNCbXJ4NEN4bGxPVy1vWml5TFoxSHpzbURtcWo1SEV6WXo1NDI3eU1Dc1ZnMUx0SXZWOGZt?oc=5",
+          "metric": "Wed, 25 Nov 2026 08:00:00 GMT",
+          "snippet": "The Bizarre True Story Behind Netflix’s ‘The Trials Of Karen Read’—Where Is She Now?&nbsp;&nbsp;Forbes"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "The Bizarre True Story of the Beach Boys’ Connection to Charles Manson - Mental Floss",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDJmR3NraHNoZWdoVXE1QXJfTm83SDM2T1U3azJMNzM3M0lpZGNPem54c3NJdG5TVHJQV3JLaFZfLWdkak95ZWJGenFhOThqREFhLTlTUzdTeXNmZlcyQTU0XzhENFJLUGdKYTVHNmJQbEI0N1RkV0o0eEdiT3QwYXVJaDNoT00?oc=5",
+          "metric": "Thu, 13 Aug 2026 07:00:00 GMT",
+          "snippet": "The Bizarre True Story of the Beach Boys’ Connection to Charles Manson&nbsp;&nbsp;Mental Floss"
         },
         {
           "source": "Reddit (Search) r/history",
@@ -666,74 +674,18 @@
         {
           "source": "Reddit (Search) r/history",
           "platform": "Reddit",
-          "title": "Why is Hitler often depicted as the most evil dictator of all time? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzZzTnUzWmd0YlRfZkpTS0lzWmFndHRnNWxnd2tSN1E5UDVReEFBdXZnZDhKMTFTVkZKN0hkM1hWZG9oeTNiQUExUXdKOGpIMFVfWkZzYlZKNm1WcjRCcUotUXFwdFBkZktTT1d1RExiWHFoUE44R2phZkZ0MHJ0bnhnbFhlaGRON0M2VExzc1B3UVYtU1Z1MHBvYw?oc=5",
-          "metric": "Fri, 09 Sep 2016 07:00:00 GMT",
-          "snippet": "Why is Hitler often depicted as the most evil dictator of all time?&nbsp;&nbsp;Reddit"
+          "title": "What is the Holy Roman Empire? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaHR3b1Nwb0ZKN1VvQjJvQTNfaVc5OE1ZdTJ1VGRTSWMzOXRpaG5vemVZRF84YklHODNkbnNLSTY5dXUzTEtYUnhWa3NGWjZMQTlySXpCYkc3eU9ORzRRZk9mSF9QOHZORGN0SFhuei14Nlk4SllqSWJCRnJza1kyamZRSS1uZw?oc=5",
+          "metric": "Mon, 11 Mar 2019 07:00:00 GMT",
+          "snippet": "What is the Holy Roman Empire?&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Reddit (Search) r/history",
           "platform": "Reddit",
-          "title": "What are some of the great speeches in history that I can listen to or read? - Reddit",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYzU0UE9zdk5ZUGN4eFJDYjNmeDlmeF9nbUFvSUExNFVuZVZHXzF4NHhmVFZ2dElVUGlkZDR6Tnp0YU9WOTFjWU1idEM4OVJES003ZFRlT0k1aVNzMXhlRnpuMFhvQVZwLUZZX3h2S3pMU2x0T0hHbXhMR3B3Q2tpaDFGYklZcUpWODM5UDRRZnpYZEVHTHh2T0xNRWI?oc=5",
-          "metric": "Sat, 04 Feb 2017 08:00:00 GMT",
-          "snippet": "What are some of the great speeches in history that I can listen to or read?&nbsp;&nbsp;Reddit"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5",
-          "metric": "Wed, 22 Jul 2026 07:00:00 GMT",
-          "snippet": "The Bizarre True Story Behind 'A Toxic Love Story'&nbsp;&nbsp;Time Magazine"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "What’s the True Story That Inspired Monster: The Lizzie Borden Story? - Netflix",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaFNPQlBUcEdmUGNmbXJyUjhXVktkLVcyaVZFSlk2dlpITldGN2d6MlZvWHI1WUFCa25VRnRjVm9kNVJjdXR4QWF6Q2pPWkhJZWo0MGg5Y01DdUQ2MEo0UnlfYWN2cVlaeW1pZDlxWEd3S09hN09NQkNOeWpjVk40UUQtRHJjRDgy?oc=5",
-          "metric": "Thu, 17 Sep 2026 07:00:00 GMT",
-          "snippet": "What’s the True Story That Inspired Monster: The Lizzie Borden Story?&nbsp;&nbsp;Netflix"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "77 Historical Facts And Stories That Sound Too Strange To Be Real - Bored Panda",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lV2NYZVc2QjU5eDVFSHJCdjRLMDNGUzR4ckhvOXpETERpdWxESTY5SVN3djBuelktZWRjNzhIbDJaUWVmWFZzbFl5Z3FKNENvSC1HZ1dqMV96R2pqVWJHMU9TYTBwZw?oc=5",
-          "metric": "Sat, 06 Jun 2026 07:00:00 GMT",
-          "snippet": "77 Historical Facts And Stories That Sound Too Strange To Be Real&nbsp;&nbsp;Bored Panda"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Meet the Louisville man turning bizarre history into a popular podcast for kids - The Courier-Journal",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbFp1WjdiVDZTMEJzVGwtY3E4Rkd2T2dLZkVYeUNPWHBneVY0NE9BX1RzZEg2am1zWVhVOXhMQkJXVldOTUZmV3RaXzlmTFFBWjhGZndHSkJNRmQ0NE9BbWRyRjRXaEs4UkxXMWxkRWxDaXNqM1JUdjBVSGhmUTF6OEV5amc4cHlBZFpmN2NLS2MyLVBGWFd3ZjhlV1FtRTRwZy1uMk80RlBmWGxBN2hCcWhvTlpsT3lkdmMzMkdHdUpsYUl0MDJUbVdrbDFIbVJaX25vZlBxNmJMcFdXaUVpUWRXaw?oc=5",
-          "metric": "Mon, 05 Oct 2026 07:00:00 GMT",
-          "snippet": "Meet the Louisville man turning bizarre history into a popular podcast for kids&nbsp;&nbsp;The Courier-Journal"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Complete History of Ancient Greece, Summarized - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91U1QyOHBMR3ZWa295bWZmMldIaHl1bkdwN3RoZWRISFFhejJURXpvZ1ZRMkJnSnFJSlFwZDVXUkE4TnRKb0dndFpCa0lqN0tUMUtqUFln?oc=5",
-          "metric": "Fri, 24 Oct 2025 15:01:14 GMT",
-          "snippet": "The Complete History of Ancient Greece, Summarized&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "The Deeper We Dig Into History, the Less It Makes Sense - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iZ184UjEzcVVuZzF6Y1FZMkZVZGxka0xwVnFGVTlzbWZobFItNHdRMXp0aEUtSEdsUl9oRzZ2ck15UXlfa3dlQ1REb0ZYMS0zZ2oxQmxR?oc=5",
-          "metric": "Wed, 30 Dec 2026 22:29:18 GMT",
-          "snippet": "The Deeper We Dig Into History, the Less It Makes Sense&nbsp;&nbsp;YouTube"
-        },
-        {
-          "source": "Google News",
-          "platform": "Web/News",
-          "title": "Minor doesn’t mean boring! Read more about these little-known gods on the blog. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTHFKWW5fckN0bC1nbS1hVUhMbXZYaXFjYTlZajBvTU9MTU5MSGc5OWpMVGhvUGdFbUxnLUN0QUtEczBUajVhd1V0bXRhMnhBNm9BakNZaGF3Q1FFS1lldmYxTV9Hci1pV1MyNWppcGR4UEoyaUtfOXVSWTUtTE1QVW5EaEhtQVdQTGlpdkVma2FyYkUyZWhPa3JKTUhQWmJxbmNEYTZKVFJadm5CWXF1UFRjSUNQdVRTLVBJQ042N2J3UHJXWFNoWjJVU2lza2YxUnNN?oc=5",
-          "metric": "Fri, 07 Apr 2023 07:00:00 GMT",
-          "snippet": "Minor doesn’t mean boring! Read more about these little-known gods on the blog.&nbsp;&nbsp;Facebook"
+          "title": "Why is Hitler often depicted as the most evil dictator of all time? - Reddit",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzZzTnUzWmd0YlRfZkpTS0lzWmFndHRnNWxnd2tSN1E5UDVReEFBdXZnZDhKMTFTVkZKN0hkM1hWZG9oeTNiQUExUXdKOGpIMFVfWkZzYlZKNm1WcjRCcUotUXFwdFBkZktTT1d1RExiWHFoUE44R2phZkZ0MHJ0bnhnbFhlaGRON0M2VExzc1B3UVYtU1Z1MHBvYw?oc=5",
+          "metric": "Fri, 09 Sep 2016 07:00:00 GMT",
+          "snippet": "Why is Hitler often depicted as the most evil dictator of all time?&nbsp;&nbsp;Reddit"
         },
         {
           "source": "Google News",
@@ -754,17 +706,65 @@
         {
           "source": "Google News",
           "platform": "Web/News",
-          "title": "7 Myths and Fairy Tales That Inspired 'A Court of Thorns and Roses' - Collider",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTTk5d20yM0JaRWdsamlFclNrWmJhWF9oY1JWcVJPWFBZZ0Z6LUtPb1Znb1FPbWxyRnBaWUpPR0NQeHpNWG9sdlctOHZ4NzljZ0k4Z1kta1pGQ1NkVHZpZEZiTmVlU2g1cGRNa2JLQnBtU2ZYY25zQUFKNmJnV0FIUkZR?oc=5",
-          "metric": "Sat, 07 Nov 2026 08:00:00 GMT",
-          "snippet": "7 Myths and Fairy Tales That Inspired 'A Court of Thorns and Roses'&nbsp;&nbsp;Collider"
+          "title": "Finding gods and goddesses in Japan’s myth-filled Miyazaki Prefecture - National Geographic",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWmVVOGZMeGM3V0RIc3R4akNZQzh2Z1hhRWZiUTdZYlVfeGlCaWtTdHVrN19PSDN2Vi1uQngxclB0Tjk3MlBLREZRbnh4c2dWUEpPbFlUTkpkWlZqUnZlNHVrYWNQMmgxUTJOOTZJZUYzampXRlFBdHFMX2xkckhJRkRB?oc=5",
+          "metric": "Fri, 26 Jun 2026 07:00:00 GMT",
+          "snippet": "Finding gods and goddesses in Japan’s myth-filled Miyazaki Prefecture&nbsp;&nbsp;National Geographic"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Climate change to identity: The vital lessons in Metamorphoses, Ovid's 2,000-year-old poem - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT1NDaG54NGp5OFZVakVYTjNYa3dRQ0VyQ0d1LUhXMEJSUkJVcXBZbzFwcEdKYmtQaE40YUc2QS1qT2RtQ0V6N2paRkdxd0tWYVNWV1M0dVdCRlRZNTBRb3RzbTktTUJHQ3ZrdWgyTENzaWhqZXRmaC02dHI2RW5LS0pwRmp2cGNtWnN3NXlmQmxHX21XMjhzRUZ4d3EtUjBoTU5aRWl1NjU?oc=5",
+          "metric": "Wed, 18 Mar 2026 07:00:00 GMT",
+          "snippet": "Climate change to identity: The vital lessons in Metamorphoses, Ovid's 2,000-year-old poem&nbsp;&nbsp;BBC"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Boggart podcast hosts bid farewell (for now) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02c3h5bnB0MkF3cW9pd3VqQzhqOTZ4UjUwNE1EM2ZKWFZ5SW1hTmhKbjE3OVVEWmVnaF9xSF94WEQ5SGpaemw1WUxGbk1ndllOaGwxM0ZB?oc=5",
+          "metric": "Thu, 31 Dec 2026 21:00:58 GMT",
+          "snippet": "Boggart podcast hosts bid farewell (for now)&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Random Weird History Facts to Tell Your Friends [NO AI] - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53MmZOckRTMFdhNV8yUy1RR3JGbXpQbmR5c3huZWxVR0pKaDQ5SnIwMWZQU29yMjVDNk1iY2hQRlpQOWtYWEtQTFgtQ2JyQjFjUVg4T1VR?oc=5",
+          "metric": "Wed, 16 Sep 2026 19:22:45 GMT",
+          "snippet": "Random Weird History Facts to Tell Your Friends [NO AI]&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "A History of Chuck E. Cheese: Last Squeak Tonight with John Oliver (Web Exclusive) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ubjZkaGtlR21DSnJlLXczbFJYZU04RkNnUXg2bFNIZTlTVHdxRXVrQ2t4VncxNm5TaTZ3SXkyQUpXZXlrWWFEcEhsNUtqRWlVS0pHWkxn?oc=5",
+          "metric": "Mon, 05 Feb 2024 04:00:01 GMT",
+          "snippet": "A History of Chuck E. Cheese: Last Squeak Tonight with John Oliver (Web Exclusive)&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Greek Mythology Explained (COMPILATION #1) - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VZ2gzZ3o4d1lRWUQtbEx3V2NxZS1XNFpwUGE2cXM3NWZGR0hkLUkyLTV1NmJjT0xFc01DbzdOQVRzYURZNzd6SXZ4d1Vzb01LTkpObGln?oc=5",
+          "metric": "Sat, 04 Feb 2023 20:00:12 GMT",
+          "snippet": "Greek Mythology Explained (COMPILATION #1)&nbsp;&nbsp;YouTube"
+        },
+        {
+          "source": "Google News",
+          "platform": "Web/News",
+          "title": "Minor doesn’t mean boring! Read more about these little-known gods on the blog. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTHFKWW5fckN0bC1nbS1hVUhMbXZYaXFjYTlZajBvTU9MTU5MSGc5OWpMVGhvUGdFbUxnLUN0QUtEczBUajVhd1V0bXRhMnhBNm9BakNZaGF3Q1FFS1lldmYxTV9Hci1pV1MyNWppcGR4UEoyaUtfOXVSWTUtTE1QVW5EaEhtQVdQTGlpdkVma2FyYkUyZWhPa3JKTUhQWmJxbmNEYTZKVFJadm5CWXF1UFRjSUNQdVRTLVBJQ042N2J3UHJXWFNoWjJVU2lza2YxUnNN?oc=5",
+          "metric": "Fri, 07 Apr 2023 07:00:00 GMT",
+          "snippet": "Minor doesn’t mean boring! Read more about these little-known gods on the blog.&nbsp;&nbsp;Facebook"
         }
       ]
     },
     "seo_keywords": {
       "nature-ambience-demo": [
-        "cozy raining background",
         "cozy room ambience asmr rain on window",
+        "cozy raining background",
         "cozy room ambience rain",
         "misty forest sounds",
         "misty forest background",
@@ -1064,7 +1064,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1079,8 +1079,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
           ]
         },
         {
@@ -1088,7 +1088,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1103,8 +1103,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
           ]
         },
         {
@@ -1112,7 +1112,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1127,8 +1127,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
           ]
         },
         {
@@ -1136,7 +1136,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1151,8 +1151,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
           ]
         },
         {
@@ -1160,7 +1160,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1175,8 +1175,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
           ]
         },
         {
@@ -1184,7 +1184,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1199,8 +1199,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
           ]
         },
         {
@@ -1208,7 +1208,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1223,8 +1223,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
           ]
         },
         {
@@ -1232,7 +1232,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1247,8 +1247,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
           ]
         },
         {
@@ -1256,7 +1256,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1271,8 +1271,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
           ]
         },
         {
@@ -1280,7 +1280,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
+          "why_it_hits": "Inspired by The New York Times. . Chilly weather? We have options. - Facebook",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1295,8 +1295,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "Aldi Dropped 7 New Prepared Meals, And I Was The First To Try Them — Here's My Review - BuzzFeed",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE9EclJnb0ZkVlVDcEZ1SS1zemhxSWJOc3BVdFVEM18zRTlLYTQ1TTBEenluemhyZ3JJWGZnTXQ3NHNfWWZISWFSUzFJazVWc0txZHJpUEVKSEFfVUczd1hkYUxoYm54cDdkS1NDYWNEUHJkQQ?oc=5"
+            "The New York Times. . Chilly weather? We have options. - Facebook",
+            "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWRWZkdhbFUweUp5QUlMYUJSeXVXZ2V1eXlnWHVETkZYTFhENHNGdUdWaHRxRC1lMkI2QThaZUVSSnRGRnZ4aUxhbXZXcF92MENyVUxic29ibjZvSnI2V04wQ2N6U2ltTFhmQVVFbC1XSDNmeENLZUNzSUNJY1JtRA?oc=5"
           ]
         }
       ]
@@ -1320,7 +1320,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Deadliest Radiation Problem We're Not Solving - YouTube",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1335,8 +1335,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Deadliest Radiation Problem We're Not Solving - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HcWZqbVl4V3EzUVZRd0U1N3BrSzdVajU1eFJTY3hyeFNZRm5BY0lsMlh6VGJXbW9PU19RN1ZTYk5IVFlrV1JCRmtibF92bm9HLW81Y0dB?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1344,7 +1344,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Deadliest Radiation Problem We're Not Solving - YouTube",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1359,8 +1359,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Deadliest Radiation Problem We're Not Solving - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HcWZqbVl4V3EzUVZRd0U1N3BrSzdVajU1eFJTY3hyeFNZRm5BY0lsMlh6VGJXbW9PU19RN1ZTYk5IVFlrV1JCRmtibF92bm9HLW81Y0dB?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1368,7 +1368,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Deadliest Radiation Problem We're Not Solving - YouTube",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1383,8 +1383,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Deadliest Radiation Problem We're Not Solving - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HcWZqbVl4V3EzUVZRd0U1N3BrSzdVajU1eFJTY3hyeFNZRm5BY0lsMlh6VGJXbW9PU19RN1ZTYk5IVFlrV1JCRmtibF92bm9HLW81Y0dB?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1392,7 +1392,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Deadliest Radiation Problem We're Not Solving - YouTube",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1407,8 +1407,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Deadliest Radiation Problem We're Not Solving - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HcWZqbVl4V3EzUVZRd0U1N3BrSzdVajU1eFJTY3hyeFNZRm5BY0lsMlh6VGJXbW9PU19RN1ZTYk5IVFlrV1JCRmtibF92bm9HLW81Y0dB?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1416,7 +1416,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Deadliest Radiation Problem We're Not Solving - YouTube",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1431,8 +1431,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Deadliest Radiation Problem We're Not Solving - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HcWZqbVl4V3EzUVZRd0U1N3BrSzdVajU1eFJTY3hyeFNZRm5BY0lsMlh6VGJXbW9PU19RN1ZTYk5IVFlrV1JCRmtibF92bm9HLW81Y0dB?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1440,7 +1440,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Deadliest Radiation Problem We're Not Solving - YouTube",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1455,8 +1455,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Deadliest Radiation Problem We're Not Solving - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HcWZqbVl4V3EzUVZRd0U1N3BrSzdVajU1eFJTY3hyeFNZRm5BY0lsMlh6VGJXbW9PU19RN1ZTYk5IVFlrV1JCRmtibF92bm9HLW81Y0dB?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1464,7 +1464,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Deadliest Radiation Problem We're Not Solving - YouTube",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1479,8 +1479,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Deadliest Radiation Problem We're Not Solving - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HcWZqbVl4V3EzUVZRd0U1N3BrSzdVajU1eFJTY3hyeFNZRm5BY0lsMlh6VGJXbW9PU19RN1ZTYk5IVFlrV1JCRmtibF92bm9HLW81Y0dB?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1488,7 +1488,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Deadliest Radiation Problem We're Not Solving - YouTube",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1503,8 +1503,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Deadliest Radiation Problem We're Not Solving - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HcWZqbVl4V3EzUVZRd0U1N3BrSzdVajU1eFJTY3hyeFNZRm5BY0lsMlh6VGJXbW9PU19RN1ZTYk5IVFlrV1JCRmtibF92bm9HLW81Y0dB?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1512,7 +1512,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Deadliest Radiation Problem We're Not Solving - YouTube",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1527,8 +1527,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Deadliest Radiation Problem We're Not Solving - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HcWZqbVl4V3EzUVZRd0U1N3BrSzdVajU1eFJTY3hyeFNZRm5BY0lsMlh6VGJXbW9PU19RN1ZTYk5IVFlrV1JCRmtibF92bm9HLW81Y0dB?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         },
         {
@@ -1536,7 +1536,7 @@
           "series_tag": "Demo",
           "potential": "High",
           "hook": "0–2s: Immediate visual/story hook.",
-          "why_it_hits": "Inspired by The Deadliest Radiation Problem We're Not Solving - YouTube",
+          "why_it_hits": "Inspired by The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
           "share_trigger": "Comment/tag prompt in final beat.",
           "prompts": [
             {
@@ -1551,8 +1551,8 @@
             "pinned_comment": "What do you think?"
           },
           "sources_used": [
-            "The Deadliest Radiation Problem We're Not Solving - YouTube",
-            "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HcWZqbVl4V3EzUVZRd0U1N3BrSzdVajU1eFJTY3hyeFNZRm5BY0lsMlh6VGJXbW9PU19RN1ZTYk5IVFlrV1JCRmtibF92bm9HLW81Y0dB?oc=5"
+            "The Bizarre True Story Behind 'A Toxic Love Story' - Time Magazine",
+            "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMU9HNDRjLUxMSmQ3MHcyRHIzQV9ucF9VNFdzbTM1NDJjcHd3MkFwX2Etd3F0TFZrRnN4SHpNNmRpaXYyakhPMnU5QXBORTFQRVVnNmxzcl85UXV2X2kxdF81RnVUbEVnRUo4aXNnZEJiMTJkWWc?oc=5"
           ]
         }
       ]
